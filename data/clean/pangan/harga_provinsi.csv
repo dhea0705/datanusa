@@ -1,0 +1,4225 @@
+provinsi,tanggal,harga,komoditas
+Aceh,2026-09-01,15800.0,beras
+Sumatera Utara,2026-09-01,15450.0,beras
+Sumatera Barat,2026-09-01,18000.0,beras
+Riau,2026-09-01,16750.0,beras
+Kepulauan Riau,2026-09-01,15500.0,beras
+Jambi,2026-09-01,15700.0,beras
+Bengkulu,2026-09-01,15900.0,beras
+Sumatera Selatan,2026-09-01,16100.0,beras
+Kepulauan Bangka Belitung,2026-09-01,15750.0,beras
+Lampung,2026-09-01,15600.0,beras
+Banten,2026-09-01,16300.0,beras
+Jawa Barat,2026-09-01,15550.0,beras
+DKI Jakarta,2026-09-01,16950.0,beras
+Jawa Tengah,2026-09-01,15600.0,beras
+DI Yogyakarta,2026-09-01,14700.0,beras
+Jawa Timur,2026-09-01,15100.0,beras
+Bali,2026-09-01,16000.0,beras
+Nusa Tenggara Barat,2026-09-01,13850.0,beras
+Nusa Tenggara Timur,2026-09-01,15400.0,beras
+Kalimantan Barat,2026-09-01,16850.0,beras
+Kalimantan Selatan,2026-09-01,19450.0,beras
+Kalimantan Tengah,2026-09-01,19900.0,beras
+Kalimantan Timur,2026-09-01,16600.0,beras
+Kalimantan Utara,2026-09-01,17250.0,beras
+Gorontalo,2026-09-01,16700.0,beras
+Sulawesi Selatan,2026-09-01,14350.0,beras
+Sulawesi Tenggara,2026-09-01,15800.0,beras
+Sulawesi Tengah,2026-09-01,16350.0,beras
+Sulawesi Utara,2026-09-01,16250.0,beras
+Sulawesi Barat,2026-09-01,14600.0,beras
+Maluku,2026-09-01,17000.0,beras
+Maluku Utara,2026-09-01,17650.0,beras
+Papua,2026-09-01,19200.0,beras
+Papua Barat,2026-09-01,17150.0,beras
+Aceh,2026-09-02,15800.0,beras
+Sumatera Utara,2026-09-02,15500.0,beras
+Sumatera Barat,2026-09-02,18000.0,beras
+Riau,2026-09-02,16750.0,beras
+Kepulauan Riau,2026-09-02,15500.0,beras
+Jambi,2026-09-02,15700.0,beras
+Bengkulu,2026-09-02,15900.0,beras
+Sumatera Selatan,2026-09-02,16050.0,beras
+Kepulauan Bangka Belitung,2026-09-02,15750.0,beras
+Lampung,2026-09-02,15650.0,beras
+Banten,2026-09-02,16300.0,beras
+Jawa Barat,2026-09-02,15550.0,beras
+DKI Jakarta,2026-09-02,16950.0,beras
+Jawa Tengah,2026-09-02,15600.0,beras
+DI Yogyakarta,2026-09-02,14700.0,beras
+Jawa Timur,2026-09-02,15100.0,beras
+Bali,2026-09-02,16000.0,beras
+Nusa Tenggara Barat,2026-09-02,13850.0,beras
+Nusa Tenggara Timur,2026-09-02,15400.0,beras
+Kalimantan Barat,2026-09-02,16950.0,beras
+Kalimantan Selatan,2026-09-02,19450.0,beras
+Kalimantan Tengah,2026-09-02,19900.0,beras
+Kalimantan Timur,2026-09-02,16350.0,beras
+Kalimantan Utara,2026-09-02,17250.0,beras
+Gorontalo,2026-09-02,16700.0,beras
+Sulawesi Selatan,2026-09-02,14350.0,beras
+Sulawesi Tenggara,2026-09-02,15800.0,beras
+Sulawesi Tengah,2026-09-02,16300.0,beras
+Sulawesi Utara,2026-09-02,16300.0,beras
+Sulawesi Barat,2026-09-02,14600.0,beras
+Maluku,2026-09-02,17000.0,beras
+Maluku Utara,2026-09-02,17650.0,beras
+Papua,2026-09-02,19200.0,beras
+Papua Barat,2026-09-02,17150.0,beras
+Aceh,2026-09-03,15800.0,beras
+Sumatera Utara,2026-09-03,15550.0,beras
+Sumatera Barat,2026-09-03,18000.0,beras
+Riau,2026-09-03,16750.0,beras
+Kepulauan Riau,2026-09-03,15500.0,beras
+Jambi,2026-09-03,15700.0,beras
+Bengkulu,2026-09-03,15900.0,beras
+Sumatera Selatan,2026-09-03,16050.0,beras
+Kepulauan Bangka Belitung,2026-09-03,15750.0,beras
+Lampung,2026-09-03,15650.0,beras
+Banten,2026-09-03,16300.0,beras
+Jawa Barat,2026-09-03,15550.0,beras
+DKI Jakarta,2026-09-03,16950.0,beras
+Jawa Tengah,2026-09-03,15650.0,beras
+DI Yogyakarta,2026-09-03,14700.0,beras
+Jawa Timur,2026-09-03,15100.0,beras
+Bali,2026-09-03,16000.0,beras
+Nusa Tenggara Barat,2026-09-03,13850.0,beras
+Nusa Tenggara Timur,2026-09-03,15400.0,beras
+Kalimantan Barat,2026-09-03,16950.0,beras
+Kalimantan Selatan,2026-09-03,19450.0,beras
+Kalimantan Tengah,2026-09-03,19900.0,beras
+Kalimantan Timur,2026-09-03,16600.0,beras
+Kalimantan Utara,2026-09-03,17250.0,beras
+Gorontalo,2026-09-03,16700.0,beras
+Sulawesi Selatan,2026-09-03,14350.0,beras
+Sulawesi Tenggara,2026-09-03,15800.0,beras
+Sulawesi Tengah,2026-09-03,16300.0,beras
+Sulawesi Utara,2026-09-03,16350.0,beras
+Sulawesi Barat,2026-09-03,14600.0,beras
+Maluku,2026-09-03,17000.0,beras
+Maluku Utara,2026-09-03,17650.0,beras
+Papua,2026-09-03,19200.0,beras
+Papua Barat,2026-09-03,17150.0,beras
+Aceh,2026-09-04,15800.0,beras
+Sumatera Utara,2026-09-04,15550.0,beras
+Sumatera Barat,2026-09-04,18000.0,beras
+Riau,2026-09-04,16750.0,beras
+Kepulauan Riau,2026-09-04,15500.0,beras
+Jambi,2026-09-04,15700.0,beras
+Bengkulu,2026-09-04,15900.0,beras
+Sumatera Selatan,2026-09-04,16050.0,beras
+Kepulauan Bangka Belitung,2026-09-04,15750.0,beras
+Lampung,2026-09-04,15650.0,beras
+Banten,2026-09-04,16300.0,beras
+Jawa Barat,2026-09-04,15600.0,beras
+DKI Jakarta,2026-09-04,16950.0,beras
+Jawa Tengah,2026-09-04,15650.0,beras
+DI Yogyakarta,2026-09-04,14700.0,beras
+Jawa Timur,2026-09-04,15100.0,beras
+Bali,2026-09-04,16000.0,beras
+Nusa Tenggara Barat,2026-09-04,13850.0,beras
+Nusa Tenggara Timur,2026-09-04,15400.0,beras
+Kalimantan Barat,2026-09-04,17000.0,beras
+Kalimantan Selatan,2026-09-04,19450.0,beras
+Kalimantan Tengah,2026-09-04,19900.0,beras
+Kalimantan Timur,2026-09-04,16600.0,beras
+Kalimantan Utara,2026-09-04,17250.0,beras
+Gorontalo,2026-09-04,16700.0,beras
+Sulawesi Selatan,2026-09-04,14350.0,beras
+Sulawesi Tenggara,2026-09-04,15800.0,beras
+Sulawesi Tengah,2026-09-04,16200.0,beras
+Sulawesi Utara,2026-09-04,16350.0,beras
+Sulawesi Barat,2026-09-04,14600.0,beras
+Maluku,2026-09-04,17000.0,beras
+Maluku Utara,2026-09-04,17650.0,beras
+Papua,2026-09-04,19200.0,beras
+Papua Barat,2026-09-04,17150.0,beras
+Aceh,2026-09-07,15800.0,beras
+Sumatera Utara,2026-09-07,15550.0,beras
+Sumatera Barat,2026-09-07,18000.0,beras
+Riau,2026-09-07,16750.0,beras
+Kepulauan Riau,2026-09-07,15650.0,beras
+Jambi,2026-09-07,15700.0,beras
+Bengkulu,2026-09-07,15900.0,beras
+Sumatera Selatan,2026-09-07,16050.0,beras
+Kepulauan Bangka Belitung,2026-09-07,15750.0,beras
+Lampung,2026-09-07,15650.0,beras
+Banten,2026-09-07,16300.0,beras
+Jawa Barat,2026-09-07,15600.0,beras
+DKI Jakarta,2026-09-07,16950.0,beras
+Jawa Tengah,2026-09-07,15650.0,beras
+DI Yogyakarta,2026-09-07,14800.0,beras
+Jawa Timur,2026-09-07,15250.0,beras
+Bali,2026-09-07,16000.0,beras
+Nusa Tenggara Barat,2026-09-07,13850.0,beras
+Nusa Tenggara Timur,2026-09-07,15400.0,beras
+Kalimantan Barat,2026-09-07,17000.0,beras
+Kalimantan Selatan,2026-09-07,19550.0,beras
+Kalimantan Tengah,2026-09-07,19950.0,beras
+Kalimantan Timur,2026-09-07,16600.0,beras
+Kalimantan Utara,2026-09-07,17250.0,beras
+Gorontalo,2026-09-07,16700.0,beras
+Sulawesi Selatan,2026-09-07,14400.0,beras
+Sulawesi Tenggara,2026-09-07,15800.0,beras
+Sulawesi Tengah,2026-09-07,16300.0,beras
+Sulawesi Utara,2026-09-07,16300.0,beras
+Sulawesi Barat,2026-09-07,14600.0,beras
+Maluku,2026-09-07,17000.0,beras
+Maluku Utara,2026-09-07,17700.0,beras
+Papua,2026-09-07,19200.0,beras
+Papua Barat,2026-09-07,17150.0,beras
+Aceh,2026-09-08,15800.0,beras
+Sumatera Utara,2026-09-08,15500.0,beras
+Sumatera Barat,2026-09-08,18000.0,beras
+Riau,2026-09-08,16750.0,beras
+Kepulauan Riau,2026-09-08,15650.0,beras
+Jambi,2026-09-08,15700.0,beras
+Bengkulu,2026-09-08,15900.0,beras
+Sumatera Selatan,2026-09-08,16050.0,beras
+Kepulauan Bangka Belitung,2026-09-08,15750.0,beras
+Lampung,2026-09-08,15650.0,beras
+Banten,2026-09-08,16300.0,beras
+Jawa Barat,2026-09-08,15600.0,beras
+DKI Jakarta,2026-09-08,16950.0,beras
+Jawa Tengah,2026-09-08,15650.0,beras
+DI Yogyakarta,2026-09-08,14800.0,beras
+Jawa Timur,2026-09-08,15250.0,beras
+Bali,2026-09-08,16000.0,beras
+Nusa Tenggara Barat,2026-09-08,13850.0,beras
+Nusa Tenggara Timur,2026-09-08,15400.0,beras
+Kalimantan Barat,2026-09-08,17000.0,beras
+Kalimantan Selatan,2026-09-08,19550.0,beras
+Kalimantan Tengah,2026-09-08,19950.0,beras
+Kalimantan Timur,2026-09-08,16600.0,beras
+Kalimantan Utara,2026-09-08,17250.0,beras
+Gorontalo,2026-09-08,16700.0,beras
+Sulawesi Selatan,2026-09-08,14400.0,beras
+Sulawesi Tenggara,2026-09-08,15800.0,beras
+Sulawesi Tengah,2026-09-08,16300.0,beras
+Sulawesi Utara,2026-09-08,16300.0,beras
+Sulawesi Barat,2026-09-08,14600.0,beras
+Maluku,2026-09-08,17000.0,beras
+Maluku Utara,2026-09-08,17700.0,beras
+Papua,2026-09-08,19200.0,beras
+Papua Barat,2026-09-08,17200.0,beras
+Aceh,2026-09-09,15800.0,beras
+Sumatera Utara,2026-09-09,15500.0,beras
+Sumatera Barat,2026-09-09,18000.0,beras
+Riau,2026-09-09,16650.0,beras
+Kepulauan Riau,2026-09-09,15650.0,beras
+Jambi,2026-09-09,15700.0,beras
+Bengkulu,2026-09-09,15900.0,beras
+Sumatera Selatan,2026-09-09,16050.0,beras
+Kepulauan Bangka Belitung,2026-09-09,15750.0,beras
+Lampung,2026-09-09,15650.0,beras
+Banten,2026-09-09,16300.0,beras
+Jawa Barat,2026-09-09,15600.0,beras
+DKI Jakarta,2026-09-09,16950.0,beras
+Jawa Tengah,2026-09-09,15650.0,beras
+DI Yogyakarta,2026-09-09,14800.0,beras
+Jawa Timur,2026-09-09,15250.0,beras
+Bali,2026-09-09,16000.0,beras
+Nusa Tenggara Barat,2026-09-09,13850.0,beras
+Nusa Tenggara Timur,2026-09-09,15400.0,beras
+Kalimantan Barat,2026-09-09,17000.0,beras
+Kalimantan Selatan,2026-09-09,19550.0,beras
+Kalimantan Tengah,2026-09-09,19950.0,beras
+Kalimantan Timur,2026-09-09,16600.0,beras
+Kalimantan Utara,2026-09-09,17250.0,beras
+Gorontalo,2026-09-09,16650.0,beras
+Sulawesi Selatan,2026-09-09,14400.0,beras
+Sulawesi Tenggara,2026-09-09,15800.0,beras
+Sulawesi Tengah,2026-09-09,16300.0,beras
+Sulawesi Utara,2026-09-09,16300.0,beras
+Sulawesi Barat,2026-09-09,14600.0,beras
+Maluku,2026-09-09,17050.0,beras
+Maluku Utara,2026-09-09,17700.0,beras
+Papua,2026-09-09,19200.0,beras
+Papua Barat,2026-09-09,17200.0,beras
+Aceh,2026-09-10,15750.0,beras
+Sumatera Utara,2026-09-10,15500.0,beras
+Sumatera Barat,2026-09-10,18000.0,beras
+Riau,2026-09-10,16950.0,beras
+Kepulauan Riau,2026-09-10,15600.0,beras
+Jambi,2026-09-10,15700.0,beras
+Bengkulu,2026-09-10,15900.0,beras
+Sumatera Selatan,2026-09-10,16050.0,beras
+Kepulauan Bangka Belitung,2026-09-10,15750.0,beras
+Lampung,2026-09-10,15650.0,beras
+Banten,2026-09-10,16300.0,beras
+Jawa Barat,2026-09-10,15600.0,beras
+DKI Jakarta,2026-09-10,16950.0,beras
+Jawa Tengah,2026-09-10,15650.0,beras
+DI Yogyakarta,2026-09-10,14800.0,beras
+Jawa Timur,2026-09-10,15250.0,beras
+Bali,2026-09-10,16000.0,beras
+Nusa Tenggara Barat,2026-09-10,13850.0,beras
+Nusa Tenggara Timur,2026-09-10,15400.0,beras
+Kalimantan Barat,2026-09-10,17000.0,beras
+Kalimantan Selatan,2026-09-10,19550.0,beras
+Kalimantan Tengah,2026-09-10,19950.0,beras
+Kalimantan Timur,2026-09-10,16650.0,beras
+Kalimantan Utara,2026-09-10,17250.0,beras
+Gorontalo,2026-09-10,16700.0,beras
+Sulawesi Selatan,2026-09-10,14400.0,beras
+Sulawesi Tenggara,2026-09-10,15800.0,beras
+Sulawesi Tengah,2026-09-10,16300.0,beras
+Sulawesi Utara,2026-09-10,16300.0,beras
+Sulawesi Barat,2026-09-10,14600.0,beras
+Maluku,2026-09-10,17050.0,beras
+Maluku Utara,2026-09-10,17700.0,beras
+Papua,2026-09-10,19200.0,beras
+Papua Barat,2026-09-10,17200.0,beras
+Aceh,2026-09-11,15750.0,beras
+Sumatera Utara,2026-09-11,15500.0,beras
+Sumatera Barat,2026-09-11,18000.0,beras
+Riau,2026-09-11,16750.0,beras
+Kepulauan Riau,2026-09-11,15600.0,beras
+Jambi,2026-09-11,15700.0,beras
+Bengkulu,2026-09-11,15900.0,beras
+Sumatera Selatan,2026-09-11,16000.0,beras
+Kepulauan Bangka Belitung,2026-09-11,15750.0,beras
+Lampung,2026-09-11,15650.0,beras
+Banten,2026-09-11,16300.0,beras
+Jawa Barat,2026-09-11,15600.0,beras
+DKI Jakarta,2026-09-11,16950.0,beras
+Jawa Tengah,2026-09-11,15650.0,beras
+DI Yogyakarta,2026-09-11,14800.0,beras
+Jawa Timur,2026-09-11,15250.0,beras
+Bali,2026-09-11,16000.0,beras
+Nusa Tenggara Barat,2026-09-11,13900.0,beras
+Nusa Tenggara Timur,2026-09-11,15400.0,beras
+Kalimantan Barat,2026-09-11,17000.0,beras
+Kalimantan Selatan,2026-09-11,19550.0,beras
+Kalimantan Tengah,2026-09-11,19950.0,beras
+Kalimantan Timur,2026-09-11,16600.0,beras
+Kalimantan Utara,2026-09-11,17250.0,beras
+Gorontalo,2026-09-11,16700.0,beras
+Sulawesi Selatan,2026-09-11,14400.0,beras
+Sulawesi Tenggara,2026-09-11,15800.0,beras
+Sulawesi Tengah,2026-09-11,16300.0,beras
+Sulawesi Utara,2026-09-11,16300.0,beras
+Sulawesi Barat,2026-09-11,14600.0,beras
+Maluku,2026-09-11,17050.0,beras
+Maluku Utara,2026-09-11,17100.0,beras
+Papua,2026-09-11,19200.0,beras
+Papua Barat,2026-09-11,17150.0,beras
+Aceh,2026-09-14,15750.0,beras
+Sumatera Utara,2026-09-14,15500.0,beras
+Sumatera Barat,2026-09-14,18050.0,beras
+Riau,2026-09-14,16800.0,beras
+Kepulauan Riau,2026-09-14,15600.0,beras
+Jambi,2026-09-14,15700.0,beras
+Bengkulu,2026-09-14,15900.0,beras
+Sumatera Selatan,2026-09-14,16050.0,beras
+Kepulauan Bangka Belitung,2026-09-14,15750.0,beras
+Lampung,2026-09-14,15700.0,beras
+Banten,2026-09-14,16300.0,beras
+Jawa Barat,2026-09-14,15600.0,beras
+DKI Jakarta,2026-09-14,16950.0,beras
+Jawa Tengah,2026-09-14,15650.0,beras
+DI Yogyakarta,2026-09-14,14800.0,beras
+Jawa Timur,2026-09-14,15250.0,beras
+Bali,2026-09-14,16050.0,beras
+Nusa Tenggara Barat,2026-09-14,13900.0,beras
+Nusa Tenggara Timur,2026-09-14,15400.0,beras
+Kalimantan Barat,2026-09-14,17000.0,beras
+Kalimantan Selatan,2026-09-14,19550.0,beras
+Kalimantan Tengah,2026-09-14,19950.0,beras
+Kalimantan Timur,2026-09-14,16600.0,beras
+Kalimantan Utara,2026-09-14,17250.0,beras
+Gorontalo,2026-09-14,16700.0,beras
+Sulawesi Selatan,2026-09-14,14400.0,beras
+Sulawesi Tenggara,2026-09-14,15800.0,beras
+Sulawesi Tengah,2026-09-14,16300.0,beras
+Sulawesi Utara,2026-09-14,16300.0,beras
+Sulawesi Barat,2026-09-14,14600.0,beras
+Maluku,2026-09-14,17100.0,beras
+Maluku Utara,2026-09-14,17700.0,beras
+Papua,2026-09-14,19200.0,beras
+Papua Barat,2026-09-14,17200.0,beras
+Aceh,2026-09-15,15700.0,beras
+Sumatera Utara,2026-09-15,15500.0,beras
+Sumatera Barat,2026-09-15,18050.0,beras
+Riau,2026-09-15,16800.0,beras
+Kepulauan Riau,2026-09-15,15600.0,beras
+Jambi,2026-09-15,15700.0,beras
+Bengkulu,2026-09-15,15950.0,beras
+Sumatera Selatan,2026-09-15,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-15,15750.0,beras
+Lampung,2026-09-15,15700.0,beras
+Banten,2026-09-15,16300.0,beras
+Jawa Barat,2026-09-15,15600.0,beras
+DKI Jakarta,2026-09-15,16950.0,beras
+Jawa Tengah,2026-09-15,15650.0,beras
+DI Yogyakarta,2026-09-15,14800.0,beras
+Jawa Timur,2026-09-15,15200.0,beras
+Bali,2026-09-15,16050.0,beras
+Nusa Tenggara Barat,2026-09-15,13900.0,beras
+Nusa Tenggara Timur,2026-09-15,15400.0,beras
+Kalimantan Barat,2026-09-15,17000.0,beras
+Kalimantan Selatan,2026-09-15,19550.0,beras
+Kalimantan Tengah,2026-09-15,19950.0,beras
+Kalimantan Timur,2026-09-15,16600.0,beras
+Kalimantan Utara,2026-09-15,17250.0,beras
+Gorontalo,2026-09-15,16650.0,beras
+Sulawesi Selatan,2026-09-15,14400.0,beras
+Sulawesi Tenggara,2026-09-15,15800.0,beras
+Sulawesi Tengah,2026-09-15,16300.0,beras
+Sulawesi Utara,2026-09-15,16300.0,beras
+Sulawesi Barat,2026-09-15,14600.0,beras
+Maluku,2026-09-15,17150.0,beras
+Maluku Utara,2026-09-15,17700.0,beras
+Papua,2026-09-15,19250.0,beras
+Papua Barat,2026-09-15,17200.0,beras
+Aceh,2026-09-16,15700.0,beras
+Sumatera Utara,2026-09-16,15500.0,beras
+Sumatera Barat,2026-09-16,18050.0,beras
+Riau,2026-09-16,16800.0,beras
+Kepulauan Riau,2026-09-16,15600.0,beras
+Jambi,2026-09-16,15700.0,beras
+Bengkulu,2026-09-16,15950.0,beras
+Sumatera Selatan,2026-09-16,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-16,15750.0,beras
+Lampung,2026-09-16,15750.0,beras
+Banten,2026-09-16,16300.0,beras
+Jawa Barat,2026-09-16,15600.0,beras
+DKI Jakarta,2026-09-16,16950.0,beras
+Jawa Tengah,2026-09-16,15650.0,beras
+DI Yogyakarta,2026-09-16,14800.0,beras
+Jawa Timur,2026-09-16,15200.0,beras
+Bali,2026-09-16,16050.0,beras
+Nusa Tenggara Barat,2026-09-16,13900.0,beras
+Nusa Tenggara Timur,2026-09-16,15400.0,beras
+Kalimantan Barat,2026-09-16,16950.0,beras
+Kalimantan Selatan,2026-09-16,19550.0,beras
+Kalimantan Tengah,2026-09-16,19950.0,beras
+Kalimantan Timur,2026-09-16,16600.0,beras
+Kalimantan Utara,2026-09-16,17250.0,beras
+Gorontalo,2026-09-16,16700.0,beras
+Sulawesi Selatan,2026-09-16,14400.0,beras
+Sulawesi Tenggara,2026-09-16,15800.0,beras
+Sulawesi Tengah,2026-09-16,16300.0,beras
+Sulawesi Utara,2026-09-16,16300.0,beras
+Sulawesi Barat,2026-09-16,14600.0,beras
+Maluku,2026-09-16,17150.0,beras
+Maluku Utara,2026-09-16,17700.0,beras
+Papua,2026-09-16,19250.0,beras
+Papua Barat,2026-09-16,17200.0,beras
+Aceh,2026-09-17,15700.0,beras
+Sumatera Utara,2026-09-17,15500.0,beras
+Sumatera Barat,2026-09-17,18050.0,beras
+Riau,2026-09-17,16800.0,beras
+Kepulauan Riau,2026-09-17,15600.0,beras
+Jambi,2026-09-17,15700.0,beras
+Bengkulu,2026-09-17,15950.0,beras
+Sumatera Selatan,2026-09-17,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-17,15750.0,beras
+Lampung,2026-09-17,15750.0,beras
+Banten,2026-09-17,16300.0,beras
+Jawa Barat,2026-09-17,15600.0,beras
+DKI Jakarta,2026-09-17,16950.0,beras
+Jawa Tengah,2026-09-17,15650.0,beras
+DI Yogyakarta,2026-09-17,14800.0,beras
+Jawa Timur,2026-09-17,15200.0,beras
+Bali,2026-09-17,16050.0,beras
+Nusa Tenggara Barat,2026-09-17,13900.0,beras
+Nusa Tenggara Timur,2026-09-17,15400.0,beras
+Kalimantan Barat,2026-09-17,16950.0,beras
+Kalimantan Selatan,2026-09-17,19550.0,beras
+Kalimantan Tengah,2026-09-17,19950.0,beras
+Kalimantan Timur,2026-09-17,16600.0,beras
+Kalimantan Utara,2026-09-17,17250.0,beras
+Gorontalo,2026-09-17,16700.0,beras
+Sulawesi Selatan,2026-09-17,14400.0,beras
+Sulawesi Tenggara,2026-09-17,15800.0,beras
+Sulawesi Tengah,2026-09-17,16300.0,beras
+Sulawesi Utara,2026-09-17,16300.0,beras
+Sulawesi Barat,2026-09-17,14600.0,beras
+Maluku,2026-09-17,17150.0,beras
+Maluku Utara,2026-09-17,17700.0,beras
+Papua,2026-09-17,19250.0,beras
+Papua Barat,2026-09-17,17200.0,beras
+Aceh,2026-09-18,15700.0,beras
+Sumatera Utara,2026-09-18,15500.0,beras
+Sumatera Barat,2026-09-18,18050.0,beras
+Riau,2026-09-18,16800.0,beras
+Kepulauan Riau,2026-09-18,15600.0,beras
+Jambi,2026-09-18,15700.0,beras
+Bengkulu,2026-09-18,15950.0,beras
+Sumatera Selatan,2026-09-18,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-18,15750.0,beras
+Lampung,2026-09-18,15750.0,beras
+Banten,2026-09-18,16300.0,beras
+Jawa Barat,2026-09-18,15600.0,beras
+DKI Jakarta,2026-09-18,16950.0,beras
+Jawa Tengah,2026-09-18,15650.0,beras
+DI Yogyakarta,2026-09-18,14800.0,beras
+Jawa Timur,2026-09-18,15200.0,beras
+Bali,2026-09-18,16050.0,beras
+Nusa Tenggara Barat,2026-09-18,13900.0,beras
+Nusa Tenggara Timur,2026-09-18,15400.0,beras
+Kalimantan Barat,2026-09-18,16950.0,beras
+Kalimantan Selatan,2026-09-18,19550.0,beras
+Kalimantan Tengah,2026-09-18,19950.0,beras
+Kalimantan Timur,2026-09-18,16600.0,beras
+Kalimantan Utara,2026-09-18,17250.0,beras
+Gorontalo,2026-09-18,16700.0,beras
+Sulawesi Selatan,2026-09-18,14400.0,beras
+Sulawesi Tenggara,2026-09-18,15800.0,beras
+Sulawesi Tengah,2026-09-18,16300.0,beras
+Sulawesi Utara,2026-09-18,16300.0,beras
+Sulawesi Barat,2026-09-18,14600.0,beras
+Maluku,2026-09-18,17150.0,beras
+Maluku Utara,2026-09-18,17700.0,beras
+Papua,2026-09-18,19250.0,beras
+Papua Barat,2026-09-18,17200.0,beras
+Aceh,2026-09-21,15700.0,beras
+Sumatera Utara,2026-09-21,15500.0,beras
+Sumatera Barat,2026-09-21,18050.0,beras
+Riau,2026-09-21,16850.0,beras
+Kepulauan Riau,2026-09-21,15600.0,beras
+Jambi,2026-09-21,15700.0,beras
+Bengkulu,2026-09-21,15950.0,beras
+Sumatera Selatan,2026-09-21,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-21,15750.0,beras
+Lampung,2026-09-21,15750.0,beras
+Banten,2026-09-21,16300.0,beras
+Jawa Barat,2026-09-21,15600.0,beras
+DKI Jakarta,2026-09-21,16950.0,beras
+Jawa Tengah,2026-09-21,15650.0,beras
+DI Yogyakarta,2026-09-21,14800.0,beras
+Jawa Timur,2026-09-21,15250.0,beras
+Bali,2026-09-21,16050.0,beras
+Nusa Tenggara Barat,2026-09-21,13900.0,beras
+Nusa Tenggara Timur,2026-09-21,15400.0,beras
+Kalimantan Barat,2026-09-21,16950.0,beras
+Kalimantan Selatan,2026-09-21,19650.0,beras
+Kalimantan Tengah,2026-09-21,20050.0,beras
+Kalimantan Timur,2026-09-21,16600.0,beras
+Kalimantan Utara,2026-09-21,17250.0,beras
+Gorontalo,2026-09-21,16700.0,beras
+Sulawesi Selatan,2026-09-21,14400.0,beras
+Sulawesi Tenggara,2026-09-21,15800.0,beras
+Sulawesi Tengah,2026-09-21,16300.0,beras
+Sulawesi Utara,2026-09-21,16300.0,beras
+Sulawesi Barat,2026-09-21,14600.0,beras
+Maluku,2026-09-21,17150.0,beras
+Maluku Utara,2026-09-21,17700.0,beras
+Papua,2026-09-21,19250.0,beras
+Papua Barat,2026-09-21,17200.0,beras
+Aceh,2026-09-22,15650.0,beras
+Sumatera Utara,2026-09-22,15500.0,beras
+Sumatera Barat,2026-09-22,18050.0,beras
+Riau,2026-09-22,16750.0,beras
+Kepulauan Riau,2026-09-22,15600.0,beras
+Jambi,2026-09-22,15700.0,beras
+Bengkulu,2026-09-22,15950.0,beras
+Sumatera Selatan,2026-09-22,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-22,15750.0,beras
+Lampung,2026-09-22,15750.0,beras
+Banten,2026-09-22,16300.0,beras
+Jawa Barat,2026-09-22,15600.0,beras
+DKI Jakarta,2026-09-22,16950.0,beras
+Jawa Tengah,2026-09-22,15650.0,beras
+DI Yogyakarta,2026-09-22,14800.0,beras
+Jawa Timur,2026-09-22,15250.0,beras
+Bali,2026-09-22,16050.0,beras
+Nusa Tenggara Barat,2026-09-22,13900.0,beras
+Nusa Tenggara Timur,2026-09-22,15400.0,beras
+Kalimantan Barat,2026-09-22,16950.0,beras
+Kalimantan Selatan,2026-09-22,19650.0,beras
+Kalimantan Tengah,2026-09-22,20050.0,beras
+Kalimantan Timur,2026-09-22,16600.0,beras
+Kalimantan Utara,2026-09-22,17800.0,beras
+Gorontalo,2026-09-22,16700.0,beras
+Sulawesi Selatan,2026-09-22,14400.0,beras
+Sulawesi Tenggara,2026-09-22,15800.0,beras
+Sulawesi Tengah,2026-09-22,16250.0,beras
+Sulawesi Utara,2026-09-22,16300.0,beras
+Sulawesi Barat,2026-09-22,14600.0,beras
+Maluku,2026-09-22,17150.0,beras
+Maluku Utara,2026-09-22,18150.0,beras
+Papua,2026-09-22,19250.0,beras
+Papua Barat,2026-09-22,17200.0,beras
+Aceh,2026-09-23,15650.0,beras
+Sumatera Utara,2026-09-23,15500.0,beras
+Sumatera Barat,2026-09-23,18050.0,beras
+Riau,2026-09-23,16750.0,beras
+Kepulauan Riau,2026-09-23,15450.0,beras
+Jambi,2026-09-23,15700.0,beras
+Bengkulu,2026-09-23,15950.0,beras
+Sumatera Selatan,2026-09-23,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-23,15750.0,beras
+Lampung,2026-09-23,15750.0,beras
+Banten,2026-09-23,16300.0,beras
+Jawa Barat,2026-09-23,15600.0,beras
+DKI Jakarta,2026-09-23,16950.0,beras
+Jawa Tengah,2026-09-23,15650.0,beras
+DI Yogyakarta,2026-09-23,14800.0,beras
+Jawa Timur,2026-09-23,15250.0,beras
+Bali,2026-09-23,16050.0,beras
+Nusa Tenggara Barat,2026-09-23,13900.0,beras
+Nusa Tenggara Timur,2026-09-23,15400.0,beras
+Kalimantan Barat,2026-09-23,16950.0,beras
+Kalimantan Selatan,2026-09-23,19650.0,beras
+Kalimantan Tengah,2026-09-23,20150.0,beras
+Kalimantan Timur,2026-09-23,16650.0,beras
+Kalimantan Utara,2026-09-23,17250.0,beras
+Gorontalo,2026-09-23,16700.0,beras
+Sulawesi Selatan,2026-09-23,14400.0,beras
+Sulawesi Tenggara,2026-09-23,15800.0,beras
+Sulawesi Tengah,2026-09-23,16150.0,beras
+Sulawesi Utara,2026-09-23,16300.0,beras
+Sulawesi Barat,2026-09-23,14600.0,beras
+Maluku,2026-09-23,17150.0,beras
+Maluku Utara,2026-09-23,17700.0,beras
+Papua,2026-09-23,19250.0,beras
+Papua Barat,2026-09-23,17200.0,beras
+Aceh,2026-09-24,15600.0,beras
+Sumatera Utara,2026-09-24,15500.0,beras
+Sumatera Barat,2026-09-24,18050.0,beras
+Riau,2026-09-24,16750.0,beras
+Kepulauan Riau,2026-09-24,15400.0,beras
+Jambi,2026-09-24,15700.0,beras
+Bengkulu,2026-09-24,15950.0,beras
+Sumatera Selatan,2026-09-24,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-24,15750.0,beras
+Lampung,2026-09-24,15750.0,beras
+Banten,2026-09-24,16300.0,beras
+Jawa Barat,2026-09-24,15600.0,beras
+DKI Jakarta,2026-09-24,16950.0,beras
+Jawa Tengah,2026-09-24,15700.0,beras
+DI Yogyakarta,2026-09-24,14800.0,beras
+Jawa Timur,2026-09-24,15250.0,beras
+Bali,2026-09-24,16050.0,beras
+Nusa Tenggara Barat,2026-09-24,13900.0,beras
+Nusa Tenggara Timur,2026-09-24,15400.0,beras
+Kalimantan Barat,2026-09-24,16950.0,beras
+Kalimantan Selatan,2026-09-24,19650.0,beras
+Kalimantan Tengah,2026-09-24,20150.0,beras
+Kalimantan Timur,2026-09-24,16600.0,beras
+Kalimantan Utara,2026-09-24,17250.0,beras
+Gorontalo,2026-09-24,16700.0,beras
+Sulawesi Selatan,2026-09-24,14400.0,beras
+Sulawesi Tenggara,2026-09-24,15800.0,beras
+Sulawesi Tengah,2026-09-24,16250.0,beras
+Sulawesi Utara,2026-09-24,16300.0,beras
+Sulawesi Barat,2026-09-24,14600.0,beras
+Maluku,2026-09-24,17150.0,beras
+Maluku Utara,2026-09-24,17700.0,beras
+Papua,2026-09-24,19250.0,beras
+Papua Barat,2026-09-24,17200.0,beras
+Aceh,2026-09-25,15600.0,beras
+Sumatera Utara,2026-09-25,15500.0,beras
+Sumatera Barat,2026-09-25,18050.0,beras
+Riau,2026-09-25,16750.0,beras
+Kepulauan Riau,2026-09-25,15400.0,beras
+Jambi,2026-09-25,15700.0,beras
+Bengkulu,2026-09-25,15950.0,beras
+Sumatera Selatan,2026-09-25,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-25,15750.0,beras
+Lampung,2026-09-25,15750.0,beras
+Banten,2026-09-25,16300.0,beras
+Jawa Barat,2026-09-25,15600.0,beras
+DKI Jakarta,2026-09-25,16950.0,beras
+Jawa Tengah,2026-09-25,15700.0,beras
+DI Yogyakarta,2026-09-25,14800.0,beras
+Jawa Timur,2026-09-25,15250.0,beras
+Bali,2026-09-25,16050.0,beras
+Nusa Tenggara Barat,2026-09-25,14000.0,beras
+Nusa Tenggara Timur,2026-09-25,15400.0,beras
+Kalimantan Barat,2026-09-25,16950.0,beras
+Kalimantan Selatan,2026-09-25,19650.0,beras
+Kalimantan Tengah,2026-09-25,20150.0,beras
+Kalimantan Timur,2026-09-25,16600.0,beras
+Kalimantan Utara,2026-09-25,17250.0,beras
+Gorontalo,2026-09-25,16750.0,beras
+Sulawesi Selatan,2026-09-25,14400.0,beras
+Sulawesi Tenggara,2026-09-25,15800.0,beras
+Sulawesi Tengah,2026-09-25,16250.0,beras
+Sulawesi Utara,2026-09-25,16300.0,beras
+Sulawesi Barat,2026-09-25,14600.0,beras
+Maluku,2026-09-25,17150.0,beras
+Maluku Utara,2026-09-25,17700.0,beras
+Papua,2026-09-25,19250.0,beras
+Papua Barat,2026-09-25,17200.0,beras
+Aceh,2026-09-28,15600.0,beras
+Sumatera Utara,2026-09-28,15450.0,beras
+Sumatera Barat,2026-09-28,18050.0,beras
+Riau,2026-09-28,16750.0,beras
+Kepulauan Riau,2026-09-28,15400.0,beras
+Jambi,2026-09-28,15700.0,beras
+Bengkulu,2026-09-28,15950.0,beras
+Sumatera Selatan,2026-09-28,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-28,15750.0,beras
+Lampung,2026-09-28,15750.0,beras
+Banten,2026-09-28,16300.0,beras
+Jawa Barat,2026-09-28,15600.0,beras
+DKI Jakarta,2026-09-28,16950.0,beras
+Jawa Tengah,2026-09-28,15700.0,beras
+DI Yogyakarta,2026-09-28,14800.0,beras
+Jawa Timur,2026-09-28,15250.0,beras
+Bali,2026-09-28,16050.0,beras
+Nusa Tenggara Barat,2026-09-28,14000.0,beras
+Nusa Tenggara Timur,2026-09-28,15400.0,beras
+Kalimantan Barat,2026-09-28,16950.0,beras
+Kalimantan Selatan,2026-09-28,19700.0,beras
+Kalimantan Tengah,2026-09-28,20150.0,beras
+Kalimantan Timur,2026-09-28,16650.0,beras
+Kalimantan Utara,2026-09-28,17250.0,beras
+Gorontalo,2026-09-28,16700.0,beras
+Sulawesi Selatan,2026-09-28,14400.0,beras
+Sulawesi Tenggara,2026-09-28,15800.0,beras
+Sulawesi Tengah,2026-09-28,16250.0,beras
+Sulawesi Utara,2026-09-28,16300.0,beras
+Sulawesi Barat,2026-09-28,14600.0,beras
+Maluku,2026-09-28,17150.0,beras
+Maluku Utara,2026-09-28,17700.0,beras
+Papua,2026-09-28,19250.0,beras
+Papua Barat,2026-09-28,17200.0,beras
+Aceh,2026-09-29,15600.0,beras
+Sumatera Utara,2026-09-29,15450.0,beras
+Sumatera Barat,2026-09-29,18050.0,beras
+Riau,2026-09-29,16750.0,beras
+Kepulauan Riau,2026-09-29,15400.0,beras
+Jambi,2026-09-29,15700.0,beras
+Bengkulu,2026-09-29,15950.0,beras
+Sumatera Selatan,2026-09-29,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-29,15750.0,beras
+Lampung,2026-09-29,15750.0,beras
+Banten,2026-09-29,16300.0,beras
+Jawa Barat,2026-09-29,15600.0,beras
+DKI Jakarta,2026-09-29,16950.0,beras
+Jawa Tengah,2026-09-29,15650.0,beras
+DI Yogyakarta,2026-09-29,14800.0,beras
+Jawa Timur,2026-09-29,15250.0,beras
+Bali,2026-09-29,16100.0,beras
+Nusa Tenggara Barat,2026-09-29,14000.0,beras
+Nusa Tenggara Timur,2026-09-29,15400.0,beras
+Kalimantan Barat,2026-09-29,16950.0,beras
+Kalimantan Selatan,2026-09-29,19750.0,beras
+Kalimantan Tengah,2026-09-29,20150.0,beras
+Kalimantan Timur,2026-09-29,16650.0,beras
+Kalimantan Utara,2026-09-29,17250.0,beras
+Gorontalo,2026-09-29,16700.0,beras
+Sulawesi Selatan,2026-09-29,14400.0,beras
+Sulawesi Tenggara,2026-09-29,15800.0,beras
+Sulawesi Tengah,2026-09-29,16250.0,beras
+Sulawesi Utara,2026-09-29,16300.0,beras
+Sulawesi Barat,2026-09-29,14600.0,beras
+Maluku,2026-09-29,17150.0,beras
+Maluku Utara,2026-09-29,17700.0,beras
+Papua,2026-09-29,19250.0,beras
+Papua Barat,2026-09-29,17200.0,beras
+Aceh,2026-09-30,15600.0,beras
+Sumatera Utara,2026-09-30,15450.0,beras
+Sumatera Barat,2026-09-30,18050.0,beras
+Riau,2026-09-30,16800.0,beras
+Kepulauan Riau,2026-09-30,15400.0,beras
+Jambi,2026-09-30,15700.0,beras
+Bengkulu,2026-09-30,15950.0,beras
+Sumatera Selatan,2026-09-30,16300.0,beras
+Kepulauan Bangka Belitung,2026-09-30,15750.0,beras
+Lampung,2026-09-30,15750.0,beras
+Banten,2026-09-30,16300.0,beras
+Jawa Barat,2026-09-30,15600.0,beras
+DKI Jakarta,2026-09-30,16950.0,beras
+Jawa Tengah,2026-09-30,15700.0,beras
+DI Yogyakarta,2026-09-30,14800.0,beras
+Jawa Timur,2026-09-30,15250.0,beras
+Bali,2026-09-30,16100.0,beras
+Nusa Tenggara Barat,2026-09-30,14000.0,beras
+Nusa Tenggara Timur,2026-09-30,15400.0,beras
+Kalimantan Barat,2026-09-30,16950.0,beras
+Kalimantan Selatan,2026-09-30,19750.0,beras
+Kalimantan Tengah,2026-09-30,20150.0,beras
+Kalimantan Timur,2026-09-30,16600.0,beras
+Kalimantan Utara,2026-09-30,17250.0,beras
+Gorontalo,2026-09-30,16700.0,beras
+Sulawesi Selatan,2026-09-30,14500.0,beras
+Sulawesi Tenggara,2026-09-30,15800.0,beras
+Sulawesi Tengah,2026-09-30,16250.0,beras
+Sulawesi Utara,2026-09-30,16300.0,beras
+Sulawesi Barat,2026-09-30,14600.0,beras
+Maluku,2026-09-30,17150.0,beras
+Maluku Utara,2026-09-30,17700.0,beras
+Papua,2026-09-30,19250.0,beras
+Papua Barat,2026-09-30,17200.0,beras
+Aceh,2026-10-01,15600.0,beras
+Sumatera Utara,2026-10-01,15500.0,beras
+Sumatera Barat,2026-10-01,18050.0,beras
+Riau,2026-10-01,16750.0,beras
+Kepulauan Riau,2026-10-01,15400.0,beras
+Jambi,2026-10-01,15700.0,beras
+Bengkulu,2026-10-01,15950.0,beras
+Sumatera Selatan,2026-10-01,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-01,15750.0,beras
+Lampung,2026-10-01,15750.0,beras
+Banten,2026-10-01,16300.0,beras
+Jawa Barat,2026-10-01,15600.0,beras
+DKI Jakarta,2026-10-01,16950.0,beras
+Jawa Tengah,2026-10-01,15700.0,beras
+DI Yogyakarta,2026-10-01,14800.0,beras
+Jawa Timur,2026-10-01,15250.0,beras
+Bali,2026-10-01,16100.0,beras
+Nusa Tenggara Barat,2026-10-01,14000.0,beras
+Nusa Tenggara Timur,2026-10-01,15400.0,beras
+Kalimantan Barat,2026-10-01,16950.0,beras
+Kalimantan Selatan,2026-10-01,19750.0,beras
+Kalimantan Tengah,2026-10-01,20150.0,beras
+Kalimantan Timur,2026-10-01,16600.0,beras
+Kalimantan Utara,2026-10-01,17350.0,beras
+Gorontalo,2026-10-01,16700.0,beras
+Sulawesi Selatan,2026-10-01,14500.0,beras
+Sulawesi Tenggara,2026-10-01,15800.0,beras
+Sulawesi Tengah,2026-10-01,16250.0,beras
+Sulawesi Utara,2026-10-01,16300.0,beras
+Sulawesi Barat,2026-10-01,14600.0,beras
+Maluku,2026-10-01,17150.0,beras
+Maluku Utara,2026-10-01,17700.0,beras
+Papua,2026-10-01,19250.0,beras
+Papua Barat,2026-10-01,17200.0,beras
+Aceh,2026-10-02,15600.0,beras
+Sumatera Utara,2026-10-02,15500.0,beras
+Sumatera Barat,2026-10-02,18050.0,beras
+Riau,2026-10-02,16750.0,beras
+Kepulauan Riau,2026-10-02,15400.0,beras
+Jambi,2026-10-02,15700.0,beras
+Bengkulu,2026-10-02,15950.0,beras
+Sumatera Selatan,2026-10-02,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-02,15750.0,beras
+Lampung,2026-10-02,15750.0,beras
+Banten,2026-10-02,16300.0,beras
+Jawa Barat,2026-10-02,15600.0,beras
+DKI Jakarta,2026-10-02,16950.0,beras
+Jawa Tengah,2026-10-02,15700.0,beras
+DI Yogyakarta,2026-10-02,14800.0,beras
+Jawa Timur,2026-10-02,15250.0,beras
+Bali,2026-10-02,16100.0,beras
+Nusa Tenggara Barat,2026-10-02,14000.0,beras
+Nusa Tenggara Timur,2026-10-02,15400.0,beras
+Kalimantan Barat,2026-10-02,16950.0,beras
+Kalimantan Selatan,2026-10-02,19750.0,beras
+Kalimantan Tengah,2026-10-02,20150.0,beras
+Kalimantan Timur,2026-10-02,16600.0,beras
+Kalimantan Utara,2026-10-02,17250.0,beras
+Gorontalo,2026-10-02,16700.0,beras
+Sulawesi Selatan,2026-10-02,14500.0,beras
+Sulawesi Tenggara,2026-10-02,15800.0,beras
+Sulawesi Tengah,2026-10-02,16250.0,beras
+Sulawesi Utara,2026-10-02,16300.0,beras
+Sulawesi Barat,2026-10-02,14600.0,beras
+Maluku,2026-10-02,17150.0,beras
+Maluku Utara,2026-10-02,17700.0,beras
+Papua,2026-10-02,19250.0,beras
+Papua Barat,2026-10-02,17200.0,beras
+Aceh,2026-10-05,15600.0,beras
+Sumatera Utara,2026-10-05,15500.0,beras
+Sumatera Barat,2026-10-05,18050.0,beras
+Riau,2026-10-05,16800.0,beras
+Kepulauan Riau,2026-10-05,15400.0,beras
+Jambi,2026-10-05,15700.0,beras
+Bengkulu,2026-10-05,15950.0,beras
+Sumatera Selatan,2026-10-05,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-05,15750.0,beras
+Lampung,2026-10-05,15750.0,beras
+Banten,2026-10-05,16300.0,beras
+Jawa Barat,2026-10-05,15600.0,beras
+DKI Jakarta,2026-10-05,16950.0,beras
+Jawa Tengah,2026-10-05,15700.0,beras
+DI Yogyakarta,2026-10-05,14800.0,beras
+Jawa Timur,2026-10-05,15300.0,beras
+Bali,2026-10-05,16050.0,beras
+Nusa Tenggara Barat,2026-10-05,14000.0,beras
+Nusa Tenggara Timur,2026-10-05,15400.0,beras
+Kalimantan Barat,2026-10-05,16950.0,beras
+Kalimantan Selatan,2026-10-05,19750.0,beras
+Kalimantan Tengah,2026-10-05,20150.0,beras
+Kalimantan Timur,2026-10-05,16600.0,beras
+Kalimantan Utara,2026-10-05,17150.0,beras
+Gorontalo,2026-10-05,16700.0,beras
+Sulawesi Selatan,2026-10-05,14600.0,beras
+Sulawesi Tenggara,2026-10-05,15800.0,beras
+Sulawesi Tengah,2026-10-05,16250.0,beras
+Sulawesi Utara,2026-10-05,16400.0,beras
+Sulawesi Barat,2026-10-05,14600.0,beras
+Maluku,2026-10-05,17150.0,beras
+Maluku Utara,2026-10-05,17700.0,beras
+Papua,2026-10-05,19250.0,beras
+Papua Barat,2026-10-05,17200.0,beras
+Aceh,2026-10-06,15600.0,beras
+Sumatera Utara,2026-10-06,15500.0,beras
+Sumatera Barat,2026-10-06,18050.0,beras
+Riau,2026-10-06,16900.0,beras
+Kepulauan Riau,2026-10-06,15400.0,beras
+Jambi,2026-10-06,15700.0,beras
+Bengkulu,2026-10-06,15950.0,beras
+Sumatera Selatan,2026-10-06,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-06,15750.0,beras
+Lampung,2026-10-06,15750.0,beras
+Banten,2026-10-06,16300.0,beras
+Jawa Barat,2026-10-06,15600.0,beras
+DKI Jakarta,2026-10-06,16950.0,beras
+Jawa Tengah,2026-10-06,15700.0,beras
+DI Yogyakarta,2026-10-06,14800.0,beras
+Jawa Timur,2026-10-06,15300.0,beras
+Bali,2026-10-06,15950.0,beras
+Nusa Tenggara Barat,2026-10-06,13950.0,beras
+Nusa Tenggara Timur,2026-10-06,15400.0,beras
+Kalimantan Barat,2026-10-06,16950.0,beras
+Kalimantan Selatan,2026-10-06,19750.0,beras
+Kalimantan Tengah,2026-10-06,20150.0,beras
+Kalimantan Timur,2026-10-06,16600.0,beras
+Kalimantan Utara,2026-10-06,17300.0,beras
+Gorontalo,2026-10-06,16700.0,beras
+Sulawesi Selatan,2026-10-06,14600.0,beras
+Sulawesi Tenggara,2026-10-06,15800.0,beras
+Sulawesi Tengah,2026-10-06,16250.0,beras
+Sulawesi Utara,2026-10-06,16450.0,beras
+Sulawesi Barat,2026-10-06,14600.0,beras
+Maluku,2026-10-06,17150.0,beras
+Maluku Utara,2026-10-06,17700.0,beras
+Papua,2026-10-06,19250.0,beras
+Papua Barat,2026-10-06,17200.0,beras
+Aceh,2026-10-07,15600.0,beras
+Sumatera Utara,2026-10-07,15500.0,beras
+Sumatera Barat,2026-10-07,18050.0,beras
+Riau,2026-10-07,16800.0,beras
+Kepulauan Riau,2026-10-07,15400.0,beras
+Jambi,2026-10-07,15700.0,beras
+Bengkulu,2026-10-07,15950.0,beras
+Sumatera Selatan,2026-10-07,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-07,15750.0,beras
+Lampung,2026-10-07,15750.0,beras
+Banten,2026-10-07,16350.0,beras
+Jawa Barat,2026-10-07,15600.0,beras
+DKI Jakarta,2026-10-07,16950.0,beras
+Jawa Tengah,2026-10-07,15700.0,beras
+DI Yogyakarta,2026-10-07,14800.0,beras
+Jawa Timur,2026-10-07,15300.0,beras
+Bali,2026-10-07,16050.0,beras
+Nusa Tenggara Barat,2026-10-07,13900.0,beras
+Nusa Tenggara Timur,2026-10-07,15400.0,beras
+Kalimantan Barat,2026-10-07,16950.0,beras
+Kalimantan Selatan,2026-10-07,19750.0,beras
+Kalimantan Tengah,2026-10-07,20150.0,beras
+Kalimantan Timur,2026-10-07,16600.0,beras
+Kalimantan Utara,2026-10-07,17300.0,beras
+Gorontalo,2026-10-07,16700.0,beras
+Sulawesi Selatan,2026-10-07,14650.0,beras
+Sulawesi Tenggara,2026-10-07,15850.0,beras
+Sulawesi Tengah,2026-10-07,16250.0,beras
+Sulawesi Utara,2026-10-07,16450.0,beras
+Sulawesi Barat,2026-10-07,14600.0,beras
+Maluku,2026-10-07,17150.0,beras
+Maluku Utara,2026-10-07,17700.0,beras
+Papua,2026-10-07,19250.0,beras
+Papua Barat,2026-10-07,17200.0,beras
+Aceh,2026-10-08,15600.0,beras
+Sumatera Utara,2026-10-08,15500.0,beras
+Sumatera Barat,2026-10-08,18050.0,beras
+Riau,2026-10-08,16800.0,beras
+Kepulauan Riau,2026-10-08,15400.0,beras
+Jambi,2026-10-08,15700.0,beras
+Bengkulu,2026-10-08,16100.0,beras
+Sumatera Selatan,2026-10-08,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-08,15750.0,beras
+Lampung,2026-10-08,15750.0,beras
+Banten,2026-10-08,16350.0,beras
+Jawa Barat,2026-10-08,15600.0,beras
+DKI Jakarta,2026-10-08,16950.0,beras
+Jawa Tengah,2026-10-08,15700.0,beras
+DI Yogyakarta,2026-10-08,14800.0,beras
+Jawa Timur,2026-10-08,15300.0,beras
+Bali,2026-10-08,16050.0,beras
+Nusa Tenggara Barat,2026-10-08,13900.0,beras
+Nusa Tenggara Timur,2026-10-08,15400.0,beras
+Kalimantan Barat,2026-10-08,16950.0,beras
+Kalimantan Selatan,2026-10-08,19750.0,beras
+Kalimantan Tengah,2026-10-08,20150.0,beras
+Kalimantan Timur,2026-10-08,16600.0,beras
+Kalimantan Utara,2026-10-08,17300.0,beras
+Gorontalo,2026-10-08,16700.0,beras
+Sulawesi Selatan,2026-10-08,14650.0,beras
+Sulawesi Tenggara,2026-10-08,15850.0,beras
+Sulawesi Tengah,2026-10-08,16250.0,beras
+Sulawesi Utara,2026-10-08,16450.0,beras
+Sulawesi Barat,2026-10-08,14600.0,beras
+Maluku,2026-10-08,17150.0,beras
+Maluku Utara,2026-10-08,17700.0,beras
+Papua,2026-10-08,19250.0,beras
+Papua Barat,2026-10-08,17200.0,beras
+Aceh,2026-10-09,15600.0,beras
+Sumatera Utara,2026-10-09,15500.0,beras
+Sumatera Barat,2026-10-09,18050.0,beras
+Riau,2026-10-09,16800.0,beras
+Kepulauan Riau,2026-10-09,15650.0,beras
+Jambi,2026-10-09,15700.0,beras
+Bengkulu,2026-10-09,16150.0,beras
+Sumatera Selatan,2026-10-09,16350.0,beras
+Kepulauan Bangka Belitung,2026-10-09,15750.0,beras
+Lampung,2026-10-09,15800.0,beras
+Banten,2026-10-09,16350.0,beras
+Jawa Barat,2026-10-09,15600.0,beras
+DKI Jakarta,2026-10-09,16950.0,beras
+Jawa Tengah,2026-10-09,15700.0,beras
+DI Yogyakarta,2026-10-09,14800.0,beras
+Jawa Timur,2026-10-09,15300.0,beras
+Bali,2026-10-09,16050.0,beras
+Nusa Tenggara Barat,2026-10-09,13900.0,beras
+Nusa Tenggara Timur,2026-10-09,15400.0,beras
+Kalimantan Barat,2026-10-09,16950.0,beras
+Kalimantan Selatan,2026-10-09,19750.0,beras
+Kalimantan Tengah,2026-10-09,20150.0,beras
+Kalimantan Timur,2026-10-09,16600.0,beras
+Kalimantan Utara,2026-10-09,17300.0,beras
+Gorontalo,2026-10-09,16700.0,beras
+Sulawesi Selatan,2026-10-09,14650.0,beras
+Sulawesi Tenggara,2026-10-09,15850.0,beras
+Sulawesi Tengah,2026-10-09,16250.0,beras
+Sulawesi Utara,2026-10-09,16450.0,beras
+Sulawesi Barat,2026-10-09,14600.0,beras
+Maluku,2026-10-09,17150.0,beras
+Maluku Utara,2026-10-09,17700.0,beras
+Papua,2026-10-09,19250.0,beras
+Papua Barat,2026-10-09,17200.0,beras
+Aceh,2026-10-12,15600.0,beras
+Sumatera Utara,2026-10-12,15500.0,beras
+Sumatera Barat,2026-10-12,18050.0,beras
+Riau,2026-10-12,16800.0,beras
+Kepulauan Riau,2026-10-12,15400.0,beras
+Jambi,2026-10-12,15700.0,beras
+Bengkulu,2026-10-12,16150.0,beras
+Sumatera Selatan,2026-10-12,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-12,15750.0,beras
+Lampung,2026-10-12,15800.0,beras
+Banten,2026-10-12,16350.0,beras
+Jawa Barat,2026-10-12,15600.0,beras
+DKI Jakarta,2026-10-12,16950.0,beras
+Jawa Tengah,2026-10-12,15700.0,beras
+DI Yogyakarta,2026-10-12,14800.0,beras
+Jawa Timur,2026-10-12,15300.0,beras
+Bali,2026-10-12,16100.0,beras
+Nusa Tenggara Barat,2026-10-12,13900.0,beras
+Nusa Tenggara Timur,2026-10-12,15400.0,beras
+Kalimantan Barat,2026-10-12,16950.0,beras
+Kalimantan Selatan,2026-10-12,19750.0,beras
+Kalimantan Tengah,2026-10-12,20150.0,beras
+Kalimantan Timur,2026-10-12,16600.0,beras
+Kalimantan Utara,2026-10-12,17300.0,beras
+Gorontalo,2026-10-12,16700.0,beras
+Sulawesi Selatan,2026-10-12,14650.0,beras
+Sulawesi Tenggara,2026-10-12,15850.0,beras
+Sulawesi Tengah,2026-10-12,16250.0,beras
+Sulawesi Utara,2026-10-12,16450.0,beras
+Sulawesi Barat,2026-10-12,14600.0,beras
+Maluku,2026-10-12,17150.0,beras
+Maluku Utara,2026-10-12,17700.0,beras
+Papua,2026-10-12,19250.0,beras
+Papua Barat,2026-10-12,17200.0,beras
+Aceh,2026-10-13,15600.0,beras
+Sumatera Utara,2026-10-13,15500.0,beras
+Sumatera Barat,2026-10-13,18050.0,beras
+Riau,2026-10-13,16800.0,beras
+Kepulauan Riau,2026-10-13,,beras
+Jambi,2026-10-13,15700.0,beras
+Bengkulu,2026-10-13,16150.0,beras
+Sumatera Selatan,2026-10-13,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-13,15750.0,beras
+Lampung,2026-10-13,15800.0,beras
+Banten,2026-10-13,16350.0,beras
+Jawa Barat,2026-10-13,15600.0,beras
+DKI Jakarta,2026-10-13,16950.0,beras
+Jawa Tengah,2026-10-13,15700.0,beras
+DI Yogyakarta,2026-10-13,14800.0,beras
+Jawa Timur,2026-10-13,15300.0,beras
+Bali,2026-10-13,16100.0,beras
+Nusa Tenggara Barat,2026-10-13,13900.0,beras
+Nusa Tenggara Timur,2026-10-13,15400.0,beras
+Kalimantan Barat,2026-10-13,16950.0,beras
+Kalimantan Selatan,2026-10-13,19750.0,beras
+Kalimantan Tengah,2026-10-13,20150.0,beras
+Kalimantan Timur,2026-10-13,16600.0,beras
+Kalimantan Utara,2026-10-13,17300.0,beras
+Gorontalo,2026-10-13,16700.0,beras
+Sulawesi Selatan,2026-10-13,14650.0,beras
+Sulawesi Tenggara,2026-10-13,15850.0,beras
+Sulawesi Tengah,2026-10-13,16250.0,beras
+Sulawesi Utara,2026-10-13,16500.0,beras
+Sulawesi Barat,2026-10-13,14600.0,beras
+Maluku,2026-10-13,17150.0,beras
+Maluku Utara,2026-10-13,17700.0,beras
+Papua,2026-10-13,19250.0,beras
+Papua Barat,2026-10-13,17200.0,beras
+Aceh,2026-10-14,15750.0,beras
+Sumatera Utara,2026-10-14,15500.0,beras
+Sumatera Barat,2026-10-14,18050.0,beras
+Riau,2026-10-14,16950.0,beras
+Kepulauan Riau,2026-10-14,15400.0,beras
+Jambi,2026-10-14,15750.0,beras
+Bengkulu,2026-10-14,16150.0,beras
+Sumatera Selatan,2026-10-14,,beras
+Kepulauan Bangka Belitung,2026-10-14,15750.0,beras
+Lampung,2026-10-14,15800.0,beras
+Banten,2026-10-14,16350.0,beras
+Jawa Barat,2026-10-14,15600.0,beras
+DKI Jakarta,2026-10-14,16950.0,beras
+Jawa Tengah,2026-10-14,15700.0,beras
+DI Yogyakarta,2026-10-14,14800.0,beras
+Jawa Timur,2026-10-14,15300.0,beras
+Bali,2026-10-14,16100.0,beras
+Nusa Tenggara Barat,2026-10-14,13900.0,beras
+Nusa Tenggara Timur,2026-10-14,15400.0,beras
+Kalimantan Barat,2026-10-14,16950.0,beras
+Kalimantan Selatan,2026-10-14,19750.0,beras
+Kalimantan Tengah,2026-10-14,20150.0,beras
+Kalimantan Timur,2026-10-14,16450.0,beras
+Kalimantan Utara,2026-10-14,17300.0,beras
+Gorontalo,2026-10-14,16700.0,beras
+Sulawesi Selatan,2026-10-14,14650.0,beras
+Sulawesi Tenggara,2026-10-14,15850.0,beras
+Sulawesi Tengah,2026-10-14,16250.0,beras
+Sulawesi Utara,2026-10-14,16450.0,beras
+Sulawesi Barat,2026-10-14,14600.0,beras
+Maluku,2026-10-14,17150.0,beras
+Maluku Utara,2026-10-14,17700.0,beras
+Papua,2026-10-14,19250.0,beras
+Papua Barat,2026-10-14,17200.0,beras
+Aceh,2026-10-15,15600.0,beras
+Sumatera Utara,2026-10-15,15500.0,beras
+Sumatera Barat,2026-10-15,18050.0,beras
+Riau,2026-10-15,16800.0,beras
+Kepulauan Riau,2026-10-15,15400.0,beras
+Jambi,2026-10-15,15750.0,beras
+Bengkulu,2026-10-15,16150.0,beras
+Sumatera Selatan,2026-10-15,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-15,15750.0,beras
+Lampung,2026-10-15,15800.0,beras
+Banten,2026-10-15,16350.0,beras
+Jawa Barat,2026-10-15,15600.0,beras
+DKI Jakarta,2026-10-15,16950.0,beras
+Jawa Tengah,2026-10-15,15700.0,beras
+DI Yogyakarta,2026-10-15,14800.0,beras
+Jawa Timur,2026-10-15,15300.0,beras
+Bali,2026-10-15,16100.0,beras
+Nusa Tenggara Barat,2026-10-15,13900.0,beras
+Nusa Tenggara Timur,2026-10-15,15400.0,beras
+Kalimantan Barat,2026-10-15,16950.0,beras
+Kalimantan Selatan,2026-10-15,19750.0,beras
+Kalimantan Tengah,2026-10-15,20150.0,beras
+Kalimantan Timur,2026-10-15,16800.0,beras
+Kalimantan Utara,2026-10-15,17300.0,beras
+Gorontalo,2026-10-15,16700.0,beras
+Sulawesi Selatan,2026-10-15,14650.0,beras
+Sulawesi Tenggara,2026-10-15,15850.0,beras
+Sulawesi Tengah,2026-10-15,16250.0,beras
+Sulawesi Utara,2026-10-15,16450.0,beras
+Sulawesi Barat,2026-10-15,14600.0,beras
+Maluku,2026-10-15,17150.0,beras
+Maluku Utara,2026-10-15,17700.0,beras
+Papua,2026-10-15,19250.0,beras
+Papua Barat,2026-10-15,17200.0,beras
+Aceh,2026-10-16,15600.0,beras
+Sumatera Utara,2026-10-16,15500.0,beras
+Sumatera Barat,2026-10-16,18050.0,beras
+Riau,2026-10-16,16800.0,beras
+Kepulauan Riau,2026-10-16,15400.0,beras
+Jambi,2026-10-16,15750.0,beras
+Bengkulu,2026-10-16,16150.0,beras
+Sumatera Selatan,2026-10-16,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-16,15750.0,beras
+Lampung,2026-10-16,15800.0,beras
+Banten,2026-10-16,16350.0,beras
+Jawa Barat,2026-10-16,15600.0,beras
+DKI Jakarta,2026-10-16,16950.0,beras
+Jawa Tengah,2026-10-16,15700.0,beras
+DI Yogyakarta,2026-10-16,14800.0,beras
+Jawa Timur,2026-10-16,15300.0,beras
+Bali,2026-10-16,16100.0,beras
+Nusa Tenggara Barat,2026-10-16,13900.0,beras
+Nusa Tenggara Timur,2026-10-16,15400.0,beras
+Kalimantan Barat,2026-10-16,16950.0,beras
+Kalimantan Selatan,2026-10-16,19750.0,beras
+Kalimantan Tengah,2026-10-16,20150.0,beras
+Kalimantan Timur,2026-10-16,16650.0,beras
+Kalimantan Utara,2026-10-16,17300.0,beras
+Gorontalo,2026-10-16,16700.0,beras
+Sulawesi Selatan,2026-10-16,14650.0,beras
+Sulawesi Tenggara,2026-10-16,15850.0,beras
+Sulawesi Tengah,2026-10-16,16250.0,beras
+Sulawesi Utara,2026-10-16,16450.0,beras
+Sulawesi Barat,2026-10-16,14600.0,beras
+Maluku,2026-10-16,17150.0,beras
+Maluku Utara,2026-10-16,17700.0,beras
+Papua,2026-10-16,19250.0,beras
+Papua Barat,2026-10-16,17200.0,beras
+Aceh,2026-10-19,15600.0,beras
+Sumatera Utara,2026-10-19,15500.0,beras
+Sumatera Barat,2026-10-19,18050.0,beras
+Riau,2026-10-19,16950.0,beras
+Kepulauan Riau,2026-10-19,15400.0,beras
+Jambi,2026-10-19,15800.0,beras
+Bengkulu,2026-10-19,16150.0,beras
+Sumatera Selatan,2026-10-19,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-19,15750.0,beras
+Lampung,2026-10-19,15900.0,beras
+Banten,2026-10-19,16350.0,beras
+Jawa Barat,2026-10-19,15600.0,beras
+DKI Jakarta,2026-10-19,16950.0,beras
+Jawa Tengah,2026-10-19,15700.0,beras
+DI Yogyakarta,2026-10-19,14800.0,beras
+Jawa Timur,2026-10-19,15300.0,beras
+Bali,2026-10-19,16100.0,beras
+Nusa Tenggara Barat,2026-10-19,13950.0,beras
+Nusa Tenggara Timur,2026-10-19,15400.0,beras
+Kalimantan Barat,2026-10-19,16950.0,beras
+Kalimantan Selatan,2026-10-19,19750.0,beras
+Kalimantan Tengah,2026-10-19,20150.0,beras
+Kalimantan Timur,2026-10-19,16650.0,beras
+Kalimantan Utara,2026-10-19,17300.0,beras
+Gorontalo,2026-10-19,16700.0,beras
+Sulawesi Selatan,2026-10-19,14650.0,beras
+Sulawesi Tenggara,2026-10-19,15850.0,beras
+Sulawesi Tengah,2026-10-19,16250.0,beras
+Sulawesi Utara,2026-10-19,16450.0,beras
+Sulawesi Barat,2026-10-19,14600.0,beras
+Maluku,2026-10-19,17150.0,beras
+Maluku Utara,2026-10-19,17700.0,beras
+Papua,2026-10-19,19250.0,beras
+Papua Barat,2026-10-19,17200.0,beras
+Aceh,2026-10-20,15550.0,beras
+Sumatera Utara,2026-10-20,15450.0,beras
+Sumatera Barat,2026-10-20,18050.0,beras
+Riau,2026-10-20,16850.0,beras
+Kepulauan Riau,2026-10-20,15400.0,beras
+Jambi,2026-10-20,15800.0,beras
+Bengkulu,2026-10-20,16150.0,beras
+Sumatera Selatan,2026-10-20,,beras
+Kepulauan Bangka Belitung,2026-10-20,15750.0,beras
+Lampung,2026-10-20,15900.0,beras
+Banten,2026-10-20,16350.0,beras
+Jawa Barat,2026-10-20,15600.0,beras
+DKI Jakarta,2026-10-20,16950.0,beras
+Jawa Tengah,2026-10-20,15700.0,beras
+DI Yogyakarta,2026-10-20,14800.0,beras
+Jawa Timur,2026-10-20,15300.0,beras
+Bali,2026-10-20,16100.0,beras
+Nusa Tenggara Barat,2026-10-20,13950.0,beras
+Nusa Tenggara Timur,2026-10-20,15400.0,beras
+Kalimantan Barat,2026-10-20,17000.0,beras
+Kalimantan Selatan,2026-10-20,19750.0,beras
+Kalimantan Tengah,2026-10-20,20150.0,beras
+Kalimantan Timur,2026-10-20,16650.0,beras
+Kalimantan Utara,2026-10-20,17300.0,beras
+Gorontalo,2026-10-20,16700.0,beras
+Sulawesi Selatan,2026-10-20,14650.0,beras
+Sulawesi Tenggara,2026-10-20,15850.0,beras
+Sulawesi Tengah,2026-10-20,16250.0,beras
+Sulawesi Utara,2026-10-20,16450.0,beras
+Sulawesi Barat,2026-10-20,14600.0,beras
+Maluku,2026-10-20,17150.0,beras
+Maluku Utara,2026-10-20,17700.0,beras
+Papua,2026-10-20,19250.0,beras
+Papua Barat,2026-10-20,17200.0,beras
+Aceh,2026-10-21,15550.0,beras
+Sumatera Utara,2026-10-21,15400.0,beras
+Sumatera Barat,2026-10-21,18050.0,beras
+Riau,2026-10-21,16850.0,beras
+Kepulauan Riau,2026-10-21,15400.0,beras
+Jambi,2026-10-21,15800.0,beras
+Bengkulu,2026-10-21,16200.0,beras
+Sumatera Selatan,2026-10-21,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-21,15750.0,beras
+Lampung,2026-10-21,15900.0,beras
+Banten,2026-10-21,16350.0,beras
+Jawa Barat,2026-10-21,15600.0,beras
+DKI Jakarta,2026-10-21,16950.0,beras
+Jawa Tengah,2026-10-21,15700.0,beras
+DI Yogyakarta,2026-10-21,14800.0,beras
+Jawa Timur,2026-10-21,15300.0,beras
+Bali,2026-10-21,16100.0,beras
+Nusa Tenggara Barat,2026-10-21,13950.0,beras
+Nusa Tenggara Timur,2026-10-21,15400.0,beras
+Kalimantan Barat,2026-10-21,17000.0,beras
+Kalimantan Selatan,2026-10-21,19750.0,beras
+Kalimantan Tengah,2026-10-21,20150.0,beras
+Kalimantan Timur,2026-10-21,16800.0,beras
+Kalimantan Utara,2026-10-21,17300.0,beras
+Gorontalo,2026-10-21,16700.0,beras
+Sulawesi Selatan,2026-10-21,14650.0,beras
+Sulawesi Tenggara,2026-10-21,15850.0,beras
+Sulawesi Tengah,2026-10-21,16350.0,beras
+Sulawesi Utara,2026-10-21,16450.0,beras
+Sulawesi Barat,2026-10-21,14600.0,beras
+Maluku,2026-10-21,17150.0,beras
+Maluku Utara,2026-10-21,17700.0,beras
+Papua,2026-10-21,19350.0,beras
+Papua Barat,2026-10-21,17200.0,beras
+Aceh,2026-10-22,15550.0,beras
+Sumatera Utara,2026-10-22,15400.0,beras
+Sumatera Barat,2026-10-22,18050.0,beras
+Riau,2026-10-22,16850.0,beras
+Kepulauan Riau,2026-10-22,15400.0,beras
+Jambi,2026-10-22,15800.0,beras
+Bengkulu,2026-10-22,16200.0,beras
+Sumatera Selatan,2026-10-22,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-22,15750.0,beras
+Lampung,2026-10-22,15900.0,beras
+Banten,2026-10-22,16350.0,beras
+Jawa Barat,2026-10-22,15600.0,beras
+DKI Jakarta,2026-10-22,16950.0,beras
+Jawa Tengah,2026-10-22,15700.0,beras
+DI Yogyakarta,2026-10-22,14800.0,beras
+Jawa Timur,2026-10-22,15300.0,beras
+Bali,2026-10-22,16100.0,beras
+Nusa Tenggara Barat,2026-10-22,13950.0,beras
+Nusa Tenggara Timur,2026-10-22,15400.0,beras
+Kalimantan Barat,2026-10-22,17000.0,beras
+Kalimantan Selatan,2026-10-22,19750.0,beras
+Kalimantan Tengah,2026-10-22,20150.0,beras
+Kalimantan Timur,2026-10-22,16850.0,beras
+Kalimantan Utara,2026-10-22,17300.0,beras
+Gorontalo,2026-10-22,16700.0,beras
+Sulawesi Selatan,2026-10-22,14650.0,beras
+Sulawesi Tenggara,2026-10-22,15850.0,beras
+Sulawesi Tengah,2026-10-22,16250.0,beras
+Sulawesi Utara,2026-10-22,16450.0,beras
+Sulawesi Barat,2026-10-22,14600.0,beras
+Maluku,2026-10-22,17150.0,beras
+Maluku Utara,2026-10-22,17700.0,beras
+Papua,2026-10-22,19350.0,beras
+Papua Barat,2026-10-22,17200.0,beras
+Aceh,2026-10-23,15600.0,beras
+Sumatera Utara,2026-10-23,15400.0,beras
+Sumatera Barat,2026-10-23,18050.0,beras
+Riau,2026-10-23,16850.0,beras
+Kepulauan Riau,2026-10-23,15400.0,beras
+Jambi,2026-10-23,15800.0,beras
+Bengkulu,2026-10-23,16200.0,beras
+Sumatera Selatan,2026-10-23,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-23,15750.0,beras
+Lampung,2026-10-23,15900.0,beras
+Banten,2026-10-23,16350.0,beras
+Jawa Barat,2026-10-23,15700.0,beras
+DKI Jakarta,2026-10-23,16950.0,beras
+Jawa Tengah,2026-10-23,15700.0,beras
+DI Yogyakarta,2026-10-23,14800.0,beras
+Jawa Timur,2026-10-23,15300.0,beras
+Bali,2026-10-23,16100.0,beras
+Nusa Tenggara Barat,2026-10-23,13950.0,beras
+Nusa Tenggara Timur,2026-10-23,15400.0,beras
+Kalimantan Barat,2026-10-23,17000.0,beras
+Kalimantan Selatan,2026-10-23,19750.0,beras
+Kalimantan Tengah,2026-10-23,20150.0,beras
+Kalimantan Timur,2026-10-23,16750.0,beras
+Kalimantan Utara,2026-10-23,17300.0,beras
+Gorontalo,2026-10-23,16850.0,beras
+Sulawesi Selatan,2026-10-23,14650.0,beras
+Sulawesi Tenggara,2026-10-23,15850.0,beras
+Sulawesi Tengah,2026-10-23,16250.0,beras
+Sulawesi Utara,2026-10-23,16450.0,beras
+Sulawesi Barat,2026-10-23,14600.0,beras
+Maluku,2026-10-23,17150.0,beras
+Maluku Utara,2026-10-23,17700.0,beras
+Papua,2026-10-23,19350.0,beras
+Papua Barat,2026-10-23,17200.0,beras
+Aceh,2026-10-26,15550.0,beras
+Sumatera Utara,2026-10-26,15400.0,beras
+Sumatera Barat,2026-10-26,18050.0,beras
+Riau,2026-10-26,16850.0,beras
+Kepulauan Riau,2026-10-26,,beras
+Jambi,2026-10-26,15900.0,beras
+Bengkulu,2026-10-26,16200.0,beras
+Sumatera Selatan,2026-10-26,16300.0,beras
+Kepulauan Bangka Belitung,2026-10-26,15800.0,beras
+Lampung,2026-10-26,15900.0,beras
+Banten,2026-10-26,16350.0,beras
+Jawa Barat,2026-10-26,15600.0,beras
+DKI Jakarta,2026-10-26,16950.0,beras
+Jawa Tengah,2026-10-26,15700.0,beras
+DI Yogyakarta,2026-10-26,14800.0,beras
+Jawa Timur,2026-10-26,15300.0,beras
+Bali,2026-10-26,16100.0,beras
+Nusa Tenggara Barat,2026-10-26,13950.0,beras
+Nusa Tenggara Timur,2026-10-26,15400.0,beras
+Kalimantan Barat,2026-10-26,16950.0,beras
+Kalimantan Selatan,2026-10-26,19750.0,beras
+Kalimantan Tengah,2026-10-26,20200.0,beras
+Kalimantan Timur,2026-10-26,16750.0,beras
+Kalimantan Utara,2026-10-26,17300.0,beras
+Gorontalo,2026-10-26,,beras
+Sulawesi Selatan,2026-10-26,14700.0,beras
+Sulawesi Tenggara,2026-10-26,15850.0,beras
+Sulawesi Tengah,2026-10-26,16250.0,beras
+Sulawesi Utara,2026-10-26,16450.0,beras
+Sulawesi Barat,2026-10-26,14600.0,beras
+Maluku,2026-10-26,16950.0,beras
+Maluku Utara,2026-10-26,17700.0,beras
+Papua,2026-10-26,19350.0,beras
+Papua Barat,2026-10-26,17200.0,beras
+Aceh,2026-10-27,15600.0,beras
+Sumatera Utara,2026-10-27,15400.0,beras
+Sumatera Barat,2026-10-27,18050.0,beras
+Riau,2026-10-27,17250.0,beras
+Kepulauan Riau,2026-10-27,15400.0,beras
+Jambi,2026-10-27,15900.0,beras
+Bengkulu,2026-10-27,16200.0,beras
+Sumatera Selatan,2026-10-27,16350.0,beras
+Kepulauan Bangka Belitung,2026-10-27,15800.0,beras
+Lampung,2026-10-27,15900.0,beras
+Banten,2026-10-27,16350.0,beras
+Jawa Barat,2026-10-27,15600.0,beras
+DKI Jakarta,2026-10-27,16950.0,beras
+Jawa Tengah,2026-10-27,15700.0,beras
+DI Yogyakarta,2026-10-27,14800.0,beras
+Jawa Timur,2026-10-27,15300.0,beras
+Bali,2026-10-27,16100.0,beras
+Nusa Tenggara Barat,2026-10-27,14050.0,beras
+Nusa Tenggara Timur,2026-10-27,15400.0,beras
+Kalimantan Barat,2026-10-27,16950.0,beras
+Kalimantan Selatan,2026-10-27,19750.0,beras
+Kalimantan Tengah,2026-10-27,20200.0,beras
+Kalimantan Timur,2026-10-27,16750.0,beras
+Kalimantan Utara,2026-10-27,17300.0,beras
+Gorontalo,2026-10-27,16700.0,beras
+Sulawesi Selatan,2026-10-27,14700.0,beras
+Sulawesi Tenggara,2026-10-27,15850.0,beras
+Sulawesi Tengah,2026-10-27,16250.0,beras
+Sulawesi Utara,2026-10-27,16450.0,beras
+Sulawesi Barat,2026-10-27,14600.0,beras
+Maluku,2026-10-27,16950.0,beras
+Maluku Utara,2026-10-27,17700.0,beras
+Papua,2026-10-27,19350.0,beras
+Papua Barat,2026-10-27,17200.0,beras
+Aceh,2026-10-28,15600.0,beras
+Sumatera Utara,2026-10-28,15400.0,beras
+Sumatera Barat,2026-10-28,18050.0,beras
+Riau,2026-10-28,17400.0,beras
+Kepulauan Riau,2026-10-28,,beras
+Jambi,2026-10-28,15900.0,beras
+Bengkulu,2026-10-28,16300.0,beras
+Sumatera Selatan,2026-10-28,16350.0,beras
+Kepulauan Bangka Belitung,2026-10-28,15800.0,beras
+Lampung,2026-10-28,15900.0,beras
+Banten,2026-10-28,16350.0,beras
+Jawa Barat,2026-10-28,15600.0,beras
+DKI Jakarta,2026-10-28,16950.0,beras
+Jawa Tengah,2026-10-28,15700.0,beras
+DI Yogyakarta,2026-10-28,14800.0,beras
+Jawa Timur,2026-10-28,15300.0,beras
+Bali,2026-10-28,16100.0,beras
+Nusa Tenggara Barat,2026-10-28,14050.0,beras
+Nusa Tenggara Timur,2026-10-28,15400.0,beras
+Kalimantan Barat,2026-10-28,16950.0,beras
+Kalimantan Selatan,2026-10-28,19750.0,beras
+Kalimantan Tengah,2026-10-28,20250.0,beras
+Kalimantan Timur,2026-10-28,16850.0,beras
+Kalimantan Utara,2026-10-28,17300.0,beras
+Gorontalo,2026-10-28,16700.0,beras
+Sulawesi Selatan,2026-10-28,14700.0,beras
+Sulawesi Tenggara,2026-10-28,15850.0,beras
+Sulawesi Tengah,2026-10-28,16250.0,beras
+Sulawesi Utara,2026-10-28,16450.0,beras
+Sulawesi Barat,2026-10-28,14600.0,beras
+Maluku,2026-10-28,16950.0,beras
+Maluku Utara,2026-10-28,17700.0,beras
+Papua,2026-10-28,19350.0,beras
+Papua Barat,2026-10-28,17200.0,beras
+Aceh,2026-10-29,15600.0,beras
+Sumatera Utara,2026-10-29,15400.0,beras
+Sumatera Barat,2026-10-29,18050.0,beras
+Riau,2026-10-29,17500.0,beras
+Kepulauan Riau,2026-10-29,,beras
+Jambi,2026-10-29,15900.0,beras
+Bengkulu,2026-10-29,16300.0,beras
+Sumatera Selatan,2026-10-29,16350.0,beras
+Kepulauan Bangka Belitung,2026-10-29,15800.0,beras
+Lampung,2026-10-29,15900.0,beras
+Banten,2026-10-29,16350.0,beras
+Jawa Barat,2026-10-29,15600.0,beras
+DKI Jakarta,2026-10-29,16950.0,beras
+Jawa Tengah,2026-10-29,15700.0,beras
+DI Yogyakarta,2026-10-29,14800.0,beras
+Jawa Timur,2026-10-29,15350.0,beras
+Bali,2026-10-29,16100.0,beras
+Nusa Tenggara Barat,2026-10-29,14050.0,beras
+Nusa Tenggara Timur,2026-10-29,15400.0,beras
+Kalimantan Barat,2026-10-29,16950.0,beras
+Kalimantan Selatan,2026-10-29,19750.0,beras
+Kalimantan Tengah,2026-10-29,20250.0,beras
+Kalimantan Timur,2026-10-29,16750.0,beras
+Kalimantan Utara,2026-10-29,17300.0,beras
+Gorontalo,2026-10-29,16700.0,beras
+Sulawesi Selatan,2026-10-29,14700.0,beras
+Sulawesi Tenggara,2026-10-29,15850.0,beras
+Sulawesi Tengah,2026-10-29,16250.0,beras
+Sulawesi Utara,2026-10-29,16450.0,beras
+Sulawesi Barat,2026-10-29,14600.0,beras
+Maluku,2026-10-29,16950.0,beras
+Maluku Utara,2026-10-29,17700.0,beras
+Papua,2026-10-29,19300.0,beras
+Papua Barat,2026-10-29,17200.0,beras
+Aceh,2026-10-30,15600.0,beras
+Sumatera Utara,2026-10-30,15400.0,beras
+Sumatera Barat,2026-10-30,18050.0,beras
+Riau,2026-10-30,17600.0,beras
+Kepulauan Riau,2026-10-30,15400.0,beras
+Jambi,2026-10-30,15900.0,beras
+Bengkulu,2026-10-30,16300.0,beras
+Sumatera Selatan,2026-10-30,16350.0,beras
+Kepulauan Bangka Belitung,2026-10-30,15800.0,beras
+Lampung,2026-10-30,15900.0,beras
+Banten,2026-10-30,16350.0,beras
+Jawa Barat,2026-10-30,15600.0,beras
+DKI Jakarta,2026-10-30,16950.0,beras
+Jawa Tengah,2026-10-30,15700.0,beras
+DI Yogyakarta,2026-10-30,14800.0,beras
+Jawa Timur,2026-10-30,15350.0,beras
+Bali,2026-10-30,16100.0,beras
+Nusa Tenggara Barat,2026-10-30,14050.0,beras
+Nusa Tenggara Timur,2026-10-30,15400.0,beras
+Kalimantan Barat,2026-10-30,17000.0,beras
+Kalimantan Selatan,2026-10-30,19750.0,beras
+Kalimantan Tengah,2026-10-30,20250.0,beras
+Kalimantan Timur,2026-10-30,16750.0,beras
+Kalimantan Utara,2026-10-30,17300.0,beras
+Gorontalo,2026-10-30,16600.0,beras
+Sulawesi Selatan,2026-10-30,14700.0,beras
+Sulawesi Tenggara,2026-10-30,15850.0,beras
+Sulawesi Tengah,2026-10-30,16250.0,beras
+Sulawesi Utara,2026-10-30,16450.0,beras
+Sulawesi Barat,2026-10-30,14600.0,beras
+Maluku,2026-10-30,16950.0,beras
+Maluku Utara,2026-10-30,17700.0,beras
+Papua,2026-10-30,19300.0,beras
+Papua Barat,2026-10-30,17200.0,beras
+Aceh,2026-11-02,15600.0,beras
+Sumatera Utara,2026-11-02,15400.0,beras
+Sumatera Barat,2026-11-02,18100.0,beras
+Riau,2026-11-02,17600.0,beras
+Kepulauan Riau,2026-11-02,,beras
+Jambi,2026-11-02,15900.0,beras
+Bengkulu,2026-11-02,16300.0,beras
+Sumatera Selatan,2026-11-02,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-02,15800.0,beras
+Lampung,2026-11-02,15900.0,beras
+Banten,2026-11-02,16350.0,beras
+Jawa Barat,2026-11-02,15600.0,beras
+DKI Jakarta,2026-11-02,16950.0,beras
+Jawa Tengah,2026-11-02,15650.0,beras
+DI Yogyakarta,2026-11-02,14800.0,beras
+Jawa Timur,2026-11-02,15300.0,beras
+Bali,2026-11-02,16100.0,beras
+Nusa Tenggara Barat,2026-11-02,14050.0,beras
+Nusa Tenggara Timur,2026-11-02,15400.0,beras
+Kalimantan Barat,2026-11-02,17000.0,beras
+Kalimantan Selatan,2026-11-02,19750.0,beras
+Kalimantan Tengah,2026-11-02,20250.0,beras
+Kalimantan Timur,2026-11-02,16800.0,beras
+Kalimantan Utara,2026-11-02,17300.0,beras
+Gorontalo,2026-11-02,16700.0,beras
+Sulawesi Selatan,2026-11-02,14600.0,beras
+Sulawesi Tenggara,2026-11-02,15850.0,beras
+Sulawesi Tengah,2026-11-02,16250.0,beras
+Sulawesi Utara,2026-11-02,16450.0,beras
+Sulawesi Barat,2026-11-02,14600.0,beras
+Maluku,2026-11-02,16950.0,beras
+Maluku Utara,2026-11-02,17700.0,beras
+Papua,2026-11-02,19300.0,beras
+Papua Barat,2026-11-02,17200.0,beras
+Aceh,2026-11-03,15600.0,beras
+Sumatera Utara,2026-11-03,15400.0,beras
+Sumatera Barat,2026-11-03,18100.0,beras
+Riau,2026-11-03,17350.0,beras
+Kepulauan Riau,2026-11-03,15400.0,beras
+Jambi,2026-11-03,15900.0,beras
+Bengkulu,2026-11-03,16250.0,beras
+Sumatera Selatan,2026-11-03,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-03,15800.0,beras
+Lampung,2026-11-03,15900.0,beras
+Banten,2026-11-03,16350.0,beras
+Jawa Barat,2026-11-03,15650.0,beras
+DKI Jakarta,2026-11-03,16950.0,beras
+Jawa Tengah,2026-11-03,15700.0,beras
+DI Yogyakarta,2026-11-03,14800.0,beras
+Jawa Timur,2026-11-03,15300.0,beras
+Bali,2026-11-03,16100.0,beras
+Nusa Tenggara Barat,2026-11-03,14050.0,beras
+Nusa Tenggara Timur,2026-11-03,15400.0,beras
+Kalimantan Barat,2026-11-03,17000.0,beras
+Kalimantan Selatan,2026-11-03,19750.0,beras
+Kalimantan Tengah,2026-11-03,20250.0,beras
+Kalimantan Timur,2026-11-03,16650.0,beras
+Kalimantan Utara,2026-11-03,17300.0,beras
+Gorontalo,2026-11-03,16700.0,beras
+Sulawesi Selatan,2026-11-03,14600.0,beras
+Sulawesi Tenggara,2026-11-03,15850.0,beras
+Sulawesi Tengah,2026-11-03,16250.0,beras
+Sulawesi Utara,2026-11-03,16450.0,beras
+Sulawesi Barat,2026-11-03,14600.0,beras
+Maluku,2026-11-03,16950.0,beras
+Maluku Utara,2026-11-03,18250.0,beras
+Papua,2026-11-03,19300.0,beras
+Papua Barat,2026-11-03,17200.0,beras
+Aceh,2026-11-04,15600.0,beras
+Sumatera Utara,2026-11-04,15400.0,beras
+Sumatera Barat,2026-11-04,18100.0,beras
+Riau,2026-11-04,17700.0,beras
+Kepulauan Riau,2026-11-04,,beras
+Jambi,2026-11-04,15900.0,beras
+Bengkulu,2026-11-04,16250.0,beras
+Sumatera Selatan,2026-11-04,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-04,15800.0,beras
+Lampung,2026-11-04,15900.0,beras
+Banten,2026-11-04,16400.0,beras
+Jawa Barat,2026-11-04,15650.0,beras
+DKI Jakarta,2026-11-04,16950.0,beras
+Jawa Tengah,2026-11-04,15700.0,beras
+DI Yogyakarta,2026-11-04,14800.0,beras
+Jawa Timur,2026-11-04,15300.0,beras
+Bali,2026-11-04,16100.0,beras
+Nusa Tenggara Barat,2026-11-04,14050.0,beras
+Nusa Tenggara Timur,2026-11-04,15400.0,beras
+Kalimantan Barat,2026-11-04,17000.0,beras
+Kalimantan Selatan,2026-11-04,19750.0,beras
+Kalimantan Tengah,2026-11-04,20250.0,beras
+Kalimantan Timur,2026-11-04,16800.0,beras
+Kalimantan Utara,2026-11-04,17250.0,beras
+Gorontalo,2026-11-04,16700.0,beras
+Sulawesi Selatan,2026-11-04,14600.0,beras
+Sulawesi Tenggara,2026-11-04,15850.0,beras
+Sulawesi Tengah,2026-11-04,16250.0,beras
+Sulawesi Utara,2026-11-04,16450.0,beras
+Sulawesi Barat,2026-11-04,14600.0,beras
+Maluku,2026-11-04,16950.0,beras
+Maluku Utara,2026-11-04,18250.0,beras
+Papua,2026-11-04,19300.0,beras
+Papua Barat,2026-11-04,17200.0,beras
+Aceh,2026-11-05,15600.0,beras
+Sumatera Utara,2026-11-05,15400.0,beras
+Sumatera Barat,2026-11-05,18100.0,beras
+Riau,2026-11-05,17600.0,beras
+Kepulauan Riau,2026-11-05,15250.0,beras
+Jambi,2026-11-05,15950.0,beras
+Bengkulu,2026-11-05,16250.0,beras
+Sumatera Selatan,2026-11-05,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-05,15800.0,beras
+Lampung,2026-11-05,15900.0,beras
+Banten,2026-11-05,16400.0,beras
+Jawa Barat,2026-11-05,15650.0,beras
+DKI Jakarta,2026-11-05,16950.0,beras
+Jawa Tengah,2026-11-05,15700.0,beras
+DI Yogyakarta,2026-11-05,14800.0,beras
+Jawa Timur,2026-11-05,15300.0,beras
+Bali,2026-11-05,16100.0,beras
+Nusa Tenggara Barat,2026-11-05,14050.0,beras
+Nusa Tenggara Timur,2026-11-05,15400.0,beras
+Kalimantan Barat,2026-11-05,17000.0,beras
+Kalimantan Selatan,2026-11-05,20450.0,beras
+Kalimantan Tengah,2026-11-05,20300.0,beras
+Kalimantan Timur,2026-11-05,16800.0,beras
+Kalimantan Utara,2026-11-05,17200.0,beras
+Gorontalo,2026-11-05,16700.0,beras
+Sulawesi Selatan,2026-11-05,14600.0,beras
+Sulawesi Tenggara,2026-11-05,15850.0,beras
+Sulawesi Tengah,2026-11-05,16250.0,beras
+Sulawesi Utara,2026-11-05,16450.0,beras
+Sulawesi Barat,2026-11-05,14600.0,beras
+Maluku,2026-11-05,16950.0,beras
+Maluku Utara,2026-11-05,18250.0,beras
+Papua,2026-11-05,19300.0,beras
+Papua Barat,2026-11-05,17200.0,beras
+Aceh,2026-11-06,15600.0,beras
+Sumatera Utara,2026-11-06,15400.0,beras
+Sumatera Barat,2026-11-06,18100.0,beras
+Riau,2026-11-06,17600.0,beras
+Kepulauan Riau,2026-11-06,,beras
+Jambi,2026-11-06,15950.0,beras
+Bengkulu,2026-11-06,16250.0,beras
+Sumatera Selatan,2026-11-06,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-06,15800.0,beras
+Lampung,2026-11-06,15950.0,beras
+Banten,2026-11-06,16400.0,beras
+Jawa Barat,2026-11-06,15650.0,beras
+DKI Jakarta,2026-11-06,16950.0,beras
+Jawa Tengah,2026-11-06,15700.0,beras
+DI Yogyakarta,2026-11-06,14800.0,beras
+Jawa Timur,2026-11-06,15300.0,beras
+Bali,2026-11-06,16100.0,beras
+Nusa Tenggara Barat,2026-11-06,14050.0,beras
+Nusa Tenggara Timur,2026-11-06,15400.0,beras
+Kalimantan Barat,2026-11-06,17000.0,beras
+Kalimantan Selatan,2026-11-06,19750.0,beras
+Kalimantan Tengah,2026-11-06,20350.0,beras
+Kalimantan Timur,2026-11-06,16700.0,beras
+Kalimantan Utara,2026-11-06,17200.0,beras
+Gorontalo,2026-11-06,16650.0,beras
+Sulawesi Selatan,2026-11-06,14650.0,beras
+Sulawesi Tenggara,2026-11-06,15900.0,beras
+Sulawesi Tengah,2026-11-06,16250.0,beras
+Sulawesi Utara,2026-11-06,16450.0,beras
+Sulawesi Barat,2026-11-06,14600.0,beras
+Maluku,2026-11-06,16950.0,beras
+Maluku Utara,2026-11-06,18250.0,beras
+Papua,2026-11-06,19300.0,beras
+Papua Barat,2026-11-06,17200.0,beras
+Aceh,2026-11-09,15600.0,beras
+Sumatera Utara,2026-11-09,15400.0,beras
+Sumatera Barat,2026-11-09,18100.0,beras
+Riau,2026-11-09,17650.0,beras
+Kepulauan Riau,2026-11-09,15250.0,beras
+Jambi,2026-11-09,15950.0,beras
+Bengkulu,2026-11-09,16250.0,beras
+Sumatera Selatan,2026-11-09,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-09,15850.0,beras
+Lampung,2026-11-09,15950.0,beras
+Banten,2026-11-09,16400.0,beras
+Jawa Barat,2026-11-09,15650.0,beras
+DKI Jakarta,2026-11-09,16950.0,beras
+Jawa Tengah,2026-11-09,15700.0,beras
+DI Yogyakarta,2026-11-09,14800.0,beras
+Jawa Timur,2026-11-09,15300.0,beras
+Bali,2026-11-09,16100.0,beras
+Nusa Tenggara Barat,2026-11-09,14300.0,beras
+Nusa Tenggara Timur,2026-11-09,15400.0,beras
+Kalimantan Barat,2026-11-09,17000.0,beras
+Kalimantan Selatan,2026-11-09,19750.0,beras
+Kalimantan Tengah,2026-11-09,20550.0,beras
+Kalimantan Timur,2026-11-09,16700.0,beras
+Kalimantan Utara,2026-11-09,17200.0,beras
+Gorontalo,2026-11-09,16700.0,beras
+Sulawesi Selatan,2026-11-09,14600.0,beras
+Sulawesi Tenggara,2026-11-09,15900.0,beras
+Sulawesi Tengah,2026-11-09,16250.0,beras
+Sulawesi Utara,2026-11-09,16450.0,beras
+Sulawesi Barat,2026-11-09,14600.0,beras
+Maluku,2026-11-09,16950.0,beras
+Maluku Utara,2026-11-09,18250.0,beras
+Papua,2026-11-09,19300.0,beras
+Papua Barat,2026-11-09,17250.0,beras
+Aceh,2026-11-10,15600.0,beras
+Sumatera Utara,2026-11-10,15400.0,beras
+Sumatera Barat,2026-11-10,18100.0,beras
+Riau,2026-11-10,17650.0,beras
+Kepulauan Riau,2026-11-10,,beras
+Jambi,2026-11-10,16100.0,beras
+Bengkulu,2026-11-10,16250.0,beras
+Sumatera Selatan,2026-11-10,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-10,15850.0,beras
+Lampung,2026-11-10,15950.0,beras
+Banten,2026-11-10,16400.0,beras
+Jawa Barat,2026-11-10,15650.0,beras
+DKI Jakarta,2026-11-10,17000.0,beras
+Jawa Tengah,2026-11-10,15700.0,beras
+DI Yogyakarta,2026-11-10,14800.0,beras
+Jawa Timur,2026-11-10,15300.0,beras
+Bali,2026-11-10,16100.0,beras
+Nusa Tenggara Barat,2026-11-10,14300.0,beras
+Nusa Tenggara Timur,2026-11-10,15400.0,beras
+Kalimantan Barat,2026-11-10,17000.0,beras
+Kalimantan Selatan,2026-11-10,19750.0,beras
+Kalimantan Tengah,2026-11-10,20550.0,beras
+Kalimantan Timur,2026-11-10,16700.0,beras
+Kalimantan Utara,2026-11-10,17200.0,beras
+Gorontalo,2026-11-10,16700.0,beras
+Sulawesi Selatan,2026-11-10,14600.0,beras
+Sulawesi Tenggara,2026-11-10,15900.0,beras
+Sulawesi Tengah,2026-11-10,16250.0,beras
+Sulawesi Utara,2026-11-10,16450.0,beras
+Sulawesi Barat,2026-11-10,14600.0,beras
+Maluku,2026-11-10,16950.0,beras
+Maluku Utara,2026-11-10,18250.0,beras
+Papua,2026-11-10,19300.0,beras
+Papua Barat,2026-11-10,17250.0,beras
+Aceh,2026-11-11,15600.0,beras
+Sumatera Utara,2026-11-11,15400.0,beras
+Sumatera Barat,2026-11-11,18100.0,beras
+Riau,2026-11-11,17650.0,beras
+Kepulauan Riau,2026-11-11,15250.0,beras
+Jambi,2026-11-11,16100.0,beras
+Bengkulu,2026-11-11,16250.0,beras
+Sumatera Selatan,2026-11-11,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-11,15850.0,beras
+Lampung,2026-11-11,15950.0,beras
+Banten,2026-11-11,16400.0,beras
+Jawa Barat,2026-11-11,15650.0,beras
+DKI Jakarta,2026-11-11,17000.0,beras
+Jawa Tengah,2026-11-11,15700.0,beras
+DI Yogyakarta,2026-11-11,14800.0,beras
+Jawa Timur,2026-11-11,15300.0,beras
+Bali,2026-11-11,16100.0,beras
+Nusa Tenggara Barat,2026-11-11,14300.0,beras
+Nusa Tenggara Timur,2026-11-11,15400.0,beras
+Kalimantan Barat,2026-11-11,16950.0,beras
+Kalimantan Selatan,2026-11-11,19750.0,beras
+Kalimantan Tengah,2026-11-11,20550.0,beras
+Kalimantan Timur,2026-11-11,16700.0,beras
+Kalimantan Utara,2026-11-11,17200.0,beras
+Gorontalo,2026-11-11,16700.0,beras
+Sulawesi Selatan,2026-11-11,14600.0,beras
+Sulawesi Tenggara,2026-11-11,15950.0,beras
+Sulawesi Tengah,2026-11-11,16200.0,beras
+Sulawesi Utara,2026-11-11,16450.0,beras
+Sulawesi Barat,2026-11-11,14600.0,beras
+Maluku,2026-11-11,16950.0,beras
+Maluku Utara,2026-11-11,18250.0,beras
+Papua,2026-11-11,19300.0,beras
+Papua Barat,2026-11-11,17250.0,beras
+Aceh,2026-11-12,15600.0,beras
+Sumatera Utara,2026-11-12,15400.0,beras
+Sumatera Barat,2026-11-12,18100.0,beras
+Riau,2026-11-12,17600.0,beras
+Kepulauan Riau,2026-11-12,15250.0,beras
+Jambi,2026-11-12,16100.0,beras
+Bengkulu,2026-11-12,16300.0,beras
+Sumatera Selatan,2026-11-12,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-12,15800.0,beras
+Lampung,2026-11-12,16000.0,beras
+Banten,2026-11-12,16400.0,beras
+Jawa Barat,2026-11-12,15650.0,beras
+DKI Jakarta,2026-11-12,17000.0,beras
+Jawa Tengah,2026-11-12,15700.0,beras
+DI Yogyakarta,2026-11-12,14800.0,beras
+Jawa Timur,2026-11-12,15300.0,beras
+Bali,2026-11-12,16100.0,beras
+Nusa Tenggara Barat,2026-11-12,14300.0,beras
+Nusa Tenggara Timur,2026-11-12,15400.0,beras
+Kalimantan Barat,2026-11-12,17000.0,beras
+Kalimantan Selatan,2026-11-12,19750.0,beras
+Kalimantan Tengah,2026-11-12,20550.0,beras
+Kalimantan Timur,2026-11-12,16700.0,beras
+Kalimantan Utara,2026-11-12,17200.0,beras
+Gorontalo,2026-11-12,16700.0,beras
+Sulawesi Selatan,2026-11-12,14600.0,beras
+Sulawesi Tenggara,2026-11-12,15900.0,beras
+Sulawesi Tengah,2026-11-12,16200.0,beras
+Sulawesi Utara,2026-11-12,16450.0,beras
+Sulawesi Barat,2026-11-12,14600.0,beras
+Maluku,2026-11-12,16950.0,beras
+Maluku Utara,2026-11-12,18250.0,beras
+Papua,2026-11-12,19300.0,beras
+Papua Barat,2026-11-12,17250.0,beras
+Aceh,2026-11-13,15600.0,beras
+Sumatera Utara,2026-11-13,15400.0,beras
+Sumatera Barat,2026-11-13,18050.0,beras
+Riau,2026-11-13,17600.0,beras
+Kepulauan Riau,2026-11-13,15250.0,beras
+Jambi,2026-11-13,16100.0,beras
+Bengkulu,2026-11-13,16300.0,beras
+Sumatera Selatan,2026-11-13,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-13,15800.0,beras
+Lampung,2026-11-13,16000.0,beras
+Banten,2026-11-13,16400.0,beras
+Jawa Barat,2026-11-13,15650.0,beras
+DKI Jakarta,2026-11-13,17000.0,beras
+Jawa Tengah,2026-11-13,15700.0,beras
+DI Yogyakarta,2026-11-13,14800.0,beras
+Jawa Timur,2026-11-13,15300.0,beras
+Bali,2026-11-13,16100.0,beras
+Nusa Tenggara Barat,2026-11-13,14300.0,beras
+Nusa Tenggara Timur,2026-11-13,15400.0,beras
+Kalimantan Barat,2026-11-13,17000.0,beras
+Kalimantan Selatan,2026-11-13,19750.0,beras
+Kalimantan Tengah,2026-11-13,20550.0,beras
+Kalimantan Timur,2026-11-13,16700.0,beras
+Kalimantan Utara,2026-11-13,17200.0,beras
+Gorontalo,2026-11-13,16700.0,beras
+Sulawesi Selatan,2026-11-13,14600.0,beras
+Sulawesi Tenggara,2026-11-13,15900.0,beras
+Sulawesi Tengah,2026-11-13,16200.0,beras
+Sulawesi Utara,2026-11-13,16450.0,beras
+Sulawesi Barat,2026-11-13,14600.0,beras
+Maluku,2026-11-13,16950.0,beras
+Maluku Utara,2026-11-13,18250.0,beras
+Papua,2026-11-13,19300.0,beras
+Papua Barat,2026-11-13,17250.0,beras
+Aceh,2026-11-16,15600.0,beras
+Sumatera Utara,2026-11-16,15400.0,beras
+Sumatera Barat,2026-11-16,18050.0,beras
+Riau,2026-11-16,17600.0,beras
+Kepulauan Riau,2026-11-16,15250.0,beras
+Jambi,2026-11-16,16100.0,beras
+Bengkulu,2026-11-16,16300.0,beras
+Sumatera Selatan,2026-11-16,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-16,15850.0,beras
+Lampung,2026-11-16,16050.0,beras
+Banten,2026-11-16,16400.0,beras
+Jawa Barat,2026-11-16,15650.0,beras
+DKI Jakarta,2026-11-16,17000.0,beras
+Jawa Tengah,2026-11-16,15700.0,beras
+DI Yogyakarta,2026-11-16,14800.0,beras
+Jawa Timur,2026-11-16,15300.0,beras
+Bali,2026-11-16,16050.0,beras
+Nusa Tenggara Barat,2026-11-16,14300.0,beras
+Nusa Tenggara Timur,2026-11-16,15400.0,beras
+Kalimantan Barat,2026-11-16,17000.0,beras
+Kalimantan Selatan,2026-11-16,19750.0,beras
+Kalimantan Tengah,2026-11-16,20550.0,beras
+Kalimantan Timur,2026-11-16,16700.0,beras
+Kalimantan Utara,2026-11-16,17200.0,beras
+Gorontalo,2026-11-16,16700.0,beras
+Sulawesi Selatan,2026-11-16,14600.0,beras
+Sulawesi Tenggara,2026-11-16,15900.0,beras
+Sulawesi Tengah,2026-11-16,16200.0,beras
+Sulawesi Utara,2026-11-16,16450.0,beras
+Sulawesi Barat,2026-11-16,14600.0,beras
+Maluku,2026-11-16,16950.0,beras
+Maluku Utara,2026-11-16,18250.0,beras
+Papua,2026-11-16,19300.0,beras
+Papua Barat,2026-11-16,17250.0,beras
+Aceh,2026-11-17,15600.0,beras
+Sumatera Utara,2026-11-17,15400.0,beras
+Sumatera Barat,2026-11-17,18050.0,beras
+Riau,2026-11-17,17600.0,beras
+Kepulauan Riau,2026-11-17,15250.0,beras
+Jambi,2026-11-17,16100.0,beras
+Bengkulu,2026-11-17,16300.0,beras
+Sumatera Selatan,2026-11-17,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-17,15850.0,beras
+Lampung,2026-11-17,16050.0,beras
+Banten,2026-11-17,16400.0,beras
+Jawa Barat,2026-11-17,15650.0,beras
+DKI Jakarta,2026-11-17,17000.0,beras
+Jawa Tengah,2026-11-17,15700.0,beras
+DI Yogyakarta,2026-11-17,14800.0,beras
+Jawa Timur,2026-11-17,15300.0,beras
+Bali,2026-11-17,16050.0,beras
+Nusa Tenggara Barat,2026-11-17,14300.0,beras
+Nusa Tenggara Timur,2026-11-17,15400.0,beras
+Kalimantan Barat,2026-11-17,17000.0,beras
+Kalimantan Selatan,2026-11-17,19750.0,beras
+Kalimantan Tengah,2026-11-17,20600.0,beras
+Kalimantan Timur,2026-11-17,16650.0,beras
+Kalimantan Utara,2026-11-17,17200.0,beras
+Gorontalo,2026-11-17,16700.0,beras
+Sulawesi Selatan,2026-11-17,14600.0,beras
+Sulawesi Tenggara,2026-11-17,15900.0,beras
+Sulawesi Tengah,2026-11-17,16200.0,beras
+Sulawesi Utara,2026-11-17,16450.0,beras
+Sulawesi Barat,2026-11-17,14600.0,beras
+Maluku,2026-11-17,16950.0,beras
+Maluku Utara,2026-11-17,18250.0,beras
+Papua,2026-11-17,19300.0,beras
+Papua Barat,2026-11-17,17250.0,beras
+Aceh,2026-11-18,15600.0,beras
+Sumatera Utara,2026-11-18,15400.0,beras
+Sumatera Barat,2026-11-18,18050.0,beras
+Riau,2026-11-18,17650.0,beras
+Kepulauan Riau,2026-11-18,15250.0,beras
+Jambi,2026-11-18,16100.0,beras
+Bengkulu,2026-11-18,16300.0,beras
+Sumatera Selatan,2026-11-18,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-18,15850.0,beras
+Lampung,2026-11-18,16050.0,beras
+Banten,2026-11-18,16400.0,beras
+Jawa Barat,2026-11-18,15650.0,beras
+DKI Jakarta,2026-11-18,17000.0,beras
+Jawa Tengah,2026-11-18,15700.0,beras
+DI Yogyakarta,2026-11-18,14800.0,beras
+Jawa Timur,2026-11-18,15350.0,beras
+Bali,2026-11-18,16050.0,beras
+Nusa Tenggara Barat,2026-11-18,14300.0,beras
+Nusa Tenggara Timur,2026-11-18,15400.0,beras
+Kalimantan Barat,2026-11-18,17000.0,beras
+Kalimantan Selatan,2026-11-18,19750.0,beras
+Kalimantan Tengah,2026-11-18,20600.0,beras
+Kalimantan Timur,2026-11-18,16650.0,beras
+Kalimantan Utara,2026-11-18,17250.0,beras
+Gorontalo,2026-11-18,16700.0,beras
+Sulawesi Selatan,2026-11-18,14600.0,beras
+Sulawesi Tenggara,2026-11-18,15900.0,beras
+Sulawesi Tengah,2026-11-18,16200.0,beras
+Sulawesi Utara,2026-11-18,16450.0,beras
+Sulawesi Barat,2026-11-18,14600.0,beras
+Maluku,2026-11-18,16950.0,beras
+Maluku Utara,2026-11-18,18250.0,beras
+Papua,2026-11-18,19300.0,beras
+Papua Barat,2026-11-18,17250.0,beras
+Aceh,2026-11-19,15600.0,beras
+Sumatera Utara,2026-11-19,15400.0,beras
+Sumatera Barat,2026-11-19,18050.0,beras
+Riau,2026-11-19,17650.0,beras
+Kepulauan Riau,2026-11-19,15250.0,beras
+Jambi,2026-11-19,16250.0,beras
+Bengkulu,2026-11-19,16300.0,beras
+Sumatera Selatan,2026-11-19,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-19,15850.0,beras
+Lampung,2026-11-19,16050.0,beras
+Banten,2026-11-19,16400.0,beras
+Jawa Barat,2026-11-19,15650.0,beras
+DKI Jakarta,2026-11-19,17000.0,beras
+Jawa Tengah,2026-11-19,15700.0,beras
+DI Yogyakarta,2026-11-19,14800.0,beras
+Jawa Timur,2026-11-19,15350.0,beras
+Bali,2026-11-19,16050.0,beras
+Nusa Tenggara Barat,2026-11-19,14300.0,beras
+Nusa Tenggara Timur,2026-11-19,15400.0,beras
+Kalimantan Barat,2026-11-19,17000.0,beras
+Kalimantan Selatan,2026-11-19,19750.0,beras
+Kalimantan Tengah,2026-11-19,20600.0,beras
+Kalimantan Timur,2026-11-19,16650.0,beras
+Kalimantan Utara,2026-11-19,17050.0,beras
+Gorontalo,2026-11-19,16700.0,beras
+Sulawesi Selatan,2026-11-19,14600.0,beras
+Sulawesi Tenggara,2026-11-19,15900.0,beras
+Sulawesi Tengah,2026-11-19,16200.0,beras
+Sulawesi Utara,2026-11-19,16450.0,beras
+Sulawesi Barat,2026-11-19,14600.0,beras
+Maluku,2026-11-19,16950.0,beras
+Maluku Utara,2026-11-19,18250.0,beras
+Papua,2026-11-19,19300.0,beras
+Papua Barat,2026-11-19,17250.0,beras
+Aceh,2026-11-20,15600.0,beras
+Sumatera Utara,2026-11-20,15400.0,beras
+Sumatera Barat,2026-11-20,18050.0,beras
+Riau,2026-11-20,17700.0,beras
+Kepulauan Riau,2026-11-20,15250.0,beras
+Jambi,2026-11-20,16300.0,beras
+Bengkulu,2026-11-20,16350.0,beras
+Sumatera Selatan,2026-11-20,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-20,15850.0,beras
+Lampung,2026-11-20,16050.0,beras
+Banten,2026-11-20,16400.0,beras
+Jawa Barat,2026-11-20,15650.0,beras
+DKI Jakarta,2026-11-20,17000.0,beras
+Jawa Tengah,2026-11-20,15700.0,beras
+DI Yogyakarta,2026-11-20,14800.0,beras
+Jawa Timur,2026-11-20,15350.0,beras
+Bali,2026-11-20,16050.0,beras
+Nusa Tenggara Barat,2026-11-20,14300.0,beras
+Nusa Tenggara Timur,2026-11-20,15400.0,beras
+Kalimantan Barat,2026-11-20,17000.0,beras
+Kalimantan Selatan,2026-11-20,19750.0,beras
+Kalimantan Tengah,2026-11-20,20600.0,beras
+Kalimantan Timur,2026-11-20,16650.0,beras
+Kalimantan Utara,2026-11-20,17200.0,beras
+Gorontalo,2026-11-20,16700.0,beras
+Sulawesi Selatan,2026-11-20,14600.0,beras
+Sulawesi Tenggara,2026-11-20,15900.0,beras
+Sulawesi Tengah,2026-11-20,16200.0,beras
+Sulawesi Utara,2026-11-20,16450.0,beras
+Sulawesi Barat,2026-11-20,14600.0,beras
+Maluku,2026-11-20,16950.0,beras
+Maluku Utara,2026-11-20,18250.0,beras
+Papua,2026-11-20,19350.0,beras
+Papua Barat,2026-11-20,17250.0,beras
+Aceh,2026-11-23,15600.0,beras
+Sumatera Utara,2026-11-23,15400.0,beras
+Sumatera Barat,2026-11-23,18050.0,beras
+Riau,2026-11-23,17700.0,beras
+Kepulauan Riau,2026-11-23,15250.0,beras
+Jambi,2026-11-23,16300.0,beras
+Bengkulu,2026-11-23,16350.0,beras
+Sumatera Selatan,2026-11-23,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-23,15850.0,beras
+Lampung,2026-11-23,16150.0,beras
+Banten,2026-11-23,16400.0,beras
+Jawa Barat,2026-11-23,15650.0,beras
+DKI Jakarta,2026-11-23,17000.0,beras
+Jawa Tengah,2026-11-23,15800.0,beras
+DI Yogyakarta,2026-11-23,14800.0,beras
+Jawa Timur,2026-11-23,15300.0,beras
+Bali,2026-11-23,15950.0,beras
+Nusa Tenggara Barat,2026-11-23,14300.0,beras
+Nusa Tenggara Timur,2026-11-23,15400.0,beras
+Kalimantan Barat,2026-11-23,17000.0,beras
+Kalimantan Selatan,2026-11-23,19750.0,beras
+Kalimantan Tengah,2026-11-23,20600.0,beras
+Kalimantan Timur,2026-11-23,16650.0,beras
+Kalimantan Utara,2026-11-23,17200.0,beras
+Gorontalo,2026-11-23,16700.0,beras
+Sulawesi Selatan,2026-11-23,14600.0,beras
+Sulawesi Tenggara,2026-11-23,15900.0,beras
+Sulawesi Tengah,2026-11-23,16250.0,beras
+Sulawesi Utara,2026-11-23,16450.0,beras
+Sulawesi Barat,2026-11-23,14600.0,beras
+Maluku,2026-11-23,16950.0,beras
+Maluku Utara,2026-11-23,18250.0,beras
+Papua,2026-11-23,19250.0,beras
+Papua Barat,2026-11-23,17250.0,beras
+Aceh,2026-11-24,15550.0,beras
+Sumatera Utara,2026-11-24,15400.0,beras
+Sumatera Barat,2026-11-24,18050.0,beras
+Riau,2026-11-24,17700.0,beras
+Kepulauan Riau,2026-11-24,15250.0,beras
+Jambi,2026-11-24,16300.0,beras
+Bengkulu,2026-11-24,16350.0,beras
+Sumatera Selatan,2026-11-24,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-24,15850.0,beras
+Lampung,2026-11-24,16150.0,beras
+Banten,2026-11-24,16400.0,beras
+Jawa Barat,2026-11-24,15650.0,beras
+DKI Jakarta,2026-11-24,17000.0,beras
+Jawa Tengah,2026-11-24,15700.0,beras
+DI Yogyakarta,2026-11-24,14800.0,beras
+Jawa Timur,2026-11-24,15300.0,beras
+Bali,2026-11-24,15950.0,beras
+Nusa Tenggara Barat,2026-11-24,14300.0,beras
+Nusa Tenggara Timur,2026-11-24,15400.0,beras
+Kalimantan Barat,2026-11-24,17000.0,beras
+Kalimantan Selatan,2026-11-24,19750.0,beras
+Kalimantan Tengah,2026-11-24,20600.0,beras
+Kalimantan Timur,2026-11-24,16650.0,beras
+Kalimantan Utara,2026-11-24,17200.0,beras
+Gorontalo,2026-11-24,16700.0,beras
+Sulawesi Selatan,2026-11-24,14550.0,beras
+Sulawesi Tenggara,2026-11-24,15900.0,beras
+Sulawesi Tengah,2026-11-24,16200.0,beras
+Sulawesi Utara,2026-11-24,16450.0,beras
+Sulawesi Barat,2026-11-24,14600.0,beras
+Maluku,2026-11-24,16950.0,beras
+Maluku Utara,2026-11-24,18250.0,beras
+Papua,2026-11-24,19250.0,beras
+Papua Barat,2026-11-24,17250.0,beras
+Aceh,2026-11-25,15600.0,beras
+Sumatera Utara,2026-11-25,15450.0,beras
+Sumatera Barat,2026-11-25,18050.0,beras
+Riau,2026-11-25,17700.0,beras
+Kepulauan Riau,2026-11-25,15250.0,beras
+Jambi,2026-11-25,16300.0,beras
+Bengkulu,2026-11-25,16400.0,beras
+Sumatera Selatan,2026-11-25,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-25,15850.0,beras
+Lampung,2026-11-25,16150.0,beras
+Banten,2026-11-25,16400.0,beras
+Jawa Barat,2026-11-25,15650.0,beras
+DKI Jakarta,2026-11-25,17000.0,beras
+Jawa Tengah,2026-11-25,15700.0,beras
+DI Yogyakarta,2026-11-25,14800.0,beras
+Jawa Timur,2026-11-25,15300.0,beras
+Bali,2026-11-25,16050.0,beras
+Nusa Tenggara Barat,2026-11-25,14300.0,beras
+Nusa Tenggara Timur,2026-11-25,15800.0,beras
+Kalimantan Barat,2026-11-25,17100.0,beras
+Kalimantan Selatan,2026-11-25,19750.0,beras
+Kalimantan Tengah,2026-11-25,20600.0,beras
+Kalimantan Timur,2026-11-25,16650.0,beras
+Kalimantan Utara,2026-11-25,17200.0,beras
+Gorontalo,2026-11-25,16700.0,beras
+Sulawesi Selatan,2026-11-25,14600.0,beras
+Sulawesi Tenggara,2026-11-25,15900.0,beras
+Sulawesi Tengah,2026-11-25,16200.0,beras
+Sulawesi Utara,2026-11-25,16450.0,beras
+Sulawesi Barat,2026-11-25,14600.0,beras
+Maluku,2026-11-25,16950.0,beras
+Maluku Utara,2026-11-25,18250.0,beras
+Papua,2026-11-25,19250.0,beras
+Papua Barat,2026-11-25,17250.0,beras
+Aceh,2026-11-26,15550.0,beras
+Sumatera Utara,2026-11-26,15450.0,beras
+Sumatera Barat,2026-11-26,18050.0,beras
+Riau,2026-11-26,17700.0,beras
+Kepulauan Riau,2026-11-26,15250.0,beras
+Jambi,2026-11-26,16300.0,beras
+Bengkulu,2026-11-26,16400.0,beras
+Sumatera Selatan,2026-11-26,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-26,15950.0,beras
+Lampung,2026-11-26,16150.0,beras
+Banten,2026-11-26,16400.0,beras
+Jawa Barat,2026-11-26,15650.0,beras
+DKI Jakarta,2026-11-26,17000.0,beras
+Jawa Tengah,2026-11-26,15700.0,beras
+DI Yogyakarta,2026-11-26,14800.0,beras
+Jawa Timur,2026-11-26,15300.0,beras
+Bali,2026-11-26,16050.0,beras
+Nusa Tenggara Barat,2026-11-26,14300.0,beras
+Nusa Tenggara Timur,2026-11-26,15950.0,beras
+Kalimantan Barat,2026-11-26,16950.0,beras
+Kalimantan Selatan,2026-11-26,19750.0,beras
+Kalimantan Tengah,2026-11-26,20600.0,beras
+Kalimantan Timur,2026-11-26,16650.0,beras
+Kalimantan Utara,2026-11-26,17200.0,beras
+Gorontalo,2026-11-26,16700.0,beras
+Sulawesi Selatan,2026-11-26,14600.0,beras
+Sulawesi Tenggara,2026-11-26,15900.0,beras
+Sulawesi Tengah,2026-11-26,16200.0,beras
+Sulawesi Utara,2026-11-26,16400.0,beras
+Sulawesi Barat,2026-11-26,14600.0,beras
+Maluku,2026-11-26,16950.0,beras
+Maluku Utara,2026-11-26,18250.0,beras
+Papua,2026-11-26,19250.0,beras
+Papua Barat,2026-11-26,17250.0,beras
+Aceh,2026-11-27,15600.0,beras
+Sumatera Utara,2026-11-27,15450.0,beras
+Sumatera Barat,2026-11-27,18050.0,beras
+Riau,2026-11-27,17700.0,beras
+Kepulauan Riau,2026-11-27,,beras
+Jambi,2026-11-27,16300.0,beras
+Bengkulu,2026-11-27,16400.0,beras
+Sumatera Selatan,2026-11-27,16350.0,beras
+Kepulauan Bangka Belitung,2026-11-27,15700.0,beras
+Lampung,2026-11-27,16150.0,beras
+Banten,2026-11-27,16400.0,beras
+Jawa Barat,2026-11-27,15650.0,beras
+DKI Jakarta,2026-11-27,17000.0,beras
+Jawa Tengah,2026-11-27,15700.0,beras
+DI Yogyakarta,2026-11-27,14800.0,beras
+Jawa Timur,2026-11-27,15300.0,beras
+Bali,2026-11-27,15950.0,beras
+Nusa Tenggara Barat,2026-11-27,14300.0,beras
+Nusa Tenggara Timur,2026-11-27,15950.0,beras
+Kalimantan Barat,2026-11-27,17000.0,beras
+Kalimantan Selatan,2026-11-27,19750.0,beras
+Kalimantan Tengah,2026-11-27,20600.0,beras
+Kalimantan Timur,2026-11-27,16650.0,beras
+Kalimantan Utara,2026-11-27,17200.0,beras
+Gorontalo,2026-11-27,16700.0,beras
+Sulawesi Selatan,2026-11-27,14600.0,beras
+Sulawesi Tenggara,2026-11-27,15900.0,beras
+Sulawesi Tengah,2026-11-27,16200.0,beras
+Sulawesi Utara,2026-11-27,16400.0,beras
+Sulawesi Barat,2026-11-27,14600.0,beras
+Maluku,2026-11-27,16950.0,beras
+Maluku Utara,2026-11-27,18250.0,beras
+Papua,2026-11-27,19250.0,beras
+Papua Barat,2026-11-27,17250.0,beras
+Sumatera Utara,2026-09-01,54650.0,rawit-merah
+Riau,2026-09-01,66450.0,rawit-merah
+Kepulauan Riau,2026-09-01,78000.0,rawit-merah
+Jambi,2026-09-01,71150.0,rawit-merah
+Bengkulu,2026-09-01,66250.0,rawit-merah
+Sumatera Selatan,2026-09-01,60900.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-01,77500.0,rawit-merah
+Lampung,2026-09-01,54400.0,rawit-merah
+Banten,2026-09-01,70100.0,rawit-merah
+Jawa Barat,2026-09-01,66900.0,rawit-merah
+DKI Jakarta,2026-09-01,75750.0,rawit-merah
+Jawa Tengah,2026-09-01,59300.0,rawit-merah
+DI Yogyakarta,2026-09-01,60000.0,rawit-merah
+Jawa Timur,2026-09-01,59200.0,rawit-merah
+Bali,2026-09-01,61900.0,rawit-merah
+Nusa Tenggara Barat,2026-09-01,58450.0,rawit-merah
+Nusa Tenggara Timur,2026-09-01,66650.0,rawit-merah
+Kalimantan Barat,2026-09-01,109850.0,rawit-merah
+Kalimantan Selatan,2026-09-01,92500.0,rawit-merah
+Kalimantan Tengah,2026-09-01,107500.0,rawit-merah
+Kalimantan Timur,2026-09-01,77900.0,rawit-merah
+Kalimantan Utara,2026-09-01,96650.0,rawit-merah
+Gorontalo,2026-09-01,130650.0,rawit-merah
+Sulawesi Selatan,2026-09-01,71250.0,rawit-merah
+Sulawesi Tenggara,2026-09-01,71900.0,rawit-merah
+Sulawesi Tengah,2026-09-01,103750.0,rawit-merah
+Sulawesi Utara,2026-09-01,128750.0,rawit-merah
+Sulawesi Barat,2026-09-01,71250.0,rawit-merah
+Maluku,2026-09-01,121250.0,rawit-merah
+Maluku Utara,2026-09-01,155000.0,rawit-merah
+Papua,2026-09-01,107000.0,rawit-merah
+Papua Barat,2026-09-01,73750.0,rawit-merah
+Sumatera Utara,2026-09-02,54650.0,rawit-merah
+Riau,2026-09-02,68150.0,rawit-merah
+Kepulauan Riau,2026-09-02,78000.0,rawit-merah
+Jambi,2026-09-02,69400.0,rawit-merah
+Bengkulu,2026-09-02,65000.0,rawit-merah
+Sumatera Selatan,2026-09-02,60000.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-02,77500.0,rawit-merah
+Lampung,2026-09-02,56900.0,rawit-merah
+Banten,2026-09-02,71650.0,rawit-merah
+Jawa Barat,2026-09-02,70000.0,rawit-merah
+DKI Jakarta,2026-09-02,75750.0,rawit-merah
+Jawa Tengah,2026-09-02,61900.0,rawit-merah
+DI Yogyakarta,2026-09-02,61250.0,rawit-merah
+Jawa Timur,2026-09-02,61300.0,rawit-merah
+Bali,2026-09-02,62650.0,rawit-merah
+Nusa Tenggara Barat,2026-09-02,58450.0,rawit-merah
+Nusa Tenggara Timur,2026-09-02,66650.0,rawit-merah
+Kalimantan Barat,2026-09-02,116100.0,rawit-merah
+Kalimantan Selatan,2026-09-02,88750.0,rawit-merah
+Kalimantan Tengah,2026-09-02,107500.0,rawit-merah
+Kalimantan Timur,2026-09-02,77500.0,rawit-merah
+Kalimantan Utara,2026-09-02,97100.0,rawit-merah
+Gorontalo,2026-09-02,128150.0,rawit-merah
+Sulawesi Selatan,2026-09-02,73000.0,rawit-merah
+Sulawesi Tenggara,2026-09-02,75650.0,rawit-merah
+Sulawesi Tengah,2026-09-02,106250.0,rawit-merah
+Sulawesi Utara,2026-09-02,120000.0,rawit-merah
+Sulawesi Barat,2026-09-02,77100.0,rawit-merah
+Maluku,2026-09-02,121250.0,rawit-merah
+Maluku Utara,2026-09-02,155000.0,rawit-merah
+Papua,2026-09-02,104750.0,rawit-merah
+Papua Barat,2026-09-02,78750.0,rawit-merah
+Sumatera Utara,2026-09-03,58150.0,rawit-merah
+Riau,2026-09-03,69600.0,rawit-merah
+Kepulauan Riau,2026-09-03,78000.0,rawit-merah
+Jambi,2026-09-03,70650.0,rawit-merah
+Bengkulu,2026-09-03,65000.0,rawit-merah
+Sumatera Selatan,2026-09-03,62250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-03,79400.0,rawit-merah
+Lampung,2026-09-03,56650.0,rawit-merah
+Banten,2026-09-03,73150.0,rawit-merah
+Jawa Barat,2026-09-03,71600.0,rawit-merah
+DKI Jakarta,2026-09-03,75750.0,rawit-merah
+Jawa Tengah,2026-09-03,64100.0,rawit-merah
+DI Yogyakarta,2026-09-03,63750.0,rawit-merah
+Jawa Timur,2026-09-03,63450.0,rawit-merah
+Bali,2026-09-03,63800.0,rawit-merah
+Nusa Tenggara Barat,2026-09-03,59700.0,rawit-merah
+Nusa Tenggara Timur,2026-09-03,72350.0,rawit-merah
+Kalimantan Barat,2026-09-03,116100.0,rawit-merah
+Kalimantan Selatan,2026-09-03,88750.0,rawit-merah
+Kalimantan Tengah,2026-09-03,106250.0,rawit-merah
+Kalimantan Timur,2026-09-03,77500.0,rawit-merah
+Kalimantan Utara,2026-09-03,96250.0,rawit-merah
+Gorontalo,2026-09-03,119400.0,rawit-merah
+Sulawesi Selatan,2026-09-03,72250.0,rawit-merah
+Sulawesi Tenggara,2026-09-03,74400.0,rawit-merah
+Sulawesi Tengah,2026-09-03,105000.0,rawit-merah
+Sulawesi Utara,2026-09-03,116250.0,rawit-merah
+Sulawesi Barat,2026-09-03,77100.0,rawit-merah
+Maluku,2026-09-03,123750.0,rawit-merah
+Maluku Utara,2026-09-03,155000.0,rawit-merah
+Papua,2026-09-03,102750.0,rawit-merah
+Papua Barat,2026-09-03,78750.0,rawit-merah
+Sumatera Utara,2026-09-04,58150.0,rawit-merah
+Riau,2026-09-04,72700.0,rawit-merah
+Kepulauan Riau,2026-09-04,78000.0,rawit-merah
+Jambi,2026-09-04,72500.0,rawit-merah
+Bengkulu,2026-09-04,66250.0,rawit-merah
+Sumatera Selatan,2026-09-04,62250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-04,79400.0,rawit-merah
+Lampung,2026-09-04,57900.0,rawit-merah
+Banten,2026-09-04,74000.0,rawit-merah
+Jawa Barat,2026-09-04,74750.0,rawit-merah
+DKI Jakarta,2026-09-04,82500.0,rawit-merah
+Jawa Tengah,2026-09-04,65850.0,rawit-merah
+DI Yogyakarta,2026-09-04,63750.0,rawit-merah
+Jawa Timur,2026-09-04,64950.0,rawit-merah
+Bali,2026-09-04,64250.0,rawit-merah
+Nusa Tenggara Barat,2026-09-04,59700.0,rawit-merah
+Nusa Tenggara Timur,2026-09-04,71900.0,rawit-merah
+Kalimantan Barat,2026-09-04,125400.0,rawit-merah
+Kalimantan Selatan,2026-09-04,88750.0,rawit-merah
+Kalimantan Tengah,2026-09-04,106250.0,rawit-merah
+Kalimantan Timur,2026-09-04,78350.0,rawit-merah
+Kalimantan Utara,2026-09-04,96650.0,rawit-merah
+Gorontalo,2026-09-04,123750.0,rawit-merah
+Sulawesi Selatan,2026-09-04,72750.0,rawit-merah
+Sulawesi Tenggara,2026-09-04,75650.0,rawit-merah
+Sulawesi Tengah,2026-09-04,98750.0,rawit-merah
+Sulawesi Utara,2026-09-04,110000.0,rawit-merah
+Sulawesi Barat,2026-09-04,75850.0,rawit-merah
+Maluku,2026-09-04,131250.0,rawit-merah
+Maluku Utara,2026-09-04,155000.0,rawit-merah
+Papua,2026-09-04,99150.0,rawit-merah
+Papua Barat,2026-09-04,81250.0,rawit-merah
+Sumatera Utara,2026-09-07,59650.0,rawit-merah
+Riau,2026-09-07,75400.0,rawit-merah
+Kepulauan Riau,2026-09-07,88000.0,rawit-merah
+Jambi,2026-09-07,77900.0,rawit-merah
+Bengkulu,2026-09-07,73750.0,rawit-merah
+Sumatera Selatan,2026-09-07,68400.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-07,90650.0,rawit-merah
+Lampung,2026-09-07,63750.0,rawit-merah
+Banten,2026-09-07,76350.0,rawit-merah
+Jawa Barat,2026-09-07,78500.0,rawit-merah
+DKI Jakarta,2026-09-07,82500.0,rawit-merah
+Jawa Tengah,2026-09-07,66750.0,rawit-merah
+DI Yogyakarta,2026-09-07,63750.0,rawit-merah
+Jawa Timur,2026-09-07,65550.0,rawit-merah
+Bali,2026-09-07,65800.0,rawit-merah
+Nusa Tenggara Barat,2026-09-07,59000.0,rawit-merah
+Nusa Tenggara Timur,2026-09-07,71100.0,rawit-merah
+Kalimantan Barat,2026-09-07,126650.0,rawit-merah
+Kalimantan Selatan,2026-09-07,93350.0,rawit-merah
+Kalimantan Tengah,2026-09-07,110650.0,rawit-merah
+Kalimantan Timur,2026-09-07,83750.0,rawit-merah
+Kalimantan Utara,2026-09-07,104150.0,rawit-merah
+Gorontalo,2026-09-07,155000.0,rawit-merah
+Sulawesi Selatan,2026-09-07,76750.0,rawit-merah
+Sulawesi Tenggara,2026-09-07,78750.0,rawit-merah
+Sulawesi Tengah,2026-09-07,116250.0,rawit-merah
+Sulawesi Utara,2026-09-07,175000.0,rawit-merah
+Sulawesi Barat,2026-09-07,78350.0,rawit-merah
+Maluku,2026-09-07,133750.0,rawit-merah
+Maluku Utara,2026-09-07,155000.0,rawit-merah
+Papua,2026-09-07,115150.0,rawit-merah
+Papua Barat,2026-09-07,87500.0,rawit-merah
+Sumatera Utara,2026-09-08,56400.0,rawit-merah
+Riau,2026-09-08,75850.0,rawit-merah
+Kepulauan Riau,2026-09-08,91650.0,rawit-merah
+Jambi,2026-09-08,76650.0,rawit-merah
+Bengkulu,2026-09-08,76250.0,rawit-merah
+Sumatera Selatan,2026-09-08,69900.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-08,93750.0,rawit-merah
+Lampung,2026-09-08,65000.0,rawit-merah
+Banten,2026-09-08,77650.0,rawit-merah
+Jawa Barat,2026-09-08,77850.0,rawit-merah
+DKI Jakarta,2026-09-08,82500.0,rawit-merah
+Jawa Tengah,2026-09-08,67200.0,rawit-merah
+DI Yogyakarta,2026-09-08,63750.0,rawit-merah
+Jawa Timur,2026-09-08,65650.0,rawit-merah
+Bali,2026-09-08,66250.0,rawit-merah
+Nusa Tenggara Barat,2026-09-08,60000.0,rawit-merah
+Nusa Tenggara Timur,2026-09-08,70650.0,rawit-merah
+Kalimantan Barat,2026-09-08,123350.0,rawit-merah
+Kalimantan Selatan,2026-09-08,93350.0,rawit-merah
+Kalimantan Tengah,2026-09-08,111900.0,rawit-merah
+Kalimantan Timur,2026-09-08,87100.0,rawit-merah
+Kalimantan Utara,2026-09-08,105000.0,rawit-merah
+Gorontalo,2026-09-08,148750.0,rawit-merah
+Sulawesi Selatan,2026-09-08,77250.0,rawit-merah
+Sulawesi Tenggara,2026-09-08,80000.0,rawit-merah
+Sulawesi Tengah,2026-09-08,115000.0,rawit-merah
+Sulawesi Utara,2026-09-08,170000.0,rawit-merah
+Sulawesi Barat,2026-09-08,78350.0,rawit-merah
+Maluku,2026-09-08,132500.0,rawit-merah
+Maluku Utara,2026-09-08,155000.0,rawit-merah
+Papua,2026-09-08,115400.0,rawit-merah
+Papua Barat,2026-09-08,87500.0,rawit-merah
+Sumatera Utara,2026-09-09,52150.0,rawit-merah
+Riau,2026-09-09,76050.0,rawit-merah
+Kepulauan Riau,2026-09-09,90850.0,rawit-merah
+Jambi,2026-09-09,79000.0,rawit-merah
+Bengkulu,2026-09-09,77500.0,rawit-merah
+Sumatera Selatan,2026-09-09,70900.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-09,93750.0,rawit-merah
+Lampung,2026-09-09,68500.0,rawit-merah
+Banten,2026-09-09,77650.0,rawit-merah
+Jawa Barat,2026-09-09,78450.0,rawit-merah
+DKI Jakarta,2026-09-09,82500.0,rawit-merah
+Jawa Tengah,2026-09-09,67400.0,rawit-merah
+DI Yogyakarta,2026-09-09,63750.0,rawit-merah
+Jawa Timur,2026-09-09,66450.0,rawit-merah
+Bali,2026-09-09,65500.0,rawit-merah
+Nusa Tenggara Barat,2026-09-09,59750.0,rawit-merah
+Nusa Tenggara Timur,2026-09-09,71500.0,rawit-merah
+Kalimantan Barat,2026-09-09,124150.0,rawit-merah
+Kalimantan Selatan,2026-09-09,92500.0,rawit-merah
+Kalimantan Tengah,2026-09-09,111900.0,rawit-merah
+Kalimantan Timur,2026-09-09,87600.0,rawit-merah
+Kalimantan Utara,2026-09-09,105000.0,rawit-merah
+Gorontalo,2026-09-09,148750.0,rawit-merah
+Sulawesi Selatan,2026-09-09,79000.0,rawit-merah
+Sulawesi Tenggara,2026-09-09,78150.0,rawit-merah
+Sulawesi Tengah,2026-09-09,106900.0,rawit-merah
+Sulawesi Utara,2026-09-09,162500.0,rawit-merah
+Sulawesi Barat,2026-09-09,78350.0,rawit-merah
+Maluku,2026-09-09,132500.0,rawit-merah
+Maluku Utara,2026-09-09,155000.0,rawit-merah
+Papua,2026-09-09,117150.0,rawit-merah
+Papua Barat,2026-09-09,83750.0,rawit-merah
+Sumatera Utara,2026-09-10,50250.0,rawit-merah
+Riau,2026-09-10,77500.0,rawit-merah
+Kepulauan Riau,2026-09-10,90850.0,rawit-merah
+Jambi,2026-09-10,77250.0,rawit-merah
+Bengkulu,2026-09-10,76250.0,rawit-merah
+Sumatera Selatan,2026-09-10,72250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-10,93150.0,rawit-merah
+Lampung,2026-09-10,69150.0,rawit-merah
+Banten,2026-09-10,77350.0,rawit-merah
+Jawa Barat,2026-09-10,78550.0,rawit-merah
+DKI Jakarta,2026-09-10,82500.0,rawit-merah
+Jawa Tengah,2026-09-10,67750.0,rawit-merah
+DI Yogyakarta,2026-09-10,66250.0,rawit-merah
+Jawa Timur,2026-09-10,65850.0,rawit-merah
+Bali,2026-09-10,65400.0,rawit-merah
+Nusa Tenggara Barat,2026-09-10,59750.0,rawit-merah
+Nusa Tenggara Timur,2026-09-10,71900.0,rawit-merah
+Kalimantan Barat,2026-09-10,125000.0,rawit-merah
+Kalimantan Selatan,2026-09-10,94600.0,rawit-merah
+Kalimantan Tengah,2026-09-10,111250.0,rawit-merah
+Kalimantan Timur,2026-09-10,84850.0,rawit-merah
+Kalimantan Utara,2026-09-10,105000.0,rawit-merah
+Gorontalo,2026-09-10,133150.0,rawit-merah
+Sulawesi Selatan,2026-09-10,78250.0,rawit-merah
+Sulawesi Tenggara,2026-09-10,78150.0,rawit-merah
+Sulawesi Tengah,2026-09-10,106900.0,rawit-merah
+Sulawesi Utara,2026-09-10,153150.0,rawit-merah
+Sulawesi Barat,2026-09-10,81650.0,rawit-merah
+Maluku,2026-09-10,130000.0,rawit-merah
+Maluku Utara,2026-09-10,155000.0,rawit-merah
+Papua,2026-09-10,116150.0,rawit-merah
+Papua Barat,2026-09-10,86250.0,rawit-merah
+Sumatera Utara,2026-09-11,53150.0,rawit-merah
+Riau,2026-09-11,75850.0,rawit-merah
+Kepulauan Riau,2026-09-11,90850.0,rawit-merah
+Jambi,2026-09-11,80400.0,rawit-merah
+Bengkulu,2026-09-11,76250.0,rawit-merah
+Sumatera Selatan,2026-09-11,72250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-11,93150.0,rawit-merah
+Lampung,2026-09-11,66250.0,rawit-merah
+Banten,2026-09-11,77350.0,rawit-merah
+Jawa Barat,2026-09-11,78600.0,rawit-merah
+DKI Jakarta,2026-09-11,86900.0,rawit-merah
+Jawa Tengah,2026-09-11,66600.0,rawit-merah
+DI Yogyakarta,2026-09-11,66250.0,rawit-merah
+Jawa Timur,2026-09-11,63500.0,rawit-merah
+Bali,2026-09-11,64800.0,rawit-merah
+Nusa Tenggara Barat,2026-09-11,58500.0,rawit-merah
+Nusa Tenggara Timur,2026-09-11,72750.0,rawit-merah
+Kalimantan Barat,2026-09-11,125400.0,rawit-merah
+Kalimantan Selatan,2026-09-11,96250.0,rawit-merah
+Kalimantan Tengah,2026-09-11,111250.0,rawit-merah
+Kalimantan Timur,2026-09-11,82750.0,rawit-merah
+Kalimantan Utara,2026-09-11,104150.0,rawit-merah
+Gorontalo,2026-09-11,130650.0,rawit-merah
+Sulawesi Selatan,2026-09-11,79500.0,rawit-merah
+Sulawesi Tenggara,2026-09-11,80000.0,rawit-merah
+Sulawesi Tengah,2026-09-11,110650.0,rawit-merah
+Sulawesi Utara,2026-09-11,138750.0,rawit-merah
+Sulawesi Barat,2026-09-11,81650.0,rawit-merah
+Maluku,2026-09-11,137500.0,rawit-merah
+Maluku Utara,2026-09-11,155000.0,rawit-merah
+Papua,2026-09-11,115250.0,rawit-merah
+Papua Barat,2026-09-11,87500.0,rawit-merah
+Sumatera Utara,2026-09-14,51500.0,rawit-merah
+Riau,2026-09-14,80700.0,rawit-merah
+Kepulauan Riau,2026-09-14,88350.0,rawit-merah
+Jambi,2026-09-14,79150.0,rawit-merah
+Bengkulu,2026-09-14,75000.0,rawit-merah
+Sumatera Selatan,2026-09-14,71750.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-14,99400.0,rawit-merah
+Lampung,2026-09-14,71250.0,rawit-merah
+Banten,2026-09-14,76150.0,rawit-merah
+Jawa Barat,2026-09-14,78000.0,rawit-merah
+DKI Jakarta,2026-09-14,83550.0,rawit-merah
+Jawa Tengah,2026-09-14,66050.0,rawit-merah
+DI Yogyakarta,2026-09-14,67500.0,rawit-merah
+Jawa Timur,2026-09-14,60450.0,rawit-merah
+Bali,2026-09-14,62550.0,rawit-merah
+Nusa Tenggara Barat,2026-09-14,56950.0,rawit-merah
+Nusa Tenggara Timur,2026-09-14,73600.0,rawit-merah
+Kalimantan Barat,2026-09-14,133750.0,rawit-merah
+Kalimantan Selatan,2026-09-14,96250.0,rawit-merah
+Kalimantan Tengah,2026-09-14,110000.0,rawit-merah
+Kalimantan Timur,2026-09-14,83250.0,rawit-merah
+Kalimantan Utara,2026-09-14,110000.0,rawit-merah
+Gorontalo,2026-09-14,134400.0,rawit-merah
+Sulawesi Selatan,2026-09-14,80750.0,rawit-merah
+Sulawesi Tenggara,2026-09-14,90000.0,rawit-merah
+Sulawesi Tengah,2026-09-14,114400.0,rawit-merah
+Sulawesi Utara,2026-09-14,151900.0,rawit-merah
+Sulawesi Barat,2026-09-14,84150.0,rawit-merah
+Maluku,2026-09-14,156250.0,rawit-merah
+Maluku Utara,2026-09-14,155000.0,rawit-merah
+Papua,2026-09-14,126650.0,rawit-merah
+Papua Barat,2026-09-14,92500.0,rawit-merah
+Sumatera Utara,2026-09-15,53250.0,rawit-merah
+Riau,2026-09-15,81350.0,rawit-merah
+Kepulauan Riau,2026-09-15,87500.0,rawit-merah
+Jambi,2026-09-15,78750.0,rawit-merah
+Bengkulu,2026-09-15,75000.0,rawit-merah
+Sumatera Selatan,2026-09-15,76750.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-15,99400.0,rawit-merah
+Lampung,2026-09-15,68750.0,rawit-merah
+Banten,2026-09-15,75150.0,rawit-merah
+Jawa Barat,2026-09-15,78250.0,rawit-merah
+DKI Jakarta,2026-09-15,82700.0,rawit-merah
+Jawa Tengah,2026-09-15,66850.0,rawit-merah
+DI Yogyakarta,2026-09-15,67500.0,rawit-merah
+Jawa Timur,2026-09-15,62100.0,rawit-merah
+Bali,2026-09-15,62300.0,rawit-merah
+Nusa Tenggara Barat,2026-09-15,57550.0,rawit-merah
+Nusa Tenggara Timur,2026-09-15,74500.0,rawit-merah
+Kalimantan Barat,2026-09-15,140000.0,rawit-merah
+Kalimantan Selatan,2026-09-15,99600.0,rawit-merah
+Kalimantan Tengah,2026-09-15,112500.0,rawit-merah
+Kalimantan Timur,2026-09-15,83900.0,rawit-merah
+Kalimantan Utara,2026-09-15,109150.0,rawit-merah
+Gorontalo,2026-09-15,129400.0,rawit-merah
+Sulawesi Selatan,2026-09-15,80500.0,rawit-merah
+Sulawesi Tenggara,2026-09-15,92500.0,rawit-merah
+Sulawesi Tengah,2026-09-15,116900.0,rawit-merah
+Sulawesi Utara,2026-09-15,140650.0,rawit-merah
+Sulawesi Barat,2026-09-15,84150.0,rawit-merah
+Maluku,2026-09-15,160000.0,rawit-merah
+Maluku Utara,2026-09-15,155000.0,rawit-merah
+Papua,2026-09-15,127250.0,rawit-merah
+Papua Barat,2026-09-15,102500.0,rawit-merah
+Sumatera Utara,2026-09-16,55750.0,rawit-merah
+Riau,2026-09-16,80900.0,rawit-merah
+Kepulauan Riau,2026-09-16,87500.0,rawit-merah
+Jambi,2026-09-16,80000.0,rawit-merah
+Bengkulu,2026-09-16,76250.0,rawit-merah
+Sumatera Selatan,2026-09-16,76750.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-16,99400.0,rawit-merah
+Lampung,2026-09-16,67650.0,rawit-merah
+Banten,2026-09-16,76500.0,rawit-merah
+Jawa Barat,2026-09-16,77800.0,rawit-merah
+DKI Jakarta,2026-09-16,82700.0,rawit-merah
+Jawa Tengah,2026-09-16,67100.0,rawit-merah
+DI Yogyakarta,2026-09-16,67500.0,rawit-merah
+Jawa Timur,2026-09-16,63600.0,rawit-merah
+Bali,2026-09-16,62950.0,rawit-merah
+Nusa Tenggara Barat,2026-09-16,55700.0,rawit-merah
+Nusa Tenggara Timur,2026-09-16,74500.0,rawit-merah
+Kalimantan Barat,2026-09-16,154150.0,rawit-merah
+Kalimantan Selatan,2026-09-16,99600.0,rawit-merah
+Kalimantan Tengah,2026-09-16,152500.0,rawit-merah
+Kalimantan Timur,2026-09-16,86000.0,rawit-merah
+Kalimantan Utara,2026-09-16,108750.0,rawit-merah
+Gorontalo,2026-09-16,131250.0,rawit-merah
+Sulawesi Selatan,2026-09-16,79850.0,rawit-merah
+Sulawesi Tenggara,2026-09-16,95000.0,rawit-merah
+Sulawesi Tengah,2026-09-16,109400.0,rawit-merah
+Sulawesi Utara,2026-09-16,142500.0,rawit-merah
+Sulawesi Barat,2026-09-16,84150.0,rawit-merah
+Maluku,2026-09-16,159400.0,rawit-merah
+Maluku Utara,2026-09-16,155000.0,rawit-merah
+Papua,2026-09-16,127750.0,rawit-merah
+Papua Barat,2026-09-16,107500.0,rawit-merah
+Sumatera Utara,2026-09-17,55750.0,rawit-merah
+Riau,2026-09-17,78950.0,rawit-merah
+Kepulauan Riau,2026-09-17,87150.0,rawit-merah
+Jambi,2026-09-17,76000.0,rawit-merah
+Bengkulu,2026-09-17,74500.0,rawit-merah
+Sumatera Selatan,2026-09-17,77250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-17,98150.0,rawit-merah
+Lampung,2026-09-17,69500.0,rawit-merah
+Banten,2026-09-17,76850.0,rawit-merah
+Jawa Barat,2026-09-17,77250.0,rawit-merah
+DKI Jakarta,2026-09-17,82700.0,rawit-merah
+Jawa Tengah,2026-09-17,68150.0,rawit-merah
+DI Yogyakarta,2026-09-17,67500.0,rawit-merah
+Jawa Timur,2026-09-17,64850.0,rawit-merah
+Bali,2026-09-17,63750.0,rawit-merah
+Nusa Tenggara Barat,2026-09-17,56000.0,rawit-merah
+Nusa Tenggara Timur,2026-09-17,76150.0,rawit-merah
+Kalimantan Barat,2026-09-17,152900.0,rawit-merah
+Kalimantan Selatan,2026-09-17,104150.0,rawit-merah
+Kalimantan Tengah,2026-09-17,147500.0,rawit-merah
+Kalimantan Timur,2026-09-17,86000.0,rawit-merah
+Kalimantan Utara,2026-09-17,108350.0,rawit-merah
+Gorontalo,2026-09-17,137500.0,rawit-merah
+Sulawesi Selatan,2026-09-17,80600.0,rawit-merah
+Sulawesi Tenggara,2026-09-17,93750.0,rawit-merah
+Sulawesi Tengah,2026-09-17,110000.0,rawit-merah
+Sulawesi Utara,2026-09-17,136900.0,rawit-merah
+Sulawesi Barat,2026-09-17,84150.0,rawit-merah
+Maluku,2026-09-17,158750.0,rawit-merah
+Maluku Utara,2026-09-17,155000.0,rawit-merah
+Papua,2026-09-17,130150.0,rawit-merah
+Papua Barat,2026-09-17,105000.0,rawit-merah
+Sumatera Utara,2026-09-18,55750.0,rawit-merah
+Riau,2026-09-18,78550.0,rawit-merah
+Kepulauan Riau,2026-09-18,87150.0,rawit-merah
+Jambi,2026-09-18,77500.0,rawit-merah
+Bengkulu,2026-09-18,75000.0,rawit-merah
+Sumatera Selatan,2026-09-18,75900.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-18,96900.0,rawit-merah
+Lampung,2026-09-18,69900.0,rawit-merah
+Banten,2026-09-18,76500.0,rawit-merah
+Jawa Barat,2026-09-18,77250.0,rawit-merah
+DKI Jakarta,2026-09-18,82700.0,rawit-merah
+Jawa Tengah,2026-09-18,68350.0,rawit-merah
+DI Yogyakarta,2026-09-18,70000.0,rawit-merah
+Jawa Timur,2026-09-18,65500.0,rawit-merah
+Bali,2026-09-18,63400.0,rawit-merah
+Nusa Tenggara Barat,2026-09-18,57900.0,rawit-merah
+Nusa Tenggara Timur,2026-09-18,72850.0,rawit-merah
+Kalimantan Barat,2026-09-18,150400.0,rawit-merah
+Kalimantan Selatan,2026-09-18,109150.0,rawit-merah
+Kalimantan Tengah,2026-09-18,147500.0,rawit-merah
+Kalimantan Timur,2026-09-18,85150.0,rawit-merah
+Kalimantan Utara,2026-09-18,107500.0,rawit-merah
+Gorontalo,2026-09-18,145000.0,rawit-merah
+Sulawesi Selatan,2026-09-18,81600.0,rawit-merah
+Sulawesi Tenggara,2026-09-18,97500.0,rawit-merah
+Sulawesi Tengah,2026-09-18,110000.0,rawit-merah
+Sulawesi Utara,2026-09-18,150650.0,rawit-merah
+Sulawesi Barat,2026-09-18,84150.0,rawit-merah
+Maluku,2026-09-18,153750.0,rawit-merah
+Maluku Utara,2026-09-18,155000.0,rawit-merah
+Papua,2026-09-18,131500.0,rawit-merah
+Papua Barat,2026-09-18,107500.0,rawit-merah
+Sumatera Utara,2026-09-21,56250.0,rawit-merah
+Riau,2026-09-21,81450.0,rawit-merah
+Kepulauan Riau,2026-09-21,90500.0,rawit-merah
+Jambi,2026-09-21,79900.0,rawit-merah
+Bengkulu,2026-09-21,77500.0,rawit-merah
+Sumatera Selatan,2026-09-21,73400.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-21,95650.0,rawit-merah
+Lampung,2026-09-21,70500.0,rawit-merah
+Banten,2026-09-21,76500.0,rawit-merah
+Jawa Barat,2026-09-21,78650.0,rawit-merah
+DKI Jakarta,2026-09-21,83550.0,rawit-merah
+Jawa Tengah,2026-09-21,68350.0,rawit-merah
+DI Yogyakarta,2026-09-21,70000.0,rawit-merah
+Jawa Timur,2026-09-21,62400.0,rawit-merah
+Bali,2026-09-21,63950.0,rawit-merah
+Nusa Tenggara Barat,2026-09-21,58650.0,rawit-merah
+Nusa Tenggara Timur,2026-09-21,73650.0,rawit-merah
+Kalimantan Barat,2026-09-21,147100.0,rawit-merah
+Kalimantan Selatan,2026-09-21,108750.0,rawit-merah
+Kalimantan Tengah,2026-09-21,138750.0,rawit-merah
+Kalimantan Timur,2026-09-21,83500.0,rawit-merah
+Kalimantan Utara,2026-09-21,107500.0,rawit-merah
+Gorontalo,2026-09-21,146250.0,rawit-merah
+Sulawesi Selatan,2026-09-21,82000.0,rawit-merah
+Sulawesi Tenggara,2026-09-21,100000.0,rawit-merah
+Sulawesi Tengah,2026-09-21,115000.0,rawit-merah
+Sulawesi Utara,2026-09-21,115150.0,rawit-merah
+Sulawesi Barat,2026-09-21,86250.0,rawit-merah
+Maluku,2026-09-21,143750.0,rawit-merah
+Maluku Utara,2026-09-21,155000.0,rawit-merah
+Papua,2026-09-21,132400.0,rawit-merah
+Papua Barat,2026-09-21,117500.0,rawit-merah
+Sumatera Utara,2026-09-22,54650.0,rawit-merah
+Riau,2026-09-22,81450.0,rawit-merah
+Kepulauan Riau,2026-09-22,90500.0,rawit-merah
+Jambi,2026-09-22,82500.0,rawit-merah
+Bengkulu,2026-09-22,77500.0,rawit-merah
+Sumatera Selatan,2026-09-22,70900.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-22,95650.0,rawit-merah
+Lampung,2026-09-22,71000.0,rawit-merah
+Banten,2026-09-22,77850.0,rawit-merah
+Jawa Barat,2026-09-22,79600.0,rawit-merah
+DKI Jakarta,2026-09-22,82700.0,rawit-merah
+Jawa Tengah,2026-09-22,68350.0,rawit-merah
+DI Yogyakarta,2026-09-22,70000.0,rawit-merah
+Jawa Timur,2026-09-22,62800.0,rawit-merah
+Bali,2026-09-22,65000.0,rawit-merah
+Nusa Tenggara Barat,2026-09-22,58650.0,rawit-merah
+Nusa Tenggara Timur,2026-09-22,73650.0,rawit-merah
+Kalimantan Barat,2026-09-22,144600.0,rawit-merah
+Kalimantan Selatan,2026-09-22,108750.0,rawit-merah
+Kalimantan Tengah,2026-09-22,133750.0,rawit-merah
+Kalimantan Timur,2026-09-22,84350.0,rawit-merah
+Kalimantan Utara,2026-09-22,106250.0,rawit-merah
+Gorontalo,2026-09-22,145650.0,rawit-merah
+Sulawesi Selatan,2026-09-22,81750.0,rawit-merah
+Sulawesi Tenggara,2026-09-22,100000.0,rawit-merah
+Sulawesi Tengah,2026-09-22,115000.0,rawit-merah
+Sulawesi Utara,2026-09-22,147500.0,rawit-merah
+Sulawesi Barat,2026-09-22,86250.0,rawit-merah
+Maluku,2026-09-22,145000.0,rawit-merah
+Maluku Utara,2026-09-22,155000.0,rawit-merah
+Papua,2026-09-22,132400.0,rawit-merah
+Papua Barat,2026-09-22,117500.0,rawit-merah
+Sumatera Utara,2026-09-23,54650.0,rawit-merah
+Riau,2026-09-23,80850.0,rawit-merah
+Kepulauan Riau,2026-09-23,89650.0,rawit-merah
+Jambi,2026-09-23,83750.0,rawit-merah
+Bengkulu,2026-09-23,76250.0,rawit-merah
+Sumatera Selatan,2026-09-23,77250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-23,95650.0,rawit-merah
+Lampung,2026-09-23,70400.0,rawit-merah
+Banten,2026-09-23,77850.0,rawit-merah
+Jawa Barat,2026-09-23,81050.0,rawit-merah
+DKI Jakarta,2026-09-23,84400.0,rawit-merah
+Jawa Tengah,2026-09-23,68550.0,rawit-merah
+DI Yogyakarta,2026-09-23,70750.0,rawit-merah
+Jawa Timur,2026-09-23,62950.0,rawit-merah
+Bali,2026-09-23,64950.0,rawit-merah
+Nusa Tenggara Barat,2026-09-23,58650.0,rawit-merah
+Nusa Tenggara Timur,2026-09-23,73650.0,rawit-merah
+Kalimantan Barat,2026-09-23,142900.0,rawit-merah
+Kalimantan Selatan,2026-09-23,104600.0,rawit-merah
+Kalimantan Tengah,2026-09-23,122500.0,rawit-merah
+Kalimantan Timur,2026-09-23,86250.0,rawit-merah
+Kalimantan Utara,2026-09-23,106650.0,rawit-merah
+Gorontalo,2026-09-23,149400.0,rawit-merah
+Sulawesi Selatan,2026-09-23,81000.0,rawit-merah
+Sulawesi Tenggara,2026-09-23,98150.0,rawit-merah
+Sulawesi Tengah,2026-09-23,112500.0,rawit-merah
+Sulawesi Utara,2026-09-23,142500.0,rawit-merah
+Sulawesi Barat,2026-09-23,86250.0,rawit-merah
+Maluku,2026-09-23,133750.0,rawit-merah
+Maluku Utara,2026-09-23,155000.0,rawit-merah
+Papua,2026-09-23,133750.0,rawit-merah
+Papua Barat,2026-09-23,112500.0,rawit-merah
+Sumatera Utara,2026-09-24,54250.0,rawit-merah
+Riau,2026-09-24,81450.0,rawit-merah
+Kepulauan Riau,2026-09-24,89650.0,rawit-merah
+Jambi,2026-09-24,85000.0,rawit-merah
+Bengkulu,2026-09-24,77500.0,rawit-merah
+Sumatera Selatan,2026-09-24,77250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-24,93150.0,rawit-merah
+Lampung,2026-09-24,71000.0,rawit-merah
+Banten,2026-09-24,77850.0,rawit-merah
+Jawa Barat,2026-09-24,81600.0,rawit-merah
+DKI Jakarta,2026-09-24,84400.0,rawit-merah
+Jawa Tengah,2026-09-24,69350.0,rawit-merah
+DI Yogyakarta,2026-09-24,70750.0,rawit-merah
+Jawa Timur,2026-09-24,63900.0,rawit-merah
+Bali,2026-09-24,65700.0,rawit-merah
+Nusa Tenggara Barat,2026-09-24,58000.0,rawit-merah
+Nusa Tenggara Timur,2026-09-24,74900.0,rawit-merah
+Kalimantan Barat,2026-09-24,142100.0,rawit-merah
+Kalimantan Selatan,2026-09-24,102100.0,rawit-merah
+Kalimantan Tengah,2026-09-24,122500.0,rawit-merah
+Kalimantan Timur,2026-09-24,84400.0,rawit-merah
+Kalimantan Utara,2026-09-24,113350.0,rawit-merah
+Gorontalo,2026-09-24,155000.0,rawit-merah
+Sulawesi Selatan,2026-09-24,82000.0,rawit-merah
+Sulawesi Tenggara,2026-09-24,98750.0,rawit-merah
+Sulawesi Tengah,2026-09-24,118750.0,rawit-merah
+Sulawesi Utara,2026-09-24,140000.0,rawit-merah
+Sulawesi Barat,2026-09-24,87900.0,rawit-merah
+Maluku,2026-09-24,133750.0,rawit-merah
+Maluku Utara,2026-09-24,155000.0,rawit-merah
+Papua,2026-09-24,132400.0,rawit-merah
+Papua Barat,2026-09-24,130000.0,rawit-merah
+Sumatera Utara,2026-09-25,54250.0,rawit-merah
+Riau,2026-09-25,80400.0,rawit-merah
+Kepulauan Riau,2026-09-25,89650.0,rawit-merah
+Jambi,2026-09-25,83750.0,rawit-merah
+Bengkulu,2026-09-25,77500.0,rawit-merah
+Sumatera Selatan,2026-09-25,78400.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-25,92500.0,rawit-merah
+Lampung,2026-09-25,71000.0,rawit-merah
+Banten,2026-09-25,79000.0,rawit-merah
+Jawa Barat,2026-09-25,80600.0,rawit-merah
+DKI Jakarta,2026-09-25,84400.0,rawit-merah
+Jawa Tengah,2026-09-25,70300.0,rawit-merah
+DI Yogyakarta,2026-09-25,71250.0,rawit-merah
+Jawa Timur,2026-09-25,65550.0,rawit-merah
+Bali,2026-09-25,66450.0,rawit-merah
+Nusa Tenggara Barat,2026-09-25,58000.0,rawit-merah
+Nusa Tenggara Timur,2026-09-25,74900.0,rawit-merah
+Kalimantan Barat,2026-09-25,142500.0,rawit-merah
+Kalimantan Selatan,2026-09-25,100000.0,rawit-merah
+Kalimantan Tengah,2026-09-25,122500.0,rawit-merah
+Kalimantan Timur,2026-09-25,86900.0,rawit-merah
+Kalimantan Utara,2026-09-25,118350.0,rawit-merah
+Gorontalo,2026-09-25,154400.0,rawit-merah
+Sulawesi Selatan,2026-09-25,82000.0,rawit-merah
+Sulawesi Tenggara,2026-09-25,100000.0,rawit-merah
+Sulawesi Tengah,2026-09-25,123150.0,rawit-merah
+Sulawesi Utara,2026-09-25,131900.0,rawit-merah
+Sulawesi Barat,2026-09-25,89600.0,rawit-merah
+Maluku,2026-09-25,135000.0,rawit-merah
+Maluku Utara,2026-09-25,155000.0,rawit-merah
+Papua,2026-09-25,134500.0,rawit-merah
+Papua Barat,2026-09-25,132500.0,rawit-merah
+Sumatera Utara,2026-09-28,65000.0,rawit-merah
+Riau,2026-09-28,83000.0,rawit-merah
+Kepulauan Riau,2026-09-28,91350.0,rawit-merah
+Jambi,2026-09-28,84250.0,rawit-merah
+Bengkulu,2026-09-28,78750.0,rawit-merah
+Sumatera Selatan,2026-09-28,79500.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-28,96900.0,rawit-merah
+Lampung,2026-09-28,72150.0,rawit-merah
+Banten,2026-09-28,80750.0,rawit-merah
+Jawa Barat,2026-09-28,83650.0,rawit-merah
+DKI Jakarta,2026-09-28,88550.0,rawit-merah
+Jawa Tengah,2026-09-28,71400.0,rawit-merah
+DI Yogyakarta,2026-09-28,75500.0,rawit-merah
+Jawa Timur,2026-09-28,68500.0,rawit-merah
+Bali,2026-09-28,77400.0,rawit-merah
+Nusa Tenggara Barat,2026-09-28,60150.0,rawit-merah
+Nusa Tenggara Timur,2026-09-28,75350.0,rawit-merah
+Kalimantan Barat,2026-09-28,143350.0,rawit-merah
+Kalimantan Selatan,2026-09-28,104150.0,rawit-merah
+Kalimantan Tengah,2026-09-28,121250.0,rawit-merah
+Kalimantan Timur,2026-09-28,90000.0,rawit-merah
+Kalimantan Utara,2026-09-28,122900.0,rawit-merah
+Gorontalo,2026-09-28,155000.0,rawit-merah
+Sulawesi Selatan,2026-09-28,86250.0,rawit-merah
+Sulawesi Tenggara,2026-09-28,101250.0,rawit-merah
+Sulawesi Tengah,2026-09-28,130650.0,rawit-merah
+Sulawesi Utara,2026-09-28,138750.0,rawit-merah
+Sulawesi Barat,2026-09-28,89600.0,rawit-merah
+Maluku,2026-09-28,135000.0,rawit-merah
+Maluku Utara,2026-09-28,155000.0,rawit-merah
+Papua,2026-09-28,136500.0,rawit-merah
+Papua Barat,2026-09-28,147500.0,rawit-merah
+Sumatera Utara,2026-09-29,63500.0,rawit-merah
+Riau,2026-09-29,83650.0,rawit-merah
+Kepulauan Riau,2026-09-29,89650.0,rawit-merah
+Jambi,2026-09-29,84250.0,rawit-merah
+Bengkulu,2026-09-29,81250.0,rawit-merah
+Sumatera Selatan,2026-09-29,82000.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-29,96250.0,rawit-merah
+Lampung,2026-09-29,72650.0,rawit-merah
+Banten,2026-09-29,82100.0,rawit-merah
+Jawa Barat,2026-09-29,84200.0,rawit-merah
+DKI Jakarta,2026-09-29,88550.0,rawit-merah
+Jawa Tengah,2026-09-29,72750.0,rawit-merah
+DI Yogyakarta,2026-09-29,75500.0,rawit-merah
+Jawa Timur,2026-09-29,69700.0,rawit-merah
+Bali,2026-09-29,77300.0,rawit-merah
+Nusa Tenggara Barat,2026-09-29,60750.0,rawit-merah
+Nusa Tenggara Timur,2026-09-29,73650.0,rawit-merah
+Kalimantan Barat,2026-09-29,142500.0,rawit-merah
+Kalimantan Selatan,2026-09-29,103350.0,rawit-merah
+Kalimantan Tengah,2026-09-29,121250.0,rawit-merah
+Kalimantan Timur,2026-09-29,90000.0,rawit-merah
+Kalimantan Utara,2026-09-29,124600.0,rawit-merah
+Gorontalo,2026-09-29,144400.0,rawit-merah
+Sulawesi Selatan,2026-09-29,86250.0,rawit-merah
+Sulawesi Tenggara,2026-09-29,107500.0,rawit-merah
+Sulawesi Tengah,2026-09-29,133150.0,rawit-merah
+Sulawesi Utara,2026-09-29,136250.0,rawit-merah
+Sulawesi Barat,2026-09-29,89600.0,rawit-merah
+Maluku,2026-09-29,136250.0,rawit-merah
+Maluku Utara,2026-09-29,155000.0,rawit-merah
+Papua,2026-09-29,139250.0,rawit-merah
+Papua Barat,2026-09-29,147500.0,rawit-merah
+Sumatera Utara,2026-09-30,65400.0,rawit-merah
+Riau,2026-09-30,84250.0,rawit-merah
+Kepulauan Riau,2026-09-30,89650.0,rawit-merah
+Jambi,2026-09-30,84900.0,rawit-merah
+Bengkulu,2026-09-30,81250.0,rawit-merah
+Sumatera Selatan,2026-09-30,82000.0,rawit-merah
+Kepulauan Bangka Belitung,2026-09-30,96250.0,rawit-merah
+Lampung,2026-09-30,73250.0,rawit-merah
+Banten,2026-09-30,83500.0,rawit-merah
+Jawa Barat,2026-09-30,84200.0,rawit-merah
+DKI Jakarta,2026-09-30,91050.0,rawit-merah
+Jawa Tengah,2026-09-30,74050.0,rawit-merah
+DI Yogyakarta,2026-09-30,77500.0,rawit-merah
+Jawa Timur,2026-09-30,70150.0,rawit-merah
+Bali,2026-09-30,76950.0,rawit-merah
+Nusa Tenggara Barat,2026-09-30,60650.0,rawit-merah
+Nusa Tenggara Timur,2026-09-30,73650.0,rawit-merah
+Kalimantan Barat,2026-09-30,140850.0,rawit-merah
+Kalimantan Selatan,2026-09-30,100000.0,rawit-merah
+Kalimantan Tengah,2026-09-30,117500.0,rawit-merah
+Kalimantan Timur,2026-09-30,91650.0,rawit-merah
+Kalimantan Utara,2026-09-30,131650.0,rawit-merah
+Gorontalo,2026-09-30,144400.0,rawit-merah
+Sulawesi Selatan,2026-09-30,86750.0,rawit-merah
+Sulawesi Tenggara,2026-09-30,107500.0,rawit-merah
+Sulawesi Tengah,2026-09-30,133150.0,rawit-merah
+Sulawesi Utara,2026-09-30,136900.0,rawit-merah
+Sulawesi Barat,2026-09-30,89600.0,rawit-merah
+Maluku,2026-09-30,152500.0,rawit-merah
+Maluku Utara,2026-09-30,155000.0,rawit-merah
+Papua,2026-09-30,138900.0,rawit-merah
+Papua Barat,2026-09-30,142500.0,rawit-merah
+Sumatera Utara,2026-10-01,76750.0,rawit-merah
+Riau,2026-10-01,87900.0,rawit-merah
+Kepulauan Riau,2026-10-01,89650.0,rawit-merah
+Jambi,2026-10-01,85150.0,rawit-merah
+Bengkulu,2026-10-01,81250.0,rawit-merah
+Sumatera Selatan,2026-10-01,82000.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-01,93750.0,rawit-merah
+Lampung,2026-10-01,72900.0,rawit-merah
+Banten,2026-10-01,83500.0,rawit-merah
+Jawa Barat,2026-10-01,86200.0,rawit-merah
+DKI Jakarta,2026-10-01,89400.0,rawit-merah
+Jawa Tengah,2026-10-01,74450.0,rawit-merah
+DI Yogyakarta,2026-10-01,77500.0,rawit-merah
+Jawa Timur,2026-10-01,70300.0,rawit-merah
+Bali,2026-10-01,76950.0,rawit-merah
+Nusa Tenggara Barat,2026-10-01,61250.0,rawit-merah
+Nusa Tenggara Timur,2026-10-01,73650.0,rawit-merah
+Kalimantan Barat,2026-10-01,141900.0,rawit-merah
+Kalimantan Selatan,2026-10-01,100000.0,rawit-merah
+Kalimantan Tengah,2026-10-01,117500.0,rawit-merah
+Kalimantan Timur,2026-10-01,90600.0,rawit-merah
+Kalimantan Utara,2026-10-01,135000.0,rawit-merah
+Gorontalo,2026-10-01,141900.0,rawit-merah
+Sulawesi Selatan,2026-10-01,87500.0,rawit-merah
+Sulawesi Tenggara,2026-10-01,107500.0,rawit-merah
+Sulawesi Tengah,2026-10-01,126900.0,rawit-merah
+Sulawesi Utara,2026-10-01,137500.0,rawit-merah
+Sulawesi Barat,2026-10-01,93350.0,rawit-merah
+Maluku,2026-10-01,155000.0,rawit-merah
+Maluku Utara,2026-10-01,155000.0,rawit-merah
+Papua,2026-10-01,138500.0,rawit-merah
+Papua Barat,2026-10-01,142500.0,rawit-merah
+Sumatera Utara,2026-10-02,69250.0,rawit-merah
+Riau,2026-10-02,89400.0,rawit-merah
+Kepulauan Riau,2026-10-02,90000.0,rawit-merah
+Jambi,2026-10-02,84750.0,rawit-merah
+Bengkulu,2026-10-02,81250.0,rawit-merah
+Sumatera Selatan,2026-10-02,79750.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-02,93750.0,rawit-merah
+Lampung,2026-10-02,73500.0,rawit-merah
+Banten,2026-10-02,82150.0,rawit-merah
+Jawa Barat,2026-10-02,85400.0,rawit-merah
+DKI Jakarta,2026-10-02,89400.0,rawit-merah
+Jawa Tengah,2026-10-02,76050.0,rawit-merah
+DI Yogyakarta,2026-10-02,78750.0,rawit-merah
+Jawa Timur,2026-10-02,70200.0,rawit-merah
+Bali,2026-10-02,74500.0,rawit-merah
+Nusa Tenggara Barat,2026-10-02,61900.0,rawit-merah
+Nusa Tenggara Timur,2026-10-02,73650.0,rawit-merah
+Kalimantan Barat,2026-10-02,138150.0,rawit-merah
+Kalimantan Selatan,2026-10-02,102100.0,rawit-merah
+Kalimantan Tengah,2026-10-02,120000.0,rawit-merah
+Kalimantan Timur,2026-10-02,92250.0,rawit-merah
+Kalimantan Utara,2026-10-02,135000.0,rawit-merah
+Gorontalo,2026-10-02,141900.0,rawit-merah
+Sulawesi Selatan,2026-10-02,88250.0,rawit-merah
+Sulawesi Tenggara,2026-10-02,108750.0,rawit-merah
+Sulawesi Tengah,2026-10-02,125650.0,rawit-merah
+Sulawesi Utara,2026-10-02,136250.0,rawit-merah
+Sulawesi Barat,2026-10-02,93350.0,rawit-merah
+Maluku,2026-10-02,155000.0,rawit-merah
+Maluku Utara,2026-10-02,155000.0,rawit-merah
+Papua,2026-10-02,137250.0,rawit-merah
+Papua Barat,2026-10-02,135000.0,rawit-merah
+Sumatera Utara,2026-10-05,64900.0,rawit-merah
+Riau,2026-10-05,89800.0,rawit-merah
+Kepulauan Riau,2026-10-05,89150.0,rawit-merah
+Jambi,2026-10-05,87150.0,rawit-merah
+Bengkulu,2026-10-05,82500.0,rawit-merah
+Sumatera Selatan,2026-10-05,83400.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-05,100000.0,rawit-merah
+Lampung,2026-10-05,73400.0,rawit-merah
+Banten,2026-10-05,83850.0,rawit-merah
+Jawa Barat,2026-10-05,86550.0,rawit-merah
+DKI Jakarta,2026-10-05,91900.0,rawit-merah
+Jawa Tengah,2026-10-05,75750.0,rawit-merah
+DI Yogyakarta,2026-10-05,77500.0,rawit-merah
+Jawa Timur,2026-10-05,68900.0,rawit-merah
+Bali,2026-10-05,69800.0,rawit-merah
+Nusa Tenggara Barat,2026-10-05,60000.0,rawit-merah
+Nusa Tenggara Timur,2026-10-05,72850.0,rawit-merah
+Kalimantan Barat,2026-10-05,136100.0,rawit-merah
+Kalimantan Selatan,2026-10-05,103350.0,rawit-merah
+Kalimantan Tengah,2026-10-05,122500.0,rawit-merah
+Kalimantan Timur,2026-10-05,90400.0,rawit-merah
+Kalimantan Utara,2026-10-05,142500.0,rawit-merah
+Gorontalo,2026-10-05,143750.0,rawit-merah
+Sulawesi Selatan,2026-10-05,95000.0,rawit-merah
+Sulawesi Tenggara,2026-10-05,116250.0,rawit-merah
+Sulawesi Tengah,2026-10-05,126900.0,rawit-merah
+Sulawesi Utara,2026-10-05,140000.0,rawit-merah
+Sulawesi Barat,2026-10-05,96650.0,rawit-merah
+Maluku,2026-10-05,151250.0,rawit-merah
+Maluku Utara,2026-10-05,155000.0,rawit-merah
+Papua,2026-10-05,135400.0,rawit-merah
+Papua Barat,2026-10-05,142500.0,rawit-merah
+Sumatera Utara,2026-10-06,60250.0,rawit-merah
+Riau,2026-10-06,89400.0,rawit-merah
+Kepulauan Riau,2026-10-06,93350.0,rawit-merah
+Jambi,2026-10-06,84400.0,rawit-merah
+Bengkulu,2026-10-06,85000.0,rawit-merah
+Sumatera Selatan,2026-10-06,83650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-06,100650.0,rawit-merah
+Lampung,2026-10-06,73000.0,rawit-merah
+Banten,2026-10-06,83850.0,rawit-merah
+Jawa Barat,2026-10-06,86950.0,rawit-merah
+DKI Jakarta,2026-10-06,92700.0,rawit-merah
+Jawa Tengah,2026-10-06,74950.0,rawit-merah
+DI Yogyakarta,2026-10-06,77500.0,rawit-merah
+Jawa Timur,2026-10-06,68150.0,rawit-merah
+Bali,2026-10-06,69150.0,rawit-merah
+Nusa Tenggara Barat,2026-10-06,60000.0,rawit-merah
+Nusa Tenggara Timur,2026-10-06,72850.0,rawit-merah
+Kalimantan Barat,2026-10-06,144000.0,rawit-merah
+Kalimantan Selatan,2026-10-06,103750.0,rawit-merah
+Kalimantan Tengah,2026-10-06,125000.0,rawit-merah
+Kalimantan Timur,2026-10-06,92100.0,rawit-merah
+Kalimantan Utara,2026-10-06,139150.0,rawit-merah
+Gorontalo,2026-10-06,141900.0,rawit-merah
+Sulawesi Selatan,2026-10-06,95500.0,rawit-merah
+Sulawesi Tenggara,2026-10-06,113750.0,rawit-merah
+Sulawesi Tengah,2026-10-06,130000.0,rawit-merah
+Sulawesi Utara,2026-10-06,134400.0,rawit-merah
+Sulawesi Barat,2026-10-06,96650.0,rawit-merah
+Maluku,2026-10-06,153750.0,rawit-merah
+Maluku Utara,2026-10-06,155000.0,rawit-merah
+Papua,2026-10-06,135500.0,rawit-merah
+Papua Barat,2026-10-06,142500.0,rawit-merah
+Sumatera Utara,2026-10-07,60250.0,rawit-merah
+Riau,2026-10-07,88750.0,rawit-merah
+Kepulauan Riau,2026-10-07,93350.0,rawit-merah
+Jambi,2026-10-07,85750.0,rawit-merah
+Bengkulu,2026-10-07,86250.0,rawit-merah
+Sumatera Selatan,2026-10-07,85650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-07,102500.0,rawit-merah
+Lampung,2026-10-07,73000.0,rawit-merah
+Banten,2026-10-07,84600.0,rawit-merah
+Jawa Barat,2026-10-07,87200.0,rawit-merah
+DKI Jakarta,2026-10-07,92700.0,rawit-merah
+Jawa Tengah,2026-10-07,75250.0,rawit-merah
+DI Yogyakarta,2026-10-07,77500.0,rawit-merah
+Jawa Timur,2026-10-07,69200.0,rawit-merah
+Bali,2026-10-07,70200.0,rawit-merah
+Nusa Tenggara Barat,2026-10-07,59400.0,rawit-merah
+Nusa Tenggara Timur,2026-10-07,72850.0,rawit-merah
+Kalimantan Barat,2026-10-07,143150.0,rawit-merah
+Kalimantan Selatan,2026-10-07,105400.0,rawit-merah
+Kalimantan Tengah,2026-10-07,125000.0,rawit-merah
+Kalimantan Timur,2026-10-07,96650.0,rawit-merah
+Kalimantan Utara,2026-10-07,139150.0,rawit-merah
+Gorontalo,2026-10-07,141900.0,rawit-merah
+Sulawesi Selatan,2026-10-07,94000.0,rawit-merah
+Sulawesi Tenggara,2026-10-07,113750.0,rawit-merah
+Sulawesi Tengah,2026-10-07,132500.0,rawit-merah
+Sulawesi Utara,2026-10-07,133750.0,rawit-merah
+Sulawesi Barat,2026-10-07,93750.0,rawit-merah
+Maluku,2026-10-07,143750.0,rawit-merah
+Maluku Utara,2026-10-07,155000.0,rawit-merah
+Papua,2026-10-07,136500.0,rawit-merah
+Papua Barat,2026-10-07,145000.0,rawit-merah
+Sumatera Utara,2026-10-08,67750.0,rawit-merah
+Riau,2026-10-08,89400.0,rawit-merah
+Kepulauan Riau,2026-10-08,95000.0,rawit-merah
+Jambi,2026-10-08,88150.0,rawit-merah
+Bengkulu,2026-10-08,86250.0,rawit-merah
+Sumatera Selatan,2026-10-08,84500.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-08,102500.0,rawit-merah
+Lampung,2026-10-08,73000.0,rawit-merah
+Banten,2026-10-08,84600.0,rawit-merah
+Jawa Barat,2026-10-08,87450.0,rawit-merah
+DKI Jakarta,2026-10-08,91900.0,rawit-merah
+Jawa Tengah,2026-10-08,75550.0,rawit-merah
+DI Yogyakarta,2026-10-08,77500.0,rawit-merah
+Jawa Timur,2026-10-08,69400.0,rawit-merah
+Bali,2026-10-08,69950.0,rawit-merah
+Nusa Tenggara Barat,2026-10-08,59400.0,rawit-merah
+Nusa Tenggara Timur,2026-10-08,73650.0,rawit-merah
+Kalimantan Barat,2026-10-08,143150.0,rawit-merah
+Kalimantan Selatan,2026-10-08,106250.0,rawit-merah
+Kalimantan Tengah,2026-10-08,125000.0,rawit-merah
+Kalimantan Timur,2026-10-08,96250.0,rawit-merah
+Kalimantan Utara,2026-10-08,143350.0,rawit-merah
+Gorontalo,2026-10-08,153150.0,rawit-merah
+Sulawesi Selatan,2026-10-08,96750.0,rawit-merah
+Sulawesi Tenggara,2026-10-08,122500.0,rawit-merah
+Sulawesi Tengah,2026-10-08,136250.0,rawit-merah
+Sulawesi Utara,2026-10-08,135000.0,rawit-merah
+Sulawesi Barat,2026-10-08,93750.0,rawit-merah
+Maluku,2026-10-08,135000.0,rawit-merah
+Maluku Utara,2026-10-08,155000.0,rawit-merah
+Papua,2026-10-08,134650.0,rawit-merah
+Papua Barat,2026-10-08,145000.0,rawit-merah
+Sumatera Utara,2026-10-09,67750.0,rawit-merah
+Riau,2026-10-09,89400.0,rawit-merah
+Kepulauan Riau,2026-10-09,,rawit-merah
+Jambi,2026-10-09,88150.0,rawit-merah
+Bengkulu,2026-10-09,86250.0,rawit-merah
+Sumatera Selatan,2026-10-09,85150.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-09,103750.0,rawit-merah
+Lampung,2026-10-09,73400.0,rawit-merah
+Banten,2026-10-09,85350.0,rawit-merah
+Jawa Barat,2026-10-09,86350.0,rawit-merah
+DKI Jakarta,2026-10-09,91900.0,rawit-merah
+Jawa Tengah,2026-10-09,75250.0,rawit-merah
+DI Yogyakarta,2026-10-09,77500.0,rawit-merah
+Jawa Timur,2026-10-09,69100.0,rawit-merah
+Bali,2026-10-09,69800.0,rawit-merah
+Nusa Tenggara Barat,2026-10-09,58750.0,rawit-merah
+Nusa Tenggara Timur,2026-10-09,73650.0,rawit-merah
+Kalimantan Barat,2026-10-09,139850.0,rawit-merah
+Kalimantan Selatan,2026-10-09,106650.0,rawit-merah
+Kalimantan Tengah,2026-10-09,125000.0,rawit-merah
+Kalimantan Timur,2026-10-09,94400.0,rawit-merah
+Kalimantan Utara,2026-10-09,143350.0,rawit-merah
+Gorontalo,2026-10-09,150650.0,rawit-merah
+Sulawesi Selatan,2026-10-09,96500.0,rawit-merah
+Sulawesi Tenggara,2026-10-09,127500.0,rawit-merah
+Sulawesi Tengah,2026-10-09,140000.0,rawit-merah
+Sulawesi Utara,2026-10-09,134400.0,rawit-merah
+Sulawesi Barat,2026-10-09,93750.0,rawit-merah
+Maluku,2026-10-09,137500.0,rawit-merah
+Maluku Utara,2026-10-09,155000.0,rawit-merah
+Papua,2026-10-09,134000.0,rawit-merah
+Papua Barat,2026-10-09,147500.0,rawit-merah
+Sumatera Utara,2026-10-12,73500.0,rawit-merah
+Riau,2026-10-12,90850.0,rawit-merah
+Kepulauan Riau,2026-10-12,95000.0,rawit-merah
+Jambi,2026-10-12,89150.0,rawit-merah
+Bengkulu,2026-10-12,86250.0,rawit-merah
+Sumatera Selatan,2026-10-12,82250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-12,108750.0,rawit-merah
+Lampung,2026-10-12,73150.0,rawit-merah
+Banten,2026-10-12,83000.0,rawit-merah
+Jawa Barat,2026-10-12,85200.0,rawit-merah
+DKI Jakarta,2026-10-12,91050.0,rawit-merah
+Jawa Tengah,2026-10-12,71950.0,rawit-merah
+DI Yogyakarta,2026-10-12,76250.0,rawit-merah
+Jawa Timur,2026-10-12,64300.0,rawit-merah
+Bali,2026-10-12,68150.0,rawit-merah
+Nusa Tenggara Barat,2026-10-12,58900.0,rawit-merah
+Nusa Tenggara Timur,2026-10-12,73650.0,rawit-merah
+Kalimantan Barat,2026-10-12,143150.0,rawit-merah
+Kalimantan Selatan,2026-10-12,106250.0,rawit-merah
+Kalimantan Tengah,2026-10-12,126900.0,rawit-merah
+Kalimantan Timur,2026-10-12,95000.0,rawit-merah
+Kalimantan Utara,2026-10-12,144150.0,rawit-merah
+Gorontalo,2026-10-12,156250.0,rawit-merah
+Sulawesi Selatan,2026-10-12,96000.0,rawit-merah
+Sulawesi Tenggara,2026-10-12,137500.0,rawit-merah
+Sulawesi Tengah,2026-10-12,142500.0,rawit-merah
+Sulawesi Utara,2026-10-12,147500.0,rawit-merah
+Sulawesi Barat,2026-10-12,102100.0,rawit-merah
+Maluku,2026-10-12,143750.0,rawit-merah
+Maluku Utara,2026-10-12,155000.0,rawit-merah
+Papua,2026-10-12,144250.0,rawit-merah
+Papua Barat,2026-10-12,157500.0,rawit-merah
+Sumatera Utara,2026-10-13,71150.0,rawit-merah
+Riau,2026-10-13,91050.0,rawit-merah
+Kepulauan Riau,2026-10-13,,rawit-merah
+Jambi,2026-10-13,88150.0,rawit-merah
+Bengkulu,2026-10-13,90000.0,rawit-merah
+Sumatera Selatan,2026-10-13,81500.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-13,106900.0,rawit-merah
+Lampung,2026-10-13,71650.0,rawit-merah
+Banten,2026-10-13,82150.0,rawit-merah
+Jawa Barat,2026-10-13,85100.0,rawit-merah
+DKI Jakarta,2026-10-13,89400.0,rawit-merah
+Jawa Tengah,2026-10-13,69650.0,rawit-merah
+DI Yogyakarta,2026-10-13,75000.0,rawit-merah
+Jawa Timur,2026-10-13,61300.0,rawit-merah
+Bali,2026-10-13,66050.0,rawit-merah
+Nusa Tenggara Barat,2026-10-13,58900.0,rawit-merah
+Nusa Tenggara Timur,2026-10-13,74500.0,rawit-merah
+Kalimantan Barat,2026-10-13,142750.0,rawit-merah
+Kalimantan Selatan,2026-10-13,106250.0,rawit-merah
+Kalimantan Tengah,2026-10-13,126900.0,rawit-merah
+Kalimantan Timur,2026-10-13,95000.0,rawit-merah
+Kalimantan Utara,2026-10-13,145000.0,rawit-merah
+Gorontalo,2026-10-13,150650.0,rawit-merah
+Sulawesi Selatan,2026-10-13,96000.0,rawit-merah
+Sulawesi Tenggara,2026-10-13,138750.0,rawit-merah
+Sulawesi Tengah,2026-10-13,142500.0,rawit-merah
+Sulawesi Utara,2026-10-13,149400.0,rawit-merah
+Sulawesi Barat,2026-10-13,102100.0,rawit-merah
+Maluku,2026-10-13,147500.0,rawit-merah
+Maluku Utara,2026-10-13,155000.0,rawit-merah
+Papua,2026-10-13,144500.0,rawit-merah
+Papua Barat,2026-10-13,157500.0,rawit-merah
+Sumatera Utara,2026-10-14,71150.0,rawit-merah
+Riau,2026-10-14,90650.0,rawit-merah
+Kepulauan Riau,2026-10-14,95500.0,rawit-merah
+Jambi,2026-10-14,81750.0,rawit-merah
+Bengkulu,2026-10-14,83750.0,rawit-merah
+Sumatera Selatan,2026-10-14,,rawit-merah
+Kepulauan Bangka Belitung,2026-10-14,106900.0,rawit-merah
+Lampung,2026-10-14,71900.0,rawit-merah
+Banten,2026-10-14,82150.0,rawit-merah
+Jawa Barat,2026-10-14,84300.0,rawit-merah
+DKI Jakarta,2026-10-14,87700.0,rawit-merah
+Jawa Tengah,2026-10-14,67550.0,rawit-merah
+DI Yogyakarta,2026-10-14,75000.0,rawit-merah
+Jawa Timur,2026-10-14,60150.0,rawit-merah
+Bali,2026-10-14,65050.0,rawit-merah
+Nusa Tenggara Barat,2026-10-14,58150.0,rawit-merah
+Nusa Tenggara Timur,2026-10-14,74500.0,rawit-merah
+Kalimantan Barat,2026-10-14,140650.0,rawit-merah
+Kalimantan Selatan,2026-10-14,102100.0,rawit-merah
+Kalimantan Tengah,2026-10-14,126900.0,rawit-merah
+Kalimantan Timur,2026-10-14,92100.0,rawit-merah
+Kalimantan Utara,2026-10-14,150850.0,rawit-merah
+Gorontalo,2026-10-14,151250.0,rawit-merah
+Sulawesi Selatan,2026-10-14,95000.0,rawit-merah
+Sulawesi Tenggara,2026-10-14,140000.0,rawit-merah
+Sulawesi Tengah,2026-10-14,142500.0,rawit-merah
+Sulawesi Utara,2026-10-14,129400.0,rawit-merah
+Sulawesi Barat,2026-10-14,105400.0,rawit-merah
+Maluku,2026-10-14,147500.0,rawit-merah
+Maluku Utara,2026-10-14,155000.0,rawit-merah
+Papua,2026-10-14,144000.0,rawit-merah
+Papua Barat,2026-10-14,160000.0,rawit-merah
+Sumatera Utara,2026-10-15,70750.0,rawit-merah
+Riau,2026-10-15,90000.0,rawit-merah
+Kepulauan Riau,2026-10-15,93350.0,rawit-merah
+Jambi,2026-10-15,78750.0,rawit-merah
+Bengkulu,2026-10-15,85000.0,rawit-merah
+Sumatera Selatan,2026-10-15,80650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-15,101250.0,rawit-merah
+Lampung,2026-10-15,70250.0,rawit-merah
+Banten,2026-10-15,79000.0,rawit-merah
+Jawa Barat,2026-10-15,83650.0,rawit-merah
+DKI Jakarta,2026-10-15,85200.0,rawit-merah
+Jawa Tengah,2026-10-15,66150.0,rawit-merah
+DI Yogyakarta,2026-10-15,73750.0,rawit-merah
+Jawa Timur,2026-10-15,58450.0,rawit-merah
+Bali,2026-10-15,64200.0,rawit-merah
+Nusa Tenggara Barat,2026-10-15,57000.0,rawit-merah
+Nusa Tenggara Timur,2026-10-15,74500.0,rawit-merah
+Kalimantan Barat,2026-10-15,141500.0,rawit-merah
+Kalimantan Selatan,2026-10-15,101250.0,rawit-merah
+Kalimantan Tengah,2026-10-15,121900.0,rawit-merah
+Kalimantan Timur,2026-10-15,102500.0,rawit-merah
+Kalimantan Utara,2026-10-15,153350.0,rawit-merah
+Gorontalo,2026-10-15,154400.0,rawit-merah
+Sulawesi Selatan,2026-10-15,95750.0,rawit-merah
+Sulawesi Tenggara,2026-10-15,142500.0,rawit-merah
+Sulawesi Tengah,2026-10-15,142500.0,rawit-merah
+Sulawesi Utara,2026-10-15,123150.0,rawit-merah
+Sulawesi Barat,2026-10-15,106650.0,rawit-merah
+Maluku,2026-10-15,147500.0,rawit-merah
+Maluku Utara,2026-10-15,155000.0,rawit-merah
+Papua,2026-10-15,145250.0,rawit-merah
+Papua Barat,2026-10-15,162500.0,rawit-merah
+Sumatera Utara,2026-10-16,70500.0,rawit-merah
+Riau,2026-10-16,90000.0,rawit-merah
+Kepulauan Riau,2026-10-16,89150.0,rawit-merah
+Jambi,2026-10-16,78500.0,rawit-merah
+Bengkulu,2026-10-16,85000.0,rawit-merah
+Sumatera Selatan,2026-10-16,82150.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-16,98750.0,rawit-merah
+Lampung,2026-10-16,71150.0,rawit-merah
+Banten,2026-10-16,75600.0,rawit-merah
+Jawa Barat,2026-10-16,81850.0,rawit-merah
+DKI Jakarta,2026-10-16,84400.0,rawit-merah
+Jawa Tengah,2026-10-16,63500.0,rawit-merah
+DI Yogyakarta,2026-10-16,71250.0,rawit-merah
+Jawa Timur,2026-10-16,56300.0,rawit-merah
+Bali,2026-10-16,63800.0,rawit-merah
+Nusa Tenggara Barat,2026-10-16,55650.0,rawit-merah
+Nusa Tenggara Timur,2026-10-16,74500.0,rawit-merah
+Kalimantan Barat,2026-10-16,146500.0,rawit-merah
+Kalimantan Selatan,2026-10-16,98350.0,rawit-merah
+Kalimantan Tengah,2026-10-16,122500.0,rawit-merah
+Kalimantan Timur,2026-10-16,101250.0,rawit-merah
+Kalimantan Utara,2026-10-16,152100.0,rawit-merah
+Gorontalo,2026-10-16,160000.0,rawit-merah
+Sulawesi Selatan,2026-10-16,96250.0,rawit-merah
+Sulawesi Tenggara,2026-10-16,145000.0,rawit-merah
+Sulawesi Tengah,2026-10-16,142500.0,rawit-merah
+Sulawesi Utara,2026-10-16,117500.0,rawit-merah
+Sulawesi Barat,2026-10-16,106650.0,rawit-merah
+Maluku,2026-10-16,172500.0,rawit-merah
+Maluku Utara,2026-10-16,155000.0,rawit-merah
+Papua,2026-10-16,145150.0,rawit-merah
+Papua Barat,2026-10-16,167500.0,rawit-merah
+Sumatera Utara,2026-10-19,60000.0,rawit-merah
+Riau,2026-10-19,86150.0,rawit-merah
+Kepulauan Riau,2026-10-19,89150.0,rawit-merah
+Jambi,2026-10-19,75750.0,rawit-merah
+Bengkulu,2026-10-19,82500.0,rawit-merah
+Sumatera Selatan,2026-10-19,82250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-19,98000.0,rawit-merah
+Lampung,2026-10-19,70250.0,rawit-merah
+Banten,2026-10-19,77000.0,rawit-merah
+Jawa Barat,2026-10-19,79300.0,rawit-merah
+DKI Jakarta,2026-10-19,83550.0,rawit-merah
+Jawa Tengah,2026-10-19,66500.0,rawit-merah
+DI Yogyakarta,2026-10-19,71250.0,rawit-merah
+Jawa Timur,2026-10-19,61350.0,rawit-merah
+Bali,2026-10-19,62250.0,rawit-merah
+Nusa Tenggara Barat,2026-10-19,52950.0,rawit-merah
+Nusa Tenggara Timur,2026-10-19,74900.0,rawit-merah
+Kalimantan Barat,2026-10-19,148150.0,rawit-merah
+Kalimantan Selatan,2026-10-19,100000.0,rawit-merah
+Kalimantan Tengah,2026-10-19,120000.0,rawit-merah
+Kalimantan Timur,2026-10-19,103350.0,rawit-merah
+Kalimantan Utara,2026-10-19,140850.0,rawit-merah
+Gorontalo,2026-10-19,148750.0,rawit-merah
+Sulawesi Selatan,2026-10-19,96750.0,rawit-merah
+Sulawesi Tenggara,2026-10-19,148750.0,rawit-merah
+Sulawesi Tengah,2026-10-19,150000.0,rawit-merah
+Sulawesi Utara,2026-10-19,136250.0,rawit-merah
+Sulawesi Barat,2026-10-19,105000.0,rawit-merah
+Maluku,2026-10-19,175000.0,rawit-merah
+Maluku Utara,2026-10-19,155000.0,rawit-merah
+Papua,2026-10-19,142500.0,rawit-merah
+Papua Barat,2026-10-19,182500.0,rawit-merah
+Sumatera Utara,2026-10-20,61400.0,rawit-merah
+Riau,2026-10-20,83850.0,rawit-merah
+Kepulauan Riau,2026-10-20,88350.0,rawit-merah
+Jambi,2026-10-20,78150.0,rawit-merah
+Bengkulu,2026-10-20,78750.0,rawit-merah
+Sumatera Selatan,2026-10-20,,rawit-merah
+Kepulauan Bangka Belitung,2026-10-20,98000.0,rawit-merah
+Lampung,2026-10-20,70650.0,rawit-merah
+Banten,2026-10-20,80000.0,rawit-merah
+Jawa Barat,2026-10-20,78100.0,rawit-merah
+DKI Jakarta,2026-10-20,83550.0,rawit-merah
+Jawa Tengah,2026-10-20,67650.0,rawit-merah
+DI Yogyakarta,2026-10-20,68750.0,rawit-merah
+Jawa Timur,2026-10-20,63000.0,rawit-merah
+Bali,2026-10-20,63050.0,rawit-merah
+Nusa Tenggara Barat,2026-10-20,52950.0,rawit-merah
+Nusa Tenggara Timur,2026-10-20,74900.0,rawit-merah
+Kalimantan Barat,2026-10-20,135850.0,rawit-merah
+Kalimantan Selatan,2026-10-20,100000.0,rawit-merah
+Kalimantan Tengah,2026-10-20,120000.0,rawit-merah
+Kalimantan Timur,2026-10-20,103350.0,rawit-merah
+Kalimantan Utara,2026-10-20,150850.0,rawit-merah
+Gorontalo,2026-10-20,146250.0,rawit-merah
+Sulawesi Selatan,2026-10-20,95250.0,rawit-merah
+Sulawesi Tenggara,2026-10-20,148750.0,rawit-merah
+Sulawesi Tengah,2026-10-20,150000.0,rawit-merah
+Sulawesi Utara,2026-10-20,181250.0,rawit-merah
+Sulawesi Barat,2026-10-20,105000.0,rawit-merah
+Maluku,2026-10-20,165000.0,rawit-merah
+Maluku Utara,2026-10-20,155000.0,rawit-merah
+Papua,2026-10-20,142000.0,rawit-merah
+Papua Barat,2026-10-20,180000.0,rawit-merah
+Sumatera Utara,2026-10-21,61400.0,rawit-merah
+Riau,2026-10-21,83850.0,rawit-merah
+Kepulauan Riau,2026-10-21,88350.0,rawit-merah
+Jambi,2026-10-21,85000.0,rawit-merah
+Bengkulu,2026-10-21,78750.0,rawit-merah
+Sumatera Selatan,2026-10-21,83400.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-21,96150.0,rawit-merah
+Lampung,2026-10-21,71900.0,rawit-merah
+Banten,2026-10-21,80650.0,rawit-merah
+Jawa Barat,2026-10-21,78100.0,rawit-merah
+DKI Jakarta,2026-10-21,80850.0,rawit-merah
+Jawa Tengah,2026-10-21,68950.0,rawit-merah
+DI Yogyakarta,2026-10-21,68750.0,rawit-merah
+Jawa Timur,2026-10-21,64100.0,rawit-merah
+Bali,2026-10-21,63900.0,rawit-merah
+Nusa Tenggara Barat,2026-10-21,55450.0,rawit-merah
+Nusa Tenggara Timur,2026-10-21,74900.0,rawit-merah
+Kalimantan Barat,2026-10-21,133350.0,rawit-merah
+Kalimantan Selatan,2026-10-21,99150.0,rawit-merah
+Kalimantan Tengah,2026-10-21,118150.0,rawit-merah
+Kalimantan Timur,2026-10-21,100000.0,rawit-merah
+Kalimantan Utara,2026-10-21,150850.0,rawit-merah
+Gorontalo,2026-10-21,151250.0,rawit-merah
+Sulawesi Selatan,2026-10-21,95000.0,rawit-merah
+Sulawesi Tenggara,2026-10-21,146250.0,rawit-merah
+Sulawesi Tengah,2026-10-21,145000.0,rawit-merah
+Sulawesi Utara,2026-10-21,148750.0,rawit-merah
+Sulawesi Barat,2026-10-21,103350.0,rawit-merah
+Maluku,2026-10-21,156250.0,rawit-merah
+Maluku Utara,2026-10-21,155000.0,rawit-merah
+Papua,2026-10-21,137000.0,rawit-merah
+Papua Barat,2026-10-21,180000.0,rawit-merah
+Sumatera Utara,2026-10-22,70000.0,rawit-merah
+Riau,2026-10-22,83400.0,rawit-merah
+Kepulauan Riau,2026-10-22,88350.0,rawit-merah
+Jambi,2026-10-22,86500.0,rawit-merah
+Bengkulu,2026-10-22,76250.0,rawit-merah
+Sumatera Selatan,2026-10-22,82400.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-22,94400.0,rawit-merah
+Lampung,2026-10-22,71900.0,rawit-merah
+Banten,2026-10-22,79650.0,rawit-merah
+Jawa Barat,2026-10-22,78100.0,rawit-merah
+DKI Jakarta,2026-10-22,80850.0,rawit-merah
+Jawa Tengah,2026-10-22,69800.0,rawit-merah
+DI Yogyakarta,2026-10-22,72750.0,rawit-merah
+Jawa Timur,2026-10-22,63700.0,rawit-merah
+Bali,2026-10-22,65800.0,rawit-merah
+Nusa Tenggara Barat,2026-10-22,56050.0,rawit-merah
+Nusa Tenggara Timur,2026-10-22,75750.0,rawit-merah
+Kalimantan Barat,2026-10-22,137500.0,rawit-merah
+Kalimantan Selatan,2026-10-22,99600.0,rawit-merah
+Kalimantan Tengah,2026-10-22,116250.0,rawit-merah
+Kalimantan Timur,2026-10-22,92500.0,rawit-merah
+Kalimantan Utara,2026-10-22,146650.0,rawit-merah
+Gorontalo,2026-10-22,153750.0,rawit-merah
+Sulawesi Selatan,2026-10-22,93250.0,rawit-merah
+Sulawesi Tenggara,2026-10-22,145000.0,rawit-merah
+Sulawesi Tengah,2026-10-22,150000.0,rawit-merah
+Sulawesi Utara,2026-10-22,145000.0,rawit-merah
+Sulawesi Barat,2026-10-22,103350.0,rawit-merah
+Maluku,2026-10-22,158750.0,rawit-merah
+Maluku Utara,2026-10-22,155000.0,rawit-merah
+Papua,2026-10-22,137250.0,rawit-merah
+Papua Barat,2026-10-22,172500.0,rawit-merah
+Sumatera Utara,2026-10-23,70000.0,rawit-merah
+Riau,2026-10-23,82800.0,rawit-merah
+Kepulauan Riau,2026-10-23,88350.0,rawit-merah
+Jambi,2026-10-23,84150.0,rawit-merah
+Bengkulu,2026-10-23,77500.0,rawit-merah
+Sumatera Selatan,2026-10-23,83250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-23,94400.0,rawit-merah
+Lampung,2026-10-23,72250.0,rawit-merah
+Banten,2026-10-23,79350.0,rawit-merah
+Jawa Barat,2026-10-23,79300.0,rawit-merah
+DKI Jakarta,2026-10-23,81650.0,rawit-merah
+Jawa Tengah,2026-10-23,69800.0,rawit-merah
+DI Yogyakarta,2026-10-23,70000.0,rawit-merah
+Jawa Timur,2026-10-23,63300.0,rawit-merah
+Bali,2026-10-23,65800.0,rawit-merah
+Nusa Tenggara Barat,2026-10-23,57950.0,rawit-merah
+Nusa Tenggara Timur,2026-10-23,74900.0,rawit-merah
+Kalimantan Barat,2026-10-23,135400.0,rawit-merah
+Kalimantan Selatan,2026-10-23,92900.0,rawit-merah
+Kalimantan Tengah,2026-10-23,117500.0,rawit-merah
+Kalimantan Timur,2026-10-23,95250.0,rawit-merah
+Kalimantan Utara,2026-10-23,144150.0,rawit-merah
+Gorontalo,2026-10-23,155000.0,rawit-merah
+Sulawesi Selatan,2026-10-23,93250.0,rawit-merah
+Sulawesi Tenggara,2026-10-23,147500.0,rawit-merah
+Sulawesi Tengah,2026-10-23,152500.0,rawit-merah
+Sulawesi Utara,2026-10-23,147500.0,rawit-merah
+Sulawesi Barat,2026-10-23,103350.0,rawit-merah
+Maluku,2026-10-23,155000.0,rawit-merah
+Maluku Utara,2026-10-23,155000.0,rawit-merah
+Papua,2026-10-23,137750.0,rawit-merah
+Papua Barat,2026-10-23,167500.0,rawit-merah
+Sumatera Utara,2026-10-26,73400.0,rawit-merah
+Riau,2026-10-26,83200.0,rawit-merah
+Kepulauan Riau,2026-10-26,,rawit-merah
+Jambi,2026-10-26,82250.0,rawit-merah
+Bengkulu,2026-10-26,81750.0,rawit-merah
+Sumatera Selatan,2026-10-26,78150.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-26,104400.0,rawit-merah
+Lampung,2026-10-26,69150.0,rawit-merah
+Banten,2026-10-26,76000.0,rawit-merah
+Jawa Barat,2026-10-26,76500.0,rawit-merah
+DKI Jakarta,2026-10-26,78350.0,rawit-merah
+Jawa Tengah,2026-10-26,66150.0,rawit-merah
+DI Yogyakarta,2026-10-26,67500.0,rawit-merah
+Jawa Timur,2026-10-26,57500.0,rawit-merah
+Bali,2026-10-26,61450.0,rawit-merah
+Nusa Tenggara Barat,2026-10-26,56500.0,rawit-merah
+Nusa Tenggara Timur,2026-10-26,74900.0,rawit-merah
+Kalimantan Barat,2026-10-26,133350.0,rawit-merah
+Kalimantan Selatan,2026-10-26,92900.0,rawit-merah
+Kalimantan Tengah,2026-10-26,117500.0,rawit-merah
+Kalimantan Timur,2026-10-26,95850.0,rawit-merah
+Kalimantan Utara,2026-10-26,141650.0,rawit-merah
+Gorontalo,2026-10-26,,rawit-merah
+Sulawesi Selatan,2026-10-26,94500.0,rawit-merah
+Sulawesi Tenggara,2026-10-26,146250.0,rawit-merah
+Sulawesi Tengah,2026-10-26,155000.0,rawit-merah
+Sulawesi Utara,2026-10-26,131250.0,rawit-merah
+Sulawesi Barat,2026-10-26,103350.0,rawit-merah
+Maluku,2026-10-26,153750.0,rawit-merah
+Maluku Utara,2026-10-26,155000.0,rawit-merah
+Papua,2026-10-26,145900.0,rawit-merah
+Papua Barat,2026-10-26,162500.0,rawit-merah
+Sumatera Utara,2026-10-27,66400.0,rawit-merah
+Riau,2026-10-27,82150.0,rawit-merah
+Kepulauan Riau,2026-10-27,83350.0,rawit-merah
+Jambi,2026-10-27,77750.0,rawit-merah
+Bengkulu,2026-10-27,80500.0,rawit-merah
+Sumatera Selatan,2026-10-27,79250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-27,104150.0,rawit-merah
+Lampung,2026-10-27,70150.0,rawit-merah
+Banten,2026-10-27,75350.0,rawit-merah
+Jawa Barat,2026-10-27,76200.0,rawit-merah
+DKI Jakarta,2026-10-27,78350.0,rawit-merah
+Jawa Tengah,2026-10-27,64550.0,rawit-merah
+DI Yogyakarta,2026-10-27,65000.0,rawit-merah
+Jawa Timur,2026-10-27,56400.0,rawit-merah
+Bali,2026-10-27,60900.0,rawit-merah
+Nusa Tenggara Barat,2026-10-27,54650.0,rawit-merah
+Nusa Tenggara Timur,2026-10-27,74900.0,rawit-merah
+Kalimantan Barat,2026-10-27,129600.0,rawit-merah
+Kalimantan Selatan,2026-10-27,91250.0,rawit-merah
+Kalimantan Tengah,2026-10-27,113750.0,rawit-merah
+Kalimantan Timur,2026-10-27,95850.0,rawit-merah
+Kalimantan Utara,2026-10-27,138350.0,rawit-merah
+Gorontalo,2026-10-27,161250.0,rawit-merah
+Sulawesi Selatan,2026-10-27,94000.0,rawit-merah
+Sulawesi Tenggara,2026-10-27,146250.0,rawit-merah
+Sulawesi Tengah,2026-10-27,152500.0,rawit-merah
+Sulawesi Utara,2026-10-27,127500.0,rawit-merah
+Sulawesi Barat,2026-10-27,103350.0,rawit-merah
+Maluku,2026-10-27,151250.0,rawit-merah
+Maluku Utara,2026-10-27,155000.0,rawit-merah
+Papua,2026-10-27,148900.0,rawit-merah
+Papua Barat,2026-10-27,152500.0,rawit-merah
+Sumatera Utara,2026-10-28,64000.0,rawit-merah
+Riau,2026-10-28,81550.0,rawit-merah
+Kepulauan Riau,2026-10-28,,rawit-merah
+Jambi,2026-10-28,74500.0,rawit-merah
+Bengkulu,2026-10-28,76250.0,rawit-merah
+Sumatera Selatan,2026-10-28,76900.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-28,104150.0,rawit-merah
+Lampung,2026-10-28,69500.0,rawit-merah
+Banten,2026-10-28,74150.0,rawit-merah
+Jawa Barat,2026-10-28,75250.0,rawit-merah
+DKI Jakarta,2026-10-28,76650.0,rawit-merah
+Jawa Tengah,2026-10-28,62950.0,rawit-merah
+DI Yogyakarta,2026-10-28,65000.0,rawit-merah
+Jawa Timur,2026-10-28,55250.0,rawit-merah
+Bali,2026-10-28,59550.0,rawit-merah
+Nusa Tenggara Barat,2026-10-28,52250.0,rawit-merah
+Nusa Tenggara Timur,2026-10-28,74100.0,rawit-merah
+Kalimantan Barat,2026-10-28,129150.0,rawit-merah
+Kalimantan Selatan,2026-10-28,90850.0,rawit-merah
+Kalimantan Tengah,2026-10-28,113750.0,rawit-merah
+Kalimantan Timur,2026-10-28,96250.0,rawit-merah
+Kalimantan Utara,2026-10-28,139150.0,rawit-merah
+Gorontalo,2026-10-28,158750.0,rawit-merah
+Sulawesi Selatan,2026-10-28,93500.0,rawit-merah
+Sulawesi Tenggara,2026-10-28,146250.0,rawit-merah
+Sulawesi Tengah,2026-10-28,152500.0,rawit-merah
+Sulawesi Utara,2026-10-28,119500.0,rawit-merah
+Sulawesi Barat,2026-10-28,103350.0,rawit-merah
+Maluku,2026-10-28,151250.0,rawit-merah
+Maluku Utara,2026-10-28,155000.0,rawit-merah
+Papua,2026-10-28,148150.0,rawit-merah
+Papua Barat,2026-10-28,141250.0,rawit-merah
+Sumatera Utara,2026-10-29,64000.0,rawit-merah
+Riau,2026-10-29,81750.0,rawit-merah
+Kepulauan Riau,2026-10-29,,rawit-merah
+Jambi,2026-10-29,72650.0,rawit-merah
+Bengkulu,2026-10-29,75000.0,rawit-merah
+Sumatera Selatan,2026-10-29,77000.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-29,99150.0,rawit-merah
+Lampung,2026-10-29,67900.0,rawit-merah
+Banten,2026-10-29,74150.0,rawit-merah
+Jawa Barat,2026-10-29,73350.0,rawit-merah
+DKI Jakarta,2026-10-29,75000.0,rawit-merah
+Jawa Tengah,2026-10-29,61300.0,rawit-merah
+DI Yogyakarta,2026-10-29,65000.0,rawit-merah
+Jawa Timur,2026-10-29,53500.0,rawit-merah
+Bali,2026-10-29,58550.0,rawit-merah
+Nusa Tenggara Barat,2026-10-29,51650.0,rawit-merah
+Nusa Tenggara Timur,2026-10-29,70750.0,rawit-merah
+Kalimantan Barat,2026-10-29,129150.0,rawit-merah
+Kalimantan Selatan,2026-10-29,87500.0,rawit-merah
+Kalimantan Tengah,2026-10-29,109400.0,rawit-merah
+Kalimantan Timur,2026-10-29,94600.0,rawit-merah
+Kalimantan Utara,2026-10-29,140850.0,rawit-merah
+Gorontalo,2026-10-29,151250.0,rawit-merah
+Sulawesi Selatan,2026-10-29,91250.0,rawit-merah
+Sulawesi Tenggara,2026-10-29,146250.0,rawit-merah
+Sulawesi Tengah,2026-10-29,147500.0,rawit-merah
+Sulawesi Utara,2026-10-29,127500.0,rawit-merah
+Sulawesi Barat,2026-10-29,103350.0,rawit-merah
+Maluku,2026-10-29,155000.0,rawit-merah
+Maluku Utara,2026-10-29,155000.0,rawit-merah
+Papua,2026-10-29,145000.0,rawit-merah
+Papua Barat,2026-10-29,135000.0,rawit-merah
+Sumatera Utara,2026-10-30,61250.0,rawit-merah
+Riau,2026-10-30,78700.0,rawit-merah
+Kepulauan Riau,2026-10-30,83350.0,rawit-merah
+Jambi,2026-10-30,73000.0,rawit-merah
+Bengkulu,2026-10-30,77500.0,rawit-merah
+Sumatera Selatan,2026-10-30,74500.0,rawit-merah
+Kepulauan Bangka Belitung,2026-10-30,98500.0,rawit-merah
+Lampung,2026-10-30,67900.0,rawit-merah
+Banten,2026-10-30,71150.0,rawit-merah
+Jawa Barat,2026-10-30,71950.0,rawit-merah
+DKI Jakarta,2026-10-30,75000.0,rawit-merah
+Jawa Tengah,2026-10-30,59000.0,rawit-merah
+DI Yogyakarta,2026-10-30,63750.0,rawit-merah
+Jawa Timur,2026-10-30,50900.0,rawit-merah
+Bali,2026-10-30,57500.0,rawit-merah
+Nusa Tenggara Barat,2026-10-30,48950.0,rawit-merah
+Nusa Tenggara Timur,2026-10-30,69900.0,rawit-merah
+Kalimantan Barat,2026-10-30,121650.0,rawit-merah
+Kalimantan Selatan,2026-10-30,88350.0,rawit-merah
+Kalimantan Tengah,2026-10-30,108150.0,rawit-merah
+Kalimantan Timur,2026-10-30,92500.0,rawit-merah
+Kalimantan Utara,2026-10-30,140850.0,rawit-merah
+Gorontalo,2026-10-30,141900.0,rawit-merah
+Sulawesi Selatan,2026-10-30,85000.0,rawit-merah
+Sulawesi Tenggara,2026-10-30,140000.0,rawit-merah
+Sulawesi Tengah,2026-10-30,145000.0,rawit-merah
+Sulawesi Utara,2026-10-30,136900.0,rawit-merah
+Sulawesi Barat,2026-10-30,103350.0,rawit-merah
+Maluku,2026-10-30,153750.0,rawit-merah
+Maluku Utara,2026-10-30,155000.0,rawit-merah
+Papua,2026-10-30,147500.0,rawit-merah
+Papua Barat,2026-10-30,135000.0,rawit-merah
+Sumatera Utara,2026-11-02,60150.0,rawit-merah
+Riau,2026-11-02,80350.0,rawit-merah
+Kepulauan Riau,2026-11-02,,rawit-merah
+Jambi,2026-11-02,73400.0,rawit-merah
+Bengkulu,2026-11-02,80000.0,rawit-merah
+Sumatera Selatan,2026-11-02,79650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-02,89900.0,rawit-merah
+Lampung,2026-11-02,67500.0,rawit-merah
+Banten,2026-11-02,73650.0,rawit-merah
+Jawa Barat,2026-11-02,71350.0,rawit-merah
+DKI Jakarta,2026-11-02,70650.0,rawit-merah
+Jawa Tengah,2026-11-02,61000.0,rawit-merah
+DI Yogyakarta,2026-11-02,65000.0,rawit-merah
+Jawa Timur,2026-11-02,52450.0,rawit-merah
+Bali,2026-11-02,56000.0,rawit-merah
+Nusa Tenggara Barat,2026-11-02,46800.0,rawit-merah
+Nusa Tenggara Timur,2026-11-02,68250.0,rawit-merah
+Kalimantan Barat,2026-11-02,117900.0,rawit-merah
+Kalimantan Selatan,2026-11-02,91650.0,rawit-merah
+Kalimantan Tengah,2026-11-02,110000.0,rawit-merah
+Kalimantan Timur,2026-11-02,87500.0,rawit-merah
+Kalimantan Utara,2026-11-02,132500.0,rawit-merah
+Gorontalo,2026-11-02,138750.0,rawit-merah
+Sulawesi Selatan,2026-11-02,77750.0,rawit-merah
+Sulawesi Tenggara,2026-11-02,142500.0,rawit-merah
+Sulawesi Tengah,2026-11-02,138750.0,rawit-merah
+Sulawesi Utara,2026-11-02,133150.0,rawit-merah
+Sulawesi Barat,2026-11-02,92500.0,rawit-merah
+Maluku,2026-11-02,145000.0,rawit-merah
+Maluku Utara,2026-11-02,155000.0,rawit-merah
+Papua,2026-11-02,144400.0,rawit-merah
+Papua Barat,2026-11-02,100000.0,rawit-merah
+Sumatera Utara,2026-11-03,60150.0,rawit-merah
+Riau,2026-11-03,80350.0,rawit-merah
+Kepulauan Riau,2026-11-03,87150.0,rawit-merah
+Jambi,2026-11-03,74150.0,rawit-merah
+Bengkulu,2026-11-03,80000.0,rawit-merah
+Sumatera Selatan,2026-11-03,84000.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-03,89900.0,rawit-merah
+Lampung,2026-11-03,67900.0,rawit-merah
+Banten,2026-11-03,74350.0,rawit-merah
+Jawa Barat,2026-11-03,71950.0,rawit-merah
+DKI Jakarta,2026-11-03,71450.0,rawit-merah
+Jawa Tengah,2026-11-03,60900.0,rawit-merah
+DI Yogyakarta,2026-11-03,65000.0,rawit-merah
+Jawa Timur,2026-11-03,55050.0,rawit-merah
+Bali,2026-11-03,56000.0,rawit-merah
+Nusa Tenggara Barat,2026-11-03,46800.0,rawit-merah
+Nusa Tenggara Timur,2026-11-03,69100.0,rawit-merah
+Kalimantan Barat,2026-11-03,111650.0,rawit-merah
+Kalimantan Selatan,2026-11-03,91650.0,rawit-merah
+Kalimantan Tengah,2026-11-03,106250.0,rawit-merah
+Kalimantan Timur,2026-11-03,83350.0,rawit-merah
+Kalimantan Utara,2026-11-03,128350.0,rawit-merah
+Gorontalo,2026-11-03,136250.0,rawit-merah
+Sulawesi Selatan,2026-11-03,77750.0,rawit-merah
+Sulawesi Tenggara,2026-11-03,143750.0,rawit-merah
+Sulawesi Tengah,2026-11-03,136250.0,rawit-merah
+Sulawesi Utara,2026-11-03,130000.0,rawit-merah
+Sulawesi Barat,2026-11-03,90850.0,rawit-merah
+Maluku,2026-11-03,140000.0,rawit-merah
+Maluku Utara,2026-11-03,225000.0,rawit-merah
+Papua,2026-11-03,144400.0,rawit-merah
+Papua Barat,2026-11-03,97500.0,rawit-merah
+Sumatera Utara,2026-11-04,68400.0,rawit-merah
+Riau,2026-11-04,80350.0,rawit-merah
+Kepulauan Riau,2026-11-04,,rawit-merah
+Jambi,2026-11-04,77000.0,rawit-merah
+Bengkulu,2026-11-04,80000.0,rawit-merah
+Sumatera Selatan,2026-11-04,83650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-04,90000.0,rawit-merah
+Lampung,2026-11-04,67900.0,rawit-merah
+Banten,2026-11-04,76000.0,rawit-merah
+Jawa Barat,2026-11-04,73700.0,rawit-merah
+DKI Jakarta,2026-11-04,73150.0,rawit-merah
+Jawa Tengah,2026-11-04,61200.0,rawit-merah
+DI Yogyakarta,2026-11-04,66250.0,rawit-merah
+Jawa Timur,2026-11-04,55700.0,rawit-merah
+Bali,2026-11-04,55400.0,rawit-merah
+Nusa Tenggara Barat,2026-11-04,49700.0,rawit-merah
+Nusa Tenggara Timur,2026-11-04,69100.0,rawit-merah
+Kalimantan Barat,2026-11-04,109150.0,rawit-merah
+Kalimantan Selatan,2026-11-04,87500.0,rawit-merah
+Kalimantan Tengah,2026-11-04,107500.0,rawit-merah
+Kalimantan Timur,2026-11-04,90000.0,rawit-merah
+Kalimantan Utara,2026-11-04,121250.0,rawit-merah
+Gorontalo,2026-11-04,135000.0,rawit-merah
+Sulawesi Selatan,2026-11-04,77750.0,rawit-merah
+Sulawesi Tenggara,2026-11-04,143750.0,rawit-merah
+Sulawesi Tengah,2026-11-04,133750.0,rawit-merah
+Sulawesi Utara,2026-11-04,128750.0,rawit-merah
+Sulawesi Barat,2026-11-04,90850.0,rawit-merah
+Maluku,2026-11-04,142500.0,rawit-merah
+Maluku Utara,2026-11-04,225000.0,rawit-merah
+Papua,2026-11-04,140650.0,rawit-merah
+Papua Barat,2026-11-04,130000.0,rawit-merah
+Sumatera Utara,2026-11-05,65400.0,rawit-merah
+Riau,2026-11-05,80350.0,rawit-merah
+Kepulauan Riau,2026-11-05,85000.0,rawit-merah
+Jambi,2026-11-05,80400.0,rawit-merah
+Bengkulu,2026-11-05,80000.0,rawit-merah
+Sumatera Selatan,2026-11-05,83650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-05,83750.0,rawit-merah
+Lampung,2026-11-05,68500.0,rawit-merah
+Banten,2026-11-05,76350.0,rawit-merah
+Jawa Barat,2026-11-05,73950.0,rawit-merah
+DKI Jakarta,2026-11-05,74800.0,rawit-merah
+Jawa Tengah,2026-11-05,62250.0,rawit-merah
+DI Yogyakarta,2026-11-05,66750.0,rawit-merah
+Jawa Timur,2026-11-05,55600.0,rawit-merah
+Bali,2026-11-05,56700.0,rawit-merah
+Nusa Tenggara Barat,2026-11-05,49200.0,rawit-merah
+Nusa Tenggara Timur,2026-11-05,67000.0,rawit-merah
+Kalimantan Barat,2026-11-05,108350.0,rawit-merah
+Kalimantan Selatan,2026-11-05,87500.0,rawit-merah
+Kalimantan Tengah,2026-11-05,106250.0,rawit-merah
+Kalimantan Timur,2026-11-05,92500.0,rawit-merah
+Kalimantan Utara,2026-11-05,118750.0,rawit-merah
+Gorontalo,2026-11-05,140000.0,rawit-merah
+Sulawesi Selatan,2026-11-05,78750.0,rawit-merah
+Sulawesi Tenggara,2026-11-05,143750.0,rawit-merah
+Sulawesi Tengah,2026-11-05,133750.0,rawit-merah
+Sulawesi Utara,2026-11-05,142500.0,rawit-merah
+Sulawesi Barat,2026-11-05,90400.0,rawit-merah
+Maluku,2026-11-05,140650.0,rawit-merah
+Maluku Utara,2026-11-05,225000.0,rawit-merah
+Papua,2026-11-05,146650.0,rawit-merah
+Papua Barat,2026-11-05,120000.0,rawit-merah
+Sumatera Utara,2026-11-06,65400.0,rawit-merah
+Riau,2026-11-06,79700.0,rawit-merah
+Kepulauan Riau,2026-11-06,,rawit-merah
+Jambi,2026-11-06,81900.0,rawit-merah
+Bengkulu,2026-11-06,81250.0,rawit-merah
+Sumatera Selatan,2026-11-06,83650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-06,83150.0,rawit-merah
+Lampung,2026-11-06,70000.0,rawit-merah
+Banten,2026-11-06,73850.0,rawit-merah
+Jawa Barat,2026-11-06,74300.0,rawit-merah
+DKI Jakarta,2026-11-06,74800.0,rawit-merah
+Jawa Tengah,2026-11-06,62500.0,rawit-merah
+DI Yogyakarta,2026-11-06,66750.0,rawit-merah
+Jawa Timur,2026-11-06,56300.0,rawit-merah
+Bali,2026-11-06,57150.0,rawit-merah
+Nusa Tenggara Barat,2026-11-06,51450.0,rawit-merah
+Nusa Tenggara Timur,2026-11-06,67000.0,rawit-merah
+Kalimantan Barat,2026-11-06,110850.0,rawit-merah
+Kalimantan Selatan,2026-11-06,85850.0,rawit-merah
+Kalimantan Tengah,2026-11-06,103750.0,rawit-merah
+Kalimantan Timur,2026-11-06,85400.0,rawit-merah
+Kalimantan Utara,2026-11-06,118750.0,rawit-merah
+Gorontalo,2026-11-06,145650.0,rawit-merah
+Sulawesi Selatan,2026-11-06,78250.0,rawit-merah
+Sulawesi Tenggara,2026-11-06,143750.0,rawit-merah
+Sulawesi Tengah,2026-11-06,133750.0,rawit-merah
+Sulawesi Utara,2026-11-06,138750.0,rawit-merah
+Sulawesi Barat,2026-11-06,90400.0,rawit-merah
+Maluku,2026-11-06,139400.0,rawit-merah
+Maluku Utara,2026-11-06,225000.0,rawit-merah
+Papua,2026-11-06,149000.0,rawit-merah
+Papua Barat,2026-11-06,120000.0,rawit-merah
+Sumatera Utara,2026-11-09,60900.0,rawit-merah
+Riau,2026-11-09,80000.0,rawit-merah
+Kepulauan Riau,2026-11-09,85000.0,rawit-merah
+Jambi,2026-11-09,76250.0,rawit-merah
+Bengkulu,2026-11-09,81250.0,rawit-merah
+Sumatera Selatan,2026-11-09,85650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-09,89250.0,rawit-merah
+Lampung,2026-11-09,68150.0,rawit-merah
+Banten,2026-11-09,72850.0,rawit-merah
+Jawa Barat,2026-11-09,74600.0,rawit-merah
+DKI Jakarta,2026-11-09,83350.0,rawit-merah
+Jawa Tengah,2026-11-09,65400.0,rawit-merah
+DI Yogyakarta,2026-11-09,66250.0,rawit-merah
+Jawa Timur,2026-11-09,63300.0,rawit-merah
+Bali,2026-11-09,62650.0,rawit-merah
+Nusa Tenggara Barat,2026-11-09,53750.0,rawit-merah
+Nusa Tenggara Timur,2026-11-09,67000.0,rawit-merah
+Kalimantan Barat,2026-11-09,109150.0,rawit-merah
+Kalimantan Selatan,2026-11-09,87100.0,rawit-merah
+Kalimantan Tengah,2026-11-09,104400.0,rawit-merah
+Kalimantan Timur,2026-11-09,88750.0,rawit-merah
+Kalimantan Utara,2026-11-09,116250.0,rawit-merah
+Gorontalo,2026-11-09,153750.0,rawit-merah
+Sulawesi Selatan,2026-11-09,90000.0,rawit-merah
+Sulawesi Tenggara,2026-11-09,143750.0,rawit-merah
+Sulawesi Tengah,2026-11-09,141900.0,rawit-merah
+Sulawesi Utara,2026-11-09,133150.0,rawit-merah
+Sulawesi Barat,2026-11-09,93350.0,rawit-merah
+Maluku,2026-11-09,128750.0,rawit-merah
+Maluku Utara,2026-11-09,200000.0,rawit-merah
+Papua,2026-11-09,154900.0,rawit-merah
+Papua Barat,2026-11-09,122500.0,rawit-merah
+Sumatera Utara,2026-11-10,59650.0,rawit-merah
+Riau,2026-11-10,79600.0,rawit-merah
+Kepulauan Riau,2026-11-10,,rawit-merah
+Jambi,2026-11-10,75000.0,rawit-merah
+Bengkulu,2026-11-10,80000.0,rawit-merah
+Sumatera Selatan,2026-11-10,84750.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-10,89250.0,rawit-merah
+Lampung,2026-11-10,67900.0,rawit-merah
+Banten,2026-11-10,72850.0,rawit-merah
+Jawa Barat,2026-11-10,75300.0,rawit-merah
+DKI Jakarta,2026-11-10,83350.0,rawit-merah
+Jawa Tengah,2026-11-10,65350.0,rawit-merah
+DI Yogyakarta,2026-11-10,66250.0,rawit-merah
+Jawa Timur,2026-11-10,62750.0,rawit-merah
+Bali,2026-11-10,61900.0,rawit-merah
+Nusa Tenggara Barat,2026-11-10,54400.0,rawit-merah
+Nusa Tenggara Timur,2026-11-10,67850.0,rawit-merah
+Kalimantan Barat,2026-11-10,108750.0,rawit-merah
+Kalimantan Selatan,2026-11-10,87100.0,rawit-merah
+Kalimantan Tengah,2026-11-10,104400.0,rawit-merah
+Kalimantan Timur,2026-11-10,89600.0,rawit-merah
+Kalimantan Utara,2026-11-10,116650.0,rawit-merah
+Gorontalo,2026-11-10,144400.0,rawit-merah
+Sulawesi Selatan,2026-11-10,90000.0,rawit-merah
+Sulawesi Tenggara,2026-11-10,138750.0,rawit-merah
+Sulawesi Tengah,2026-11-10,139400.0,rawit-merah
+Sulawesi Utara,2026-11-10,133150.0,rawit-merah
+Sulawesi Barat,2026-11-10,93350.0,rawit-merah
+Maluku,2026-11-10,128750.0,rawit-merah
+Maluku Utara,2026-11-10,200000.0,rawit-merah
+Papua,2026-11-10,159150.0,rawit-merah
+Papua Barat,2026-11-10,130000.0,rawit-merah
+Sumatera Utara,2026-11-11,53400.0,rawit-merah
+Riau,2026-11-11,79600.0,rawit-merah
+Kepulauan Riau,2026-11-11,87850.0,rawit-merah
+Jambi,2026-11-11,74400.0,rawit-merah
+Bengkulu,2026-11-11,80000.0,rawit-merah
+Sumatera Selatan,2026-11-11,84750.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-11,88000.0,rawit-merah
+Lampung,2026-11-11,67650.0,rawit-merah
+Banten,2026-11-11,72850.0,rawit-merah
+Jawa Barat,2026-11-11,74800.0,rawit-merah
+DKI Jakarta,2026-11-11,78350.0,rawit-merah
+Jawa Tengah,2026-11-11,64900.0,rawit-merah
+DI Yogyakarta,2026-11-11,66250.0,rawit-merah
+Jawa Timur,2026-11-11,61400.0,rawit-merah
+Bali,2026-11-11,62250.0,rawit-merah
+Nusa Tenggara Barat,2026-11-11,54400.0,rawit-merah
+Nusa Tenggara Timur,2026-11-11,66150.0,rawit-merah
+Kalimantan Barat,2026-11-11,103150.0,rawit-merah
+Kalimantan Selatan,2026-11-11,86250.0,rawit-merah
+Kalimantan Tengah,2026-11-11,103150.0,rawit-merah
+Kalimantan Timur,2026-11-11,91400.0,rawit-merah
+Kalimantan Utara,2026-11-11,113350.0,rawit-merah
+Gorontalo,2026-11-11,145000.0,rawit-merah
+Sulawesi Selatan,2026-11-11,88500.0,rawit-merah
+Sulawesi Tenggara,2026-11-11,137500.0,rawit-merah
+Sulawesi Tengah,2026-11-11,138750.0,rawit-merah
+Sulawesi Utara,2026-11-11,129400.0,rawit-merah
+Sulawesi Barat,2026-11-11,93350.0,rawit-merah
+Maluku,2026-11-11,137500.0,rawit-merah
+Maluku Utara,2026-11-11,200000.0,rawit-merah
+Papua,2026-11-11,158750.0,rawit-merah
+Papua Barat,2026-11-11,140000.0,rawit-merah
+Sumatera Utara,2026-11-12,53400.0,rawit-merah
+Riau,2026-11-12,78950.0,rawit-merah
+Kepulauan Riau,2026-11-12,87850.0,rawit-merah
+Jambi,2026-11-12,75150.0,rawit-merah
+Bengkulu,2026-11-12,77500.0,rawit-merah
+Sumatera Selatan,2026-11-12,79750.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-12,86500.0,rawit-merah
+Lampung,2026-11-12,66400.0,rawit-merah
+Banten,2026-11-12,72850.0,rawit-merah
+Jawa Barat,2026-11-12,74800.0,rawit-merah
+DKI Jakarta,2026-11-12,78350.0,rawit-merah
+Jawa Tengah,2026-11-12,65350.0,rawit-merah
+DI Yogyakarta,2026-11-12,66250.0,rawit-merah
+Jawa Timur,2026-11-12,61450.0,rawit-merah
+Bali,2026-11-12,62050.0,rawit-merah
+Nusa Tenggara Barat,2026-11-12,55000.0,rawit-merah
+Nusa Tenggara Timur,2026-11-12,64150.0,rawit-merah
+Kalimantan Barat,2026-11-12,106500.0,rawit-merah
+Kalimantan Selatan,2026-11-12,96250.0,rawit-merah
+Kalimantan Tengah,2026-11-12,106250.0,rawit-merah
+Kalimantan Timur,2026-11-12,90600.0,rawit-merah
+Kalimantan Utara,2026-11-12,113750.0,rawit-merah
+Gorontalo,2026-11-12,141900.0,rawit-merah
+Sulawesi Selatan,2026-11-12,88250.0,rawit-merah
+Sulawesi Tenggara,2026-11-12,138750.0,rawit-merah
+Sulawesi Tengah,2026-11-12,138750.0,rawit-merah
+Sulawesi Utara,2026-11-12,126900.0,rawit-merah
+Sulawesi Barat,2026-11-12,93350.0,rawit-merah
+Maluku,2026-11-12,147500.0,rawit-merah
+Maluku Utara,2026-11-12,190000.0,rawit-merah
+Papua,2026-11-12,157750.0,rawit-merah
+Papua Barat,2026-11-12,143750.0,rawit-merah
+Sumatera Utara,2026-11-13,53400.0,rawit-merah
+Riau,2026-11-13,79600.0,rawit-merah
+Kepulauan Riau,2026-11-13,87850.0,rawit-merah
+Jambi,2026-11-13,75500.0,rawit-merah
+Bengkulu,2026-11-13,77500.0,rawit-merah
+Sumatera Selatan,2026-11-13,82250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-13,87150.0,rawit-merah
+Lampung,2026-11-13,66000.0,rawit-merah
+Banten,2026-11-13,72150.0,rawit-merah
+Jawa Barat,2026-11-13,73800.0,rawit-merah
+DKI Jakarta,2026-11-13,78350.0,rawit-merah
+Jawa Tengah,2026-11-13,64550.0,rawit-merah
+DI Yogyakarta,2026-11-13,66250.0,rawit-merah
+Jawa Timur,2026-11-13,61800.0,rawit-merah
+Bali,2026-11-13,61450.0,rawit-merah
+Nusa Tenggara Barat,2026-11-13,54700.0,rawit-merah
+Nusa Tenggara Timur,2026-11-13,64150.0,rawit-merah
+Kalimantan Barat,2026-11-13,104850.0,rawit-merah
+Kalimantan Selatan,2026-11-13,97100.0,rawit-merah
+Kalimantan Tengah,2026-11-13,106250.0,rawit-merah
+Kalimantan Timur,2026-11-13,91400.0,rawit-merah
+Kalimantan Utara,2026-11-13,114150.0,rawit-merah
+Gorontalo,2026-11-13,141250.0,rawit-merah
+Sulawesi Selatan,2026-11-13,84250.0,rawit-merah
+Sulawesi Tenggara,2026-11-13,138750.0,rawit-merah
+Sulawesi Tengah,2026-11-13,145000.0,rawit-merah
+Sulawesi Utara,2026-11-13,132500.0,rawit-merah
+Sulawesi Barat,2026-11-13,93350.0,rawit-merah
+Maluku,2026-11-13,142500.0,rawit-merah
+Maluku Utara,2026-11-13,200000.0,rawit-merah
+Papua,2026-11-13,157150.0,rawit-merah
+Papua Barat,2026-11-13,133750.0,rawit-merah
+Sumatera Utara,2026-11-16,53400.0,rawit-merah
+Riau,2026-11-16,76050.0,rawit-merah
+Kepulauan Riau,2026-11-16,84150.0,rawit-merah
+Jambi,2026-11-16,81750.0,rawit-merah
+Bengkulu,2026-11-16,77500.0,rawit-merah
+Sumatera Selatan,2026-11-16,82250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-16,89000.0,rawit-merah
+Lampung,2026-11-16,66250.0,rawit-merah
+Banten,2026-11-16,74650.0,rawit-merah
+Jawa Barat,2026-11-16,74650.0,rawit-merah
+DKI Jakarta,2026-11-16,78350.0,rawit-merah
+Jawa Tengah,2026-11-16,67000.0,rawit-merah
+DI Yogyakarta,2026-11-16,66250.0,rawit-merah
+Jawa Timur,2026-11-16,64050.0,rawit-merah
+Bali,2026-11-16,64950.0,rawit-merah
+Nusa Tenggara Barat,2026-11-16,55250.0,rawit-merah
+Nusa Tenggara Timur,2026-11-16,63350.0,rawit-merah
+Kalimantan Barat,2026-11-16,104850.0,rawit-merah
+Kalimantan Selatan,2026-11-16,103350.0,rawit-merah
+Kalimantan Tengah,2026-11-16,106250.0,rawit-merah
+Kalimantan Timur,2026-11-16,90150.0,rawit-merah
+Kalimantan Utara,2026-11-16,110400.0,rawit-merah
+Gorontalo,2026-11-16,144400.0,rawit-merah
+Sulawesi Selatan,2026-11-16,87500.0,rawit-merah
+Sulawesi Tenggara,2026-11-16,140000.0,rawit-merah
+Sulawesi Tengah,2026-11-16,148750.0,rawit-merah
+Sulawesi Utara,2026-11-16,138750.0,rawit-merah
+Sulawesi Barat,2026-11-16,90850.0,rawit-merah
+Maluku,2026-11-16,140000.0,rawit-merah
+Maluku Utara,2026-11-16,200000.0,rawit-merah
+Papua,2026-11-16,153500.0,rawit-merah
+Papua Barat,2026-11-16,120000.0,rawit-merah
+Sumatera Utara,2026-11-17,53400.0,rawit-merah
+Riau,2026-11-17,77300.0,rawit-merah
+Kepulauan Riau,2026-11-17,84150.0,rawit-merah
+Jambi,2026-11-17,81750.0,rawit-merah
+Bengkulu,2026-11-17,77500.0,rawit-merah
+Sumatera Selatan,2026-11-17,82250.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-17,89000.0,rawit-merah
+Lampung,2026-11-17,66250.0,rawit-merah
+Banten,2026-11-17,77650.0,rawit-merah
+Jawa Barat,2026-11-17,75250.0,rawit-merah
+DKI Jakarta,2026-11-17,78350.0,rawit-merah
+Jawa Tengah,2026-11-17,67000.0,rawit-merah
+DI Yogyakarta,2026-11-17,67000.0,rawit-merah
+Jawa Timur,2026-11-17,65050.0,rawit-merah
+Bali,2026-11-17,65300.0,rawit-merah
+Nusa Tenggara Barat,2026-11-17,55150.0,rawit-merah
+Nusa Tenggara Timur,2026-11-17,62500.0,rawit-merah
+Kalimantan Barat,2026-11-17,102750.0,rawit-merah
+Kalimantan Selatan,2026-11-17,103350.0,rawit-merah
+Kalimantan Tengah,2026-11-17,105000.0,rawit-merah
+Kalimantan Timur,2026-11-17,88500.0,rawit-merah
+Kalimantan Utara,2026-11-17,110400.0,rawit-merah
+Gorontalo,2026-11-17,144400.0,rawit-merah
+Sulawesi Selatan,2026-11-17,87500.0,rawit-merah
+Sulawesi Tenggara,2026-11-17,140000.0,rawit-merah
+Sulawesi Tengah,2026-11-17,146900.0,rawit-merah
+Sulawesi Utara,2026-11-17,130000.0,rawit-merah
+Sulawesi Barat,2026-11-17,90850.0,rawit-merah
+Maluku,2026-11-17,138750.0,rawit-merah
+Maluku Utara,2026-11-17,200000.0,rawit-merah
+Papua,2026-11-17,154500.0,rawit-merah
+Papua Barat,2026-11-17,120000.0,rawit-merah
+Sumatera Utara,2026-11-18,53400.0,rawit-merah
+Riau,2026-11-18,75850.0,rawit-merah
+Kepulauan Riau,2026-11-18,81850.0,rawit-merah
+Jambi,2026-11-18,80650.0,rawit-merah
+Bengkulu,2026-11-18,78750.0,rawit-merah
+Sumatera Selatan,2026-11-18,83400.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-18,89000.0,rawit-merah
+Lampung,2026-11-18,67750.0,rawit-merah
+Banten,2026-11-18,78650.0,rawit-merah
+Jawa Barat,2026-11-18,75250.0,rawit-merah
+DKI Jakarta,2026-11-18,78350.0,rawit-merah
+Jawa Tengah,2026-11-18,68550.0,rawit-merah
+DI Yogyakarta,2026-11-18,67000.0,rawit-merah
+Jawa Timur,2026-11-18,64950.0,rawit-merah
+Bali,2026-11-18,64750.0,rawit-merah
+Nusa Tenggara Barat,2026-11-18,56750.0,rawit-merah
+Nusa Tenggara Timur,2026-11-18,62500.0,rawit-merah
+Kalimantan Barat,2026-11-18,99850.0,rawit-merah
+Kalimantan Selatan,2026-11-18,101650.0,rawit-merah
+Kalimantan Tengah,2026-11-18,105000.0,rawit-merah
+Kalimantan Timur,2026-11-18,88900.0,rawit-merah
+Kalimantan Utara,2026-11-18,107500.0,rawit-merah
+Gorontalo,2026-11-18,141900.0,rawit-merah
+Sulawesi Selatan,2026-11-18,84000.0,rawit-merah
+Sulawesi Tenggara,2026-11-18,137500.0,rawit-merah
+Sulawesi Tengah,2026-11-18,146900.0,rawit-merah
+Sulawesi Utara,2026-11-18,130650.0,rawit-merah
+Sulawesi Barat,2026-11-18,89600.0,rawit-merah
+Maluku,2026-11-18,137500.0,rawit-merah
+Maluku Utara,2026-11-18,200000.0,rawit-merah
+Papua,2026-11-18,157150.0,rawit-merah
+Papua Barat,2026-11-18,118800.0,rawit-merah
+Sumatera Utara,2026-11-19,53400.0,rawit-merah
+Riau,2026-11-19,68850.0,rawit-merah
+Kepulauan Riau,2026-11-19,81850.0,rawit-merah
+Jambi,2026-11-19,79500.0,rawit-merah
+Bengkulu,2026-11-19,76250.0,rawit-merah
+Sumatera Selatan,2026-11-19,80650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-19,91500.0,rawit-merah
+Lampung,2026-11-19,68500.0,rawit-merah
+Banten,2026-11-19,79150.0,rawit-merah
+Jawa Barat,2026-11-19,75250.0,rawit-merah
+DKI Jakarta,2026-11-19,76650.0,rawit-merah
+Jawa Tengah,2026-11-19,68300.0,rawit-merah
+DI Yogyakarta,2026-11-19,67000.0,rawit-merah
+Jawa Timur,2026-11-19,64850.0,rawit-merah
+Bali,2026-11-19,64450.0,rawit-merah
+Nusa Tenggara Barat,2026-11-19,56150.0,rawit-merah
+Nusa Tenggara Timur,2026-11-19,66650.0,rawit-merah
+Kalimantan Barat,2026-11-19,99400.0,rawit-merah
+Kalimantan Selatan,2026-11-19,100850.0,rawit-merah
+Kalimantan Tengah,2026-11-19,103750.0,rawit-merah
+Kalimantan Timur,2026-11-19,88900.0,rawit-merah
+Kalimantan Utara,2026-11-19,107500.0,rawit-merah
+Gorontalo,2026-11-19,144400.0,rawit-merah
+Sulawesi Selatan,2026-11-19,81250.0,rawit-merah
+Sulawesi Tenggara,2026-11-19,135000.0,rawit-merah
+Sulawesi Tengah,2026-11-19,145650.0,rawit-merah
+Sulawesi Utara,2026-11-19,126900.0,rawit-merah
+Sulawesi Barat,2026-11-19,91250.0,rawit-merah
+Maluku,2026-11-19,132500.0,rawit-merah
+Maluku Utara,2026-11-19,200000.0,rawit-merah
+Papua,2026-11-19,157750.0,rawit-merah
+Papua Barat,2026-11-19,113750.0,rawit-merah
+Sumatera Utara,2026-11-20,53400.0,rawit-merah
+Riau,2026-11-20,67850.0,rawit-merah
+Kepulauan Riau,2026-11-20,81850.0,rawit-merah
+Jambi,2026-11-20,77500.0,rawit-merah
+Bengkulu,2026-11-20,75000.0,rawit-merah
+Sumatera Selatan,2026-11-20,73150.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-20,91500.0,rawit-merah
+Lampung,2026-11-20,68500.0,rawit-merah
+Banten,2026-11-20,80000.0,rawit-merah
+Jawa Barat,2026-11-20,75450.0,rawit-merah
+DKI Jakarta,2026-11-20,76650.0,rawit-merah
+Jawa Tengah,2026-11-20,68000.0,rawit-merah
+DI Yogyakarta,2026-11-20,67000.0,rawit-merah
+Jawa Timur,2026-11-20,64150.0,rawit-merah
+Bali,2026-11-20,64400.0,rawit-merah
+Nusa Tenggara Barat,2026-11-20,56750.0,rawit-merah
+Nusa Tenggara Timur,2026-11-20,65850.0,rawit-merah
+Kalimantan Barat,2026-11-20,99400.0,rawit-merah
+Kalimantan Selatan,2026-11-20,102500.0,rawit-merah
+Kalimantan Tengah,2026-11-20,103750.0,rawit-merah
+Kalimantan Timur,2026-11-20,90150.0,rawit-merah
+Kalimantan Utara,2026-11-20,107100.0,rawit-merah
+Gorontalo,2026-11-20,145000.0,rawit-merah
+Sulawesi Selatan,2026-11-20,81500.0,rawit-merah
+Sulawesi Tenggara,2026-11-20,133750.0,rawit-merah
+Sulawesi Tengah,2026-11-20,145650.0,rawit-merah
+Sulawesi Utara,2026-11-20,125650.0,rawit-merah
+Sulawesi Barat,2026-11-20,91250.0,rawit-merah
+Maluku,2026-11-20,122500.0,rawit-merah
+Maluku Utara,2026-11-20,200000.0,rawit-merah
+Papua,2026-11-20,154750.0,rawit-merah
+Papua Barat,2026-11-20,110000.0,rawit-merah
+Sumatera Utara,2026-11-23,49650.0,rawit-merah
+Riau,2026-11-23,66650.0,rawit-merah
+Kepulauan Riau,2026-11-23,81650.0,rawit-merah
+Jambi,2026-11-23,70000.0,rawit-merah
+Bengkulu,2026-11-23,73750.0,rawit-merah
+Sumatera Selatan,2026-11-23,71150.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-23,90000.0,rawit-merah
+Lampung,2026-11-23,66250.0,rawit-merah
+Banten,2026-11-23,77850.0,rawit-merah
+Jawa Barat,2026-11-23,74850.0,rawit-merah
+DKI Jakarta,2026-11-23,73250.0,rawit-merah
+Jawa Tengah,2026-11-23,64950.0,rawit-merah
+DI Yogyakarta,2026-11-23,65000.0,rawit-merah
+Jawa Timur,2026-11-23,58650.0,rawit-merah
+Bali,2026-11-23,63150.0,rawit-merah
+Nusa Tenggara Barat,2026-11-23,52650.0,rawit-merah
+Nusa Tenggara Timur,2026-11-23,67500.0,rawit-merah
+Kalimantan Barat,2026-11-23,89400.0,rawit-merah
+Kalimantan Selatan,2026-11-23,95850.0,rawit-merah
+Kalimantan Tengah,2026-11-23,102500.0,rawit-merah
+Kalimantan Timur,2026-11-23,87100.0,rawit-merah
+Kalimantan Utara,2026-11-23,107500.0,rawit-merah
+Gorontalo,2026-11-23,143150.0,rawit-merah
+Sulawesi Selatan,2026-11-23,79500.0,rawit-merah
+Sulawesi Tenggara,2026-11-23,133750.0,rawit-merah
+Sulawesi Tengah,2026-11-23,143150.0,rawit-merah
+Sulawesi Utara,2026-11-23,120650.0,rawit-merah
+Sulawesi Barat,2026-11-23,93750.0,rawit-merah
+Maluku,2026-11-23,113750.0,rawit-merah
+Maluku Utara,2026-11-23,200000.0,rawit-merah
+Papua,2026-11-23,146000.0,rawit-merah
+Papua Barat,2026-11-23,101250.0,rawit-merah
+Sumatera Utara,2026-11-24,46250.0,rawit-merah
+Riau,2026-11-24,66400.0,rawit-merah
+Kepulauan Riau,2026-11-24,81650.0,rawit-merah
+Jambi,2026-11-24,69000.0,rawit-merah
+Bengkulu,2026-11-24,75000.0,rawit-merah
+Sumatera Selatan,2026-11-24,70650.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-24,90000.0,rawit-merah
+Lampung,2026-11-24,66250.0,rawit-merah
+Banten,2026-11-24,76150.0,rawit-merah
+Jawa Barat,2026-11-24,75000.0,rawit-merah
+DKI Jakarta,2026-11-24,73250.0,rawit-merah
+Jawa Tengah,2026-11-24,63250.0,rawit-merah
+DI Yogyakarta,2026-11-24,65000.0,rawit-merah
+Jawa Timur,2026-11-24,57400.0,rawit-merah
+Bali,2026-11-24,61200.0,rawit-merah
+Nusa Tenggara Barat,2026-11-24,52000.0,rawit-merah
+Nusa Tenggara Timur,2026-11-24,69500.0,rawit-merah
+Kalimantan Barat,2026-11-24,90650.0,rawit-merah
+Kalimantan Selatan,2026-11-24,95850.0,rawit-merah
+Kalimantan Tengah,2026-11-24,102500.0,rawit-merah
+Kalimantan Timur,2026-11-24,87000.0,rawit-merah
+Kalimantan Utara,2026-11-24,104150.0,rawit-merah
+Gorontalo,2026-11-24,128750.0,rawit-merah
+Sulawesi Selatan,2026-11-24,78500.0,rawit-merah
+Sulawesi Tenggara,2026-11-24,132500.0,rawit-merah
+Sulawesi Tengah,2026-11-24,143150.0,rawit-merah
+Sulawesi Utara,2026-11-24,117500.0,rawit-merah
+Sulawesi Barat,2026-11-24,92100.0,rawit-merah
+Maluku,2026-11-24,115000.0,rawit-merah
+Maluku Utara,2026-11-24,200000.0,rawit-merah
+Papua,2026-11-24,147250.0,rawit-merah
+Papua Barat,2026-11-24,98750.0,rawit-merah
+Sumatera Utara,2026-11-25,45150.0,rawit-merah
+Riau,2026-11-25,67050.0,rawit-merah
+Kepulauan Riau,2026-11-25,83350.0,rawit-merah
+Jambi,2026-11-25,65750.0,rawit-merah
+Bengkulu,2026-11-25,72500.0,rawit-merah
+Sumatera Selatan,2026-11-25,69500.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-25,90000.0,rawit-merah
+Lampung,2026-11-25,66650.0,rawit-merah
+Banten,2026-11-25,73850.0,rawit-merah
+Jawa Barat,2026-11-25,73350.0,rawit-merah
+DKI Jakarta,2026-11-25,72400.0,rawit-merah
+Jawa Tengah,2026-11-25,62650.0,rawit-merah
+DI Yogyakarta,2026-11-25,65000.0,rawit-merah
+Jawa Timur,2026-11-25,57450.0,rawit-merah
+Bali,2026-11-25,60500.0,rawit-merah
+Nusa Tenggara Barat,2026-11-25,51050.0,rawit-merah
+Nusa Tenggara Timur,2026-11-25,69100.0,rawit-merah
+Kalimantan Barat,2026-11-25,92750.0,rawit-merah
+Kalimantan Selatan,2026-11-25,95850.0,rawit-merah
+Kalimantan Tengah,2026-11-25,102500.0,rawit-merah
+Kalimantan Timur,2026-11-25,85600.0,rawit-merah
+Kalimantan Utara,2026-11-25,104150.0,rawit-merah
+Gorontalo,2026-11-25,130000.0,rawit-merah
+Sulawesi Selatan,2026-11-25,79500.0,rawit-merah
+Sulawesi Tenggara,2026-11-25,133750.0,rawit-merah
+Sulawesi Tengah,2026-11-25,143150.0,rawit-merah
+Sulawesi Utara,2026-11-25,113750.0,rawit-merah
+Sulawesi Barat,2026-11-25,91650.0,rawit-merah
+Maluku,2026-11-25,111250.0,rawit-merah
+Maluku Utara,2026-11-25,200000.0,rawit-merah
+Papua,2026-11-25,144150.0,rawit-merah
+Papua Barat,2026-11-25,97500.0,rawit-merah
+Sumatera Utara,2026-11-26,44500.0,rawit-merah
+Riau,2026-11-26,67050.0,rawit-merah
+Kepulauan Riau,2026-11-26,83350.0,rawit-merah
+Jambi,2026-11-26,66150.0,rawit-merah
+Bengkulu,2026-11-26,71250.0,rawit-merah
+Sumatera Selatan,2026-11-26,69500.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-26,91250.0,rawit-merah
+Lampung,2026-11-26,65650.0,rawit-merah
+Banten,2026-11-26,72150.0,rawit-merah
+Jawa Barat,2026-11-26,73250.0,rawit-merah
+DKI Jakarta,2026-11-26,72400.0,rawit-merah
+Jawa Tengah,2026-11-26,62750.0,rawit-merah
+DI Yogyakarta,2026-11-26,65000.0,rawit-merah
+Jawa Timur,2026-11-26,56550.0,rawit-merah
+Bali,2026-11-26,59950.0,rawit-merah
+Nusa Tenggara Barat,2026-11-26,52400.0,rawit-merah
+Nusa Tenggara Timur,2026-11-26,69100.0,rawit-merah
+Kalimantan Barat,2026-11-26,88700.0,rawit-merah
+Kalimantan Selatan,2026-11-26,95850.0,rawit-merah
+Kalimantan Tengah,2026-11-26,102500.0,rawit-merah
+Kalimantan Timur,2026-11-26,86850.0,rawit-merah
+Kalimantan Utara,2026-11-26,103350.0,rawit-merah
+Gorontalo,2026-11-26,129400.0,rawit-merah
+Sulawesi Selatan,2026-11-26,79500.0,rawit-merah
+Sulawesi Tenggara,2026-11-26,133750.0,rawit-merah
+Sulawesi Tengah,2026-11-26,143150.0,rawit-merah
+Sulawesi Utara,2026-11-26,116250.0,rawit-merah
+Sulawesi Barat,2026-11-26,91650.0,rawit-merah
+Maluku,2026-11-26,111250.0,rawit-merah
+Maluku Utara,2026-11-26,200000.0,rawit-merah
+Papua,2026-11-26,140650.0,rawit-merah
+Papua Barat,2026-11-26,97500.0,rawit-merah
+Sumatera Utara,2026-11-27,48000.0,rawit-merah
+Riau,2026-11-27,67050.0,rawit-merah
+Kepulauan Riau,2026-11-27,,rawit-merah
+Jambi,2026-11-27,64400.0,rawit-merah
+Bengkulu,2026-11-27,71250.0,rawit-merah
+Sumatera Selatan,2026-11-27,68400.0,rawit-merah
+Kepulauan Bangka Belitung,2026-11-27,86900.0,rawit-merah
+Lampung,2026-11-27,63750.0,rawit-merah
+Banten,2026-11-27,72150.0,rawit-merah
+Jawa Barat,2026-11-27,73350.0,rawit-merah
+DKI Jakarta,2026-11-27,72400.0,rawit-merah
+Jawa Tengah,2026-11-27,61850.0,rawit-merah
+DI Yogyakarta,2026-11-27,64500.0,rawit-merah
+Jawa Timur,2026-11-27,55650.0,rawit-merah
+Bali,2026-11-27,60450.0,rawit-merah
+Nusa Tenggara Barat,2026-11-27,50750.0,rawit-merah
+Nusa Tenggara Timur,2026-11-27,69100.0,rawit-merah
+Kalimantan Barat,2026-11-27,88600.0,rawit-merah
+Kalimantan Selatan,2026-11-27,95000.0,rawit-merah
+Kalimantan Tengah,2026-11-27,102500.0,rawit-merah
+Kalimantan Timur,2026-11-27,88100.0,rawit-merah
+Kalimantan Utara,2026-11-27,103750.0,rawit-merah
+Gorontalo,2026-11-27,129400.0,rawit-merah
+Sulawesi Selatan,2026-11-27,78750.0,rawit-merah
+Sulawesi Tenggara,2026-11-27,133750.0,rawit-merah
+Sulawesi Tengah,2026-11-27,143150.0,rawit-merah
+Sulawesi Utara,2026-11-27,120000.0,rawit-merah
+Sulawesi Barat,2026-11-27,91650.0,rawit-merah
+Maluku,2026-11-27,110000.0,rawit-merah
+Maluku Utara,2026-11-27,200000.0,rawit-merah
+Papua,2026-11-27,142500.0,rawit-merah
+Papua Barat,2026-11-27,100000.0,rawit-merah
