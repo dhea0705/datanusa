@@ -2,7 +2,7 @@
 
 Dashboard interaktif untuk memantau harga pangan di pasar tradisional Indonesia, dibuat dengan Python dan Streamlit.
 
-Demo: _(isi dengan link Streamlit setelah deploy)_
+Demo:(https://nusadata-id.streamlit.app/)
 
 ## Fitur
 
